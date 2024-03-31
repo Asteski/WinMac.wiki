@@ -15,6 +15,8 @@ For more information on how to configure each of the components you can go to li
 - [StartAllBack main page](https://www.startallback.com/)
 - [Open-Shell main page](https://open-shell.github.io/Open-Shell-Menu/)
 
+Keep in mind that StartAllBack is not a free software and requires license to run permanently. Free version will stop working after 100 days.
+
 ## Important notes
 
 For the most reliable deployment process, I recommend to have latest versions of:
