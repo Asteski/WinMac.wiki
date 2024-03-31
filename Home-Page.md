@@ -2,7 +2,7 @@
 
 **WinMac** is a revolutionary modification that brings together the best of both Windows and macOS operating systems, offering users a unique and seamless computing experience.
 
-## WinMac includes three major components:
+WinMac includes three major components:
 
 - PowerToys by Microsoft
 - StartAllBack by Stanislav Zinukhov
