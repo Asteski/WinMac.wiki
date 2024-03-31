@@ -34,7 +34,7 @@ For the most reliable deployment process, I recommend to have latest versions of
 - Add option to close taskbar tasks with middle mouse button
 - Replace Programs directory with Applications Shell object to show all installed apps, instead of a shortcut to Start Menu programs folder
 
-## Recommended additional utilities
+## Recommendation of additional utilities
 
 - [Auto Dark Mode](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode) to automate switching between light and dark themes at specific hour or manually using keybinding or from tray icon
 - [7+ Taskbar Tweaker](https://github.com/m417z/7-Taskbar-Tweaker) er allows you to configure various aspects of the Windows taskbar, including behaviour of middle mouse  button or tweaking grouping and combining taskbar icons. GitHub page says it's not supported on Windows 11, but as WinMac uses Windows 10 taskbar, it's fully usable and supported.
