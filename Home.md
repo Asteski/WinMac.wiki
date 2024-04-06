@@ -19,24 +19,8 @@ Keep in mind that StartAllBack is not a free software and requires license to ru
 
 Please support creators however you can for their wonderful work!
 
-## Important notes
-
-For the most reliable deployment process, I recommend to have latest versions of:
-
-- Windows 11 Home or Pro Edition
-- Powershell Core
-- Winget
-
 ## Planned features
 
 - Create WinMac Control Panel UWP app to manage UI settings
 - Force Taskbar to go automatically on top upon deployment
-- Toggle Windows Terminal visibility in Start Menu
-- Improve Terminal (Powershell) prompt
-- Add option to close taskbar tasks with middle mouse button
-- Replace Programs directory with Applications Shell object to show all installed apps, instead of a shortcut to Start Menu programs folder
-
-## Recommendation for additional utilities
-
-- [Auto Dark Mode](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode) to automate switching between light and dark themes at specific hour or manually using keybinding or from tray icon
-- [7+ Taskbar Tweaker](https://github.com/m417z/7-Taskbar-Tweaker) allows you to configure various aspects of the Windows taskbar, including behaviour of middle mouse  button or tweaking grouping and combining taskbar icons. GitHub page says it's not supported on Windows 11, but as WinMac uses Windows 10 taskbar, it's fully usable and supported.
+- Replace Programs directory with Applications Shell
