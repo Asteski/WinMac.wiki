@@ -3,4 +3,4 @@
 - [7+ Taskbar Tweaker](https://github.com/m417z/7-Taskbar-Tweaker) allows you to configure various aspects of the Windows taskbar, including behaviour of middle mouse button or tweaking grouping and combining taskbar icons. GitHub page says it's not supported on Windows 11, but as WinMac uses Windows 10 taskbar, it's fully usable and supported.
 - [Eartrumpet](https://eartrumpet.app/)
 - [Quicklook](https://github.com/QL-Win/QuickLook)
-- [Fluent Flyout Battery](https://github.com/FireCubeStudios/Fluent-Flyouts-Battery-Preview-Alternative)
+- [Fluent Flyouts 3](https://github.com/FireCubeStudios/FluentFlyouts3)
