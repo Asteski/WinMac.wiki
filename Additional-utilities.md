@@ -5,3 +5,4 @@ Alternative utilities I tested and recommend to check out:
 - [Eartrumpet](https://eartrumpet.app/)
 - [Quicklook](https://github.com/QL-Win/QuickLook)
 - [Fluent Flyouts 3](https://github.com/FireCubeStudios/FluentFlyouts3)
+- [Files](https://files.community/)
