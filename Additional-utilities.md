@@ -4,3 +4,4 @@
 - [Eartrumpet](https://eartrumpet.app/)
 - [Quicklook](https://github.com/QL-Win/QuickLook)
 - [Fluent Flyouts 3](https://github.com/FireCubeStudios/FluentFlyouts3)
+- [Clippy](https://github.com/FireCubeStudios/Clippy)
