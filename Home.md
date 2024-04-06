@@ -15,7 +15,7 @@ For more information on how to configure each of the components you can go to li
 - [Current PowerToys utilities](https://learn.microsoft.com/en-us/windows/powertoys/#current-powertoy-utilities)
 - [StartAllBack main page](https://www.startallback.com/)
 - [Open-Shell home page](https://open-shell.github.io/Open-Shell-Menu/)
-- [Everything hoem page](https://www.voidtools.com/))
+- [Everything home page](https://www.voidtools.com/)
 
 Keep in mind that StartAllBack is not a free software and requires license to run permanently. Free version will stop working after 100 days. 
 
@@ -25,6 +25,6 @@ Please support creators however you can for their wonderful work!
 
 - Create WinMac Control Panel UWP app to manage UI settings
 - Force Taskbar to go automatically on top upon deployment
-- Replace Programs directory with Applications Shell
+- Replace Programs directory with Applications Shell object
 - Win + Q to run Shutdown prompt
 - Change Boot logo
