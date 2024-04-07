@@ -23,8 +23,8 @@ Please support creators however you can for their wonderful work!
 
 ## Planned features
 
-- Create WinMac Control Panel UWP app to manage UI settings
+- Dock
 - Force Taskbar to go automatically on top upon deployment
-- Deploy RocketDock
 - Win + Q to run Shutdown prompt
 - Change Boot logo
+- Create WinMac Control Panel UWP app to manage UI settings
