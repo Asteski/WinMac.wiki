@@ -25,6 +25,6 @@ Please support creators however you can for their wonderful work!
 
 - Create WinMac Control Panel UWP app to manage UI settings
 - Force Taskbar to go automatically on top upon deployment
-- Replace Programs directory with Applications Shell object
+- Deploy RocketDock
 - Win + Q to run Shutdown prompt
 - Change Boot logo
