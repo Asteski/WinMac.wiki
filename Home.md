@@ -26,5 +26,4 @@ Please support creators however you can for their wonderful work!
 - Dock - Give a choice between Dock or Taksbar experience before installation
 - Force Taskbar to go automatically on top upon deployment
 - Win + Q to run Shutdown prompt
-- Change Boot logo
 - Create WinMac Control Panel UWP app to manage UI settings
