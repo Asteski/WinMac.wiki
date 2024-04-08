@@ -23,8 +23,7 @@ Please support creators however you can for their wonderful work!
 
 ## Planned features
 
-- Dock
-- Choice betwwen Dock or Taksbar experience before installation.
+- Dock - Give a choice between Dock or Taksbar experience before installation
 - Force Taskbar to go automatically on top upon deployment
 - Win + Q to run Shutdown prompt
 - Change Boot logo
