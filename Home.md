@@ -12,8 +12,8 @@ WinMac includes four major components:
 For more information on how to configure each of the components you can go to links below:
 
 - [PowerToys home page](https://learn.microsoft.com/en-us/windows/powertoys/)
-- [Current PowerToys utilities](https://learn.microsoft.com/en-us/windows/powertoys/#current-powertoy-utilities)
-- [StartAllBack main page](https://www.startallback.com/)
+- [PowerToys utilities](https://learn.microsoft.com/en-us/windows/powertoys/#current-powertoy-utilities)
+- [StartAllBack home page](https://www.startallback.com/)
 - [Open-Shell home page](https://open-shell.github.io/Open-Shell-Menu/)
 - [Everything home page](https://www.voidtools.com/)
 
