@@ -1,12 +1,12 @@
-WinMac provides new commands and most of the commonly used MacOs/Linux commands to Windows Terminal (Powershell), as part of Powershell *$profile* file content.
+# WinMac provides new commands and most of the commonly used MacOs/Linux commands to Windows Terminal (Powershell), as part of Powershell *$profile* file content.
 
-New WinMac commands:
+## New WinMac commands:
 - *vi* - vim text editor
 - *np, note* - notepad text editor alias
 - *open, of* - function that opens current or specified folder
 - *psversion, version, psver* - shows current Powershell version
 
-New Linux-like commands that are added as part of WinMac:
+## New Linux-like commands that are added as part of WinMac:
 - *tree* - display the directory structure in a tree-like format
 - *top* - list top 10 CPU intensive processes
 - *killall, kill* - terminate process
@@ -14,7 +14,7 @@ New Linux-like commands that are added as part of WinMac:
 - *history, hist* - history of commands used in current and older sessions
 - *ntop, htop* - more deatailed equivalent of top command
 
-These commands are part of Terminal (Powershell) by default:
+## These commands are part of Terminal (Powershell) by default:
 - *pwd* - show current directory
 - *cd* - change directory
 - *ls* - show directory content
@@ -28,7 +28,7 @@ These commands are part of Terminal (Powershell) by default:
 - *zip* - manage zip files
 - *alias* - create Terminal alias
 
-# Winget aliases
+## Winget aliases
 
 - *apt, brew* - winget alias
 - *wi* - winget install
