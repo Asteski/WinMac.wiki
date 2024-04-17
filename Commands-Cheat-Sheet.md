@@ -5,16 +5,20 @@ WinMac provides new commands and most of the commonly used MacOs/Linux commands 
 - *np, note* - notepad text editor alias
 - *open, of* - function that opens current or specified folder
 - *psversion, version, psver* - shows current Powershell version
+- *history, hist* - history of commands used in current and older sessions
 
 # Linux/MacOS-like commands
 
 New Linux-like commands that are added as part of WinMac:
 - *vi* - vim text editor
+- *grep* - search strings in files and files content in current directory (-r flag included)
+- *touch* - creates a new file
+- *ditto* - copy folder content to another folder
 - *tree* - display the directory structure in a tree-like format
 - *top* - list top 10 CPU intensive processes
+- *ll, la* - show directory content
 - *killall, kill* - terminate process
 - *whatis, man* - get help for specific command
-- *history, hist* - history of commands used in current and older sessions
 - *ntop, htop* - more deatailed equivalent of top command
 
 These commands are part of Terminal (Powershell) by default:
