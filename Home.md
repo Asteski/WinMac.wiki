@@ -26,5 +26,5 @@ Please support creators however you can for their wonderful work!
 - Dock - Give a choice between Dock or Taksbar experience before installation
 - Force Taskbar to go automatically on top upon deployment
 - Win+Q to run Shutdown prompt
-- Remove non-critical Windows bloat (Ads, Data tracking)
+- Remove non-critical Windows bloat (Ads, Data Collection)
 - Create WinMac Control Panel UWP app to manage UI settings
