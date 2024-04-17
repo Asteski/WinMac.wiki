@@ -1,4 +1,4 @@
-WinMac provides new commands and most of the commonly used MacOs/Linux commands to Windows Terminal (Powershell), as part of Powershell *$profile* file content.
+WinMac provides new and most of the commonly used MacOs/Linux commands to Windows Terminal (Powershell), as part of Powershell *$profile* file content.
 
 # New WinMac commands
 
