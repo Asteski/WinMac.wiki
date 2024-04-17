@@ -21,7 +21,7 @@ Keep in mind that StartAllBack is not a free software and requires license to ru
 
 Please support creators however you can for their wonderful work!
 
-## Planned features
+# Planned features
 
 - Dock - Give a choice between Dock or Taksbar experience before installation
 - Force Taskbar to go automatically on top upon deployment
