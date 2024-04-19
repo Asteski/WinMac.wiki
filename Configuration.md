@@ -4,7 +4,7 @@
 # StartAllBack
 ...
 
-# Winstep Nexus
+# Nexus Dock
 ...
 
 # Terminal
