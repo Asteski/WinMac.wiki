@@ -4,7 +4,7 @@ WinMac provides new and most of the commonly used MacOs/Linux commands to Window
 
 - *history, hist* - history of commands used in current and older sessions
 - *np, note* - notepad text editor alias
-- *open, of* - function that opens current or specified folder
+- *open, of* - function that opens current or specified folder in Explorer
 - *psversion, version, psver* - shows current Powershell version
 
 # Linux/MacOS-like commands
