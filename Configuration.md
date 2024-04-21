@@ -15,8 +15,7 @@ PowerToys include many other utilities, which are all detailed in [MS Documentat
 # StartAllBack
 ...
 
-# Nexus Dock
-...
 
-# Terminal
-...
+```
+This page is work in progress.
+```
