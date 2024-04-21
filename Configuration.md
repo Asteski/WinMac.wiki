@@ -1,3 +1,7 @@
+```
+This page is work in progress.
+```
+
 # PowerToys
 Microsoft PowerToys is a set of utilities designed to enhance productivity and customization on Windows systems. It provides users with additional functionalities to streamline their workflow and personalize their computing experience. By default, WinMac activates these PowerToys utilities:
 
@@ -15,7 +19,6 @@ PowerToys include many other utilities, which are all detailed in [MS Documentat
 # StartAllBack
 ...
 
+# WinMac Menu
+...
 
-```
-This page is work in progress.
-```
