@@ -20,5 +20,5 @@ PowerToys include many other utilities, which are all detailed in [MS Documentat
 ...
 
 # WinMac Menu
-...
+Start Menu have been replaced with customized Power User Menu called WinX, which can be customized with [WinX Menu Editor](https://winaero.com/winx-menu-editor-v3-0/) made by Winaero.
 
