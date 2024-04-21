@@ -16,9 +16,9 @@ New Linux-like commands that are added as part of WinMac:
 - *grep* - search strings in files and files content in current directory (-r flag included)
 - *killall, kill* - terminate process
 - *ll, la* - show directory content
+- *top* - list top 10 CPU intensive processes
 - *ntop, htop* - more detailed equivalent of top command
 - *tree* - display the directory structure in a tree-like format
-- *top* - list top 10 CPU intensive processes
 - *touch* - creates a new text file
 - *vi* - vim text editor
 - *whatis, man* - get help for specific command
