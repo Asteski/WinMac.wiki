@@ -3,11 +3,11 @@ WinMac provides new and most of the commonly used MacOs/Linux commands to Window
 # New WinMac commands
 
 - *history, hist* - history of commands used in current and older sessions
-- *np, note* - notepad text editor alias
+- *note, np* - notepad text editor alias
 - *open, of* - function that opens current or specified folder in Explorer
 - *psversion, version, psver* - shows current Powershell version
-- *battery* function - battery info
-- *computerinfo* function - shows computer and bios details
+- *battery* - battery info
+- *computerinfo* - shows computer and bios details
 
 # Linux/MacOS-like commands
 
