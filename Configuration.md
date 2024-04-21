@@ -10,6 +10,8 @@ Microsoft PowerToys is a set of utilities designed to enhance productivity and c
 - [ColorPicker](https://learn.microsoft.com/en-us/windows/powertoys/color-picker) - activated with Win+C
 - [Paste As Plain Text](https://learn.microsoft.com/en-us/windows/powertoys/paste-as-plain-text) - activated with Ctrl+Shift+V
 
+PowerToys include many other utilities, which are all detailed in [MS Documentation](https://learn.microsoft.com/en-us/windows/powertoys/).
+
 # StartAllBack
 ...
 
