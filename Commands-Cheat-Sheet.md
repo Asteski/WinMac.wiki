@@ -7,7 +7,7 @@ WinMac provides new and most of the commonly used MacOs/Linux commands to Window
 - *open, of* - function that opens current or specified folder in Explorer
 - *psversion, version, psver* - shows current Powershell version
 - *battery* - battery info
-- *computerinfo* - shows computer and bios details
+- *computerinfo, info* - shows computer and bios details
 
 # Linux/MacOS-like commands
 
