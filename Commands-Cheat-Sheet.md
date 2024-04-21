@@ -6,6 +6,8 @@ WinMac provides new and most of the commonly used MacOs/Linux commands to Window
 - *np, note* - notepad text editor alias
 - *open, of* - function that opens current or specified folder in Explorer
 - *psversion, version, psver* - shows current Powershell version
+- *battery* function - battery info
+- *computerinfo* function - shows computer and bios details
 
 # Linux/MacOS-like commands
 
