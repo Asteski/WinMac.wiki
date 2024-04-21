@@ -5,4 +5,4 @@ Alternative utilities I tested and recommend to check out:
 - [Quicklook](https://github.com/QL-Win/QuickLook) resembles Peak utility from PowerToys, but can be called out using only space like on MacOS,
 - [Eartrumpet](https://eartrumpet.app/) is a great replacement for standard audio tray panel, that allows to control volume for all running apps,
 - [Auto Dark Mode](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode) theme automation tool,
-- [privacy.sexy](https://github.com/undergroundwires/privacy.sexy) is a privacy tool to maximize your privacy and security and get rid of unwanted bloat.
+- [privacy.sexy](https://github.com/undergroundwires/privacy.sexy) is a privacy tool to maximize your privacy and security and to get rid of unwanted bloat.
