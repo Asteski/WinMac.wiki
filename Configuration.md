@@ -20,7 +20,7 @@ PowerToys include many other utilities, which are all detailed in [MS Documentat
 # Terminal
 
 - Tab - MenuComplete - Complete the input if there is a single completion, otherwise complete the input by selecting from a menu of possible
-completions, using either tab or shift+tab to go vertically, or by using arrow keys,
+completions, using either Tab or Shift+Tab to go vertically, or by using arrow keys,
 - DownArrow - HistorySearchForward - Search for the next item in the history that starts with the current input,
 - UpArrow - HistorySearchBackward - Search for the previous item in the history that starts with the current input.
 
