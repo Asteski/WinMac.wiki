@@ -4,6 +4,6 @@ Alternative utilities I tested and recommend to check out:
 - [7+ Taskbar Tweaker](https://github.com/m417z/7-Taskbar-Tweaker) allows you to configure middle mouse button to close tasks in taskbar or group taskbar apps in different ways,
 - [Quicklook](https://github.com/QL-Win/QuickLook) resembles Peak utility from PowerToys, but can be called out using only space like on MacOS,
 - [Eartrumpet](https://eartrumpet.app/) is a great replacement for standard audio tray panel, that allows to control volume for all running apps,
-- [Auto Dark Mode](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode) theme automation tool,
+- [Auto Dark Mode](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode) is a theme automation tool,
 - [privacy.sexy](https://github.com/undergroundwires/privacy.sexy) is a privacy tool to maximize your privacy and security and to get rid of unwanted bloat.
-- [OhMyPosh](https://ohmyposh.dev/) prompt theme engine for Powershell.
+- [OhMyPosh](https://ohmyposh.dev/) is a feature-rich prompt theme engine for Powershell.
