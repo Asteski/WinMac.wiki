@@ -5,7 +5,7 @@ This page is work in progress.
 # PowerToys
 Microsoft PowerToys is a set of utilities designed to enhance productivity and customization on Windows systems. It provides users with additional functionalities to streamline their workflow and personalize their computing experience. By default, WinMac activates these PowerToys utilities:
 
-- [PowerToys Run](https://learn.microsoft.com/en-us/windows/powertoys/run) - Spotlight like utility, activated with Ctrl+Space
+- [PowerToys Run](https://learn.microsoft.com/en-us/windows/powertoys/run) - Spotlight-like utility, activated with Ctrl+Space
 - [Always On Top](https://learn.microsoft.com/en-us/windows/powertoys/always-on-top) - activated with Win+A
 - [FancyZones](https://learn.microsoft.com/en-us/windows/powertoys/fancyzones) - activated by holding Shift while dragging a window
 - [Find My Mouse](https://learn.microsoft.com/en-us/windows/powertoys/mouse-utilities) - find cursor by shaking your mouse
