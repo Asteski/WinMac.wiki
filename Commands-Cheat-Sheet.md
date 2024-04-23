@@ -23,11 +23,10 @@ New Linux-like commands that are added as part of WinMac:
 - *vi* - vim text editor
 - *whatis, man* - get help for specific command
 
-
-
 These commands are part of Terminal (Powershell) by default:
 - *alias* - create Terminal alias
 - *pwd* - show current directory
+- *apt, brew* - package manager (winget aliases)
 - *cd* - change directory
 - *ls* - show directory content
 - *mkdir* - create folder
@@ -41,7 +40,6 @@ These commands are part of Terminal (Powershell) by default:
 
 # Winget aliases
 
-- *apt, brew* - winget alias
 - *wi* - winget install
 - *wl* - winget list
 - *wr* - winget uninstall
