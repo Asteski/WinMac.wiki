@@ -1,6 +1,6 @@
 WinMac provides new and most of the commonly used MacOs/Linux commands to Windows Terminal (Powershell), as part of Powershell *$profile* file content.
 
-# New WinMac commands
+# WinMac commands
 
 - *history, hist* - history of commands used in current and older sessions
 - *note, np* - notepad text editor alias
