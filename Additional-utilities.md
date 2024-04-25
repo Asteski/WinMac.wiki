@@ -1,4 +1,4 @@
-Alternative utilities I tested and recommend to check out:
+Additional utilities I tested and recommend to check out:
 
 - [WinX Menu Editor](https://winaero.com/winx-menu-editor-v3-0/) to edit WinMac Menu entries, 
 - [7+ Taskbar Tweaker](https://github.com/m417z/7-Taskbar-Tweaker) allows you to configure middle mouse button to close tasks in taskbar or group taskbar apps in different ways, among other things,
