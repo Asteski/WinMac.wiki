@@ -51,10 +51,10 @@ These commands are part of Terminal (Powershell) by default:
 
 ## open
 
-- *open $profile* or *open C:\Users\username\file.txt* opens folder, where specified file is stored
-- *open foldername* opens specific folder that is stored in current folder
-- *open C:\Users* or *open C:\Program Files* opens specific folder directory
-- *open* opens current folder
+- *open $profile* or *open C:\Users\username\file.txt* - opens folder, where specified file is stored
+- *open foldername* - opens specific folder that is stored in current folder
+- *open C:\Users* or *open C:\Program Files* - opens specific folder directory
+- *open* - opens current folder
 
 ## history
 
