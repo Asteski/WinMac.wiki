@@ -58,12 +58,12 @@ These commands are part of Terminal (Powershell) by default:
 
 ## history
 
-- *history* shows the list of commands from current and older sessions
-- *history wsl* or *history grep winmac* searches through commands history by specific string or set of strings
+- *history* - shows the list of commands from current and older sessions
+- *history wsl* or *history grep winmac* - searches through commands history by specific string or set of strings
 
 ## env
 
-- *printenv* show all environment variables for current user
-- *printenv windir* show specific environment variable
-- *setenv name value* set environment variable
-- *rmenv name* remove environment variable
+- *printenv* - show all environment variables for current user
+- *printenv windir* - show specific environment variable
+- *setenv name value* - set environment variable
+- *rmenv name* - remove environment variable
