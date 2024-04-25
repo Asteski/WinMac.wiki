@@ -63,7 +63,7 @@ These commands are part of Terminal (Powershell) by default:
 
 ## env
 
-- *printenv* - show all environment variables for current user
-- *printenv windir* - show specific environment variable
+- *env, printenv* - show all environment variables for current user
+- *env, printenv windir* - show specific environment variable
 - *setenv name value* - set environment variable
 - *rmenv name* - remove environment variable
