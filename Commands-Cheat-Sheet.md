@@ -8,6 +8,7 @@ WinMac provides new and most of the commonly used MacOS/Linux commands to Window
 - *psversion, version, psver* - shows current Powershell version
 - *battery* - battery info
 - *computerinfo, info* - shows computer and bios details
+- *printenv, setenv, rmenv* - environment variable management functions
 
 # Linux/MacOS-like commands
 
@@ -59,3 +60,10 @@ These commands are part of Terminal (Powershell) by default:
 
 - *history* shows the list of commands from current and older sessions
 - *history wsl* or *history grep winmac* searches through commands history by specific string or set of strings
+
+## env
+
+- *printenv* show all environment variables for current user
+- *printenv windir* show specific environment variable
+- *setenv name value* set environment variable
+- *rmenv name* remove environment variable
