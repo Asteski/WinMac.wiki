@@ -10,6 +10,7 @@ WinMac provides new and most of the commonly used MacOS/Linux commands to Window
 - *computerinfo, info* - shows computer and bios details
 - *printenv, setenv, rmenv* - environment variable management functions
 - *apt, brew* - package manager (winget aliases)
+- *random* - generate random string
 
 # Linux/MacOS-like commands
 
@@ -24,6 +25,7 @@ New Linux-like commands that are added as part of WinMac:
 - *touch* - creates a new text file
 - *vim, vi* - vim text editor
 - *whatis, man* - get help for specific command
+- and other like *less, head, tail, unzip, wget, nohup*
 
 These commands are part of Terminal (Powershell) by default:
 - *alias* - create Terminal alias
@@ -67,3 +69,8 @@ These commands are part of Terminal (Powershell) by default:
 - *env, printenv windir* - show specific environment variable
 - *setenv name value* - set environment variable
 - *rmenv name* - remove environment variable
+
+## random
+
+- *random* - get random string with 10 char length
+- *random 32* - get random string with 32 char length
