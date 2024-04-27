@@ -8,6 +8,7 @@ WinMac includes four major components:
 - StartAllBack by Stanislav Zinukhov
 - Open-Shell by Ivo Beltchev
 - Everything by David Carpenter
+- Nexus by Winstep
 
 For more information on how to configure each of the components you can go to links below:
 
@@ -16,6 +17,7 @@ For more information on how to configure each of the components you can go to li
 - [StartAllBack home page](https://www.startallback.com/)
 - [Open-Shell home page](https://open-shell.github.io/Open-Shell-Menu/)
 - [Everything home page](https://www.voidtools.com/)
+- [Winstep Nexus home page](https://www.winstep.net/nexus.asp)
 
 Keep in mind that StartAllBack is not a free software and requires license to run permanently. Free version will stop working after 100 days. 
 
@@ -23,5 +25,5 @@ Please support creators however you can for their wonderful work!
 
 # Planned features
 
-- Dock - Give a choice between Dock or Taskbar experience before installation,
-- WinMac theme.
+- WinMac theme,
+- more functions.
