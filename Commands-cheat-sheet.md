@@ -18,10 +18,10 @@ New Linux-like commands that are added as part of WinMac:
 - *killall, kill* - terminate process
 - *ll, la* - show directory content
 - *top* - list top 10 CPU intensive processes
-- *ntop, htop* - more detailed equivalent of top command
-- *tree* - display the directory structure in a tree-like format
+- [*ntop, htop*](https://github.com/gsass1/NTop) - more detailed equivalent of top command
+- [*tree*](https://github.com/santisq/PSTree) - display the directory structure in a tree-like format
 - *touch* - creates a new text file
-- *vi* - vim text editor
+- *vim, vi* - vim text editor
 - *whatis, man* - get help for specific command
 
 These commands are part of Terminal (Powershell) by default:
