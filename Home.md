@@ -17,7 +17,7 @@ For more information on how to configure each of the components you can go to li
 - [StartAllBack home page](https://www.startallback.com/)
 - [Open-Shell home page](https://open-shell.github.io/Open-Shell-Menu/)
 - [Everything home page](https://www.voidtools.com/)
-- [Winstep Nexus home page](https://www.winstep.net/nexus.asp)
+- [Nexus home page](https://www.winstep.net/nexus.asp)
 
 Keep in mind that StartAllBack is not a free software and requires license to run permanently. Free version will stop working after 100 days. 
 
