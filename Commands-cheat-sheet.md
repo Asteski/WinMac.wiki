@@ -9,6 +9,7 @@ WinMac provides new and most of the commonly used MacOS/Linux commands to Window
 - *battery* - battery info
 - *computerinfo, info* - shows computer and bios details
 - *printenv, setenv, rmenv* - environment variable management functions
+- *apt, brew* - package manager (winget aliases)
 
 # Linux/MacOS-like commands
 
@@ -27,7 +28,6 @@ New Linux-like commands that are added as part of WinMac:
 These commands are part of Terminal (Powershell) by default:
 - *alias* - create Terminal alias
 - *pwd* - show current directory
-- *apt, brew* - package manager (winget aliases)
 - *cd* - change directory
 - *ls* - show directory content
 - *mkdir* - create folder
