@@ -18,7 +18,7 @@ Microsoft PowerToys is a set of utilities designed to enhance productivity and c
 PowerToys include many other utilities, which are all detailed in [MS Documentation](https://learn.microsoft.com/en-us/windows/powertoys/).
 
 # Nexus Dock
-Nexus Dock is a customizable dock for Windows that allows users to add shortcuts and widgets for quick access. Here are some of the customization options available:
+Nexus Dock is a customizable dock for Windows that allows users to add shortcuts and widgets for quick access. You can access it by going to Nexus _Preferences_ in tray or Dock context menu. Here are some of the customization options available:
 
 - Positioning: Place the dock on any edge of the screen and adjust its alignment
 - Behavior: Set the dock to auto-hide, stay on top, or behave like a normal window
