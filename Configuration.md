@@ -17,6 +17,21 @@ Microsoft PowerToys is a set of utilities designed to enhance productivity and c
 
 PowerToys include many other utilities, which are all detailed in [MS Documentation](https://learn.microsoft.com/en-us/windows/powertoys/).
 
+# Nexus Dock
+Nexus Dock is a customizable dock for Windows that allows users to add shortcuts and widgets for quick access. Here are some of the customization options available:
+
+- Positioning: Place the dock on any edge of the screen and adjust its alignment
+- Behavior: Set the dock to auto-hide, stay on top, or behave like a normal window
+- Effects: Add special effects like magnification or bounce on mouse-over
+- Themes: You can choose from a variety of themes to change the look of your dock
+- Indicators: You can choose indicators for specific theme and dock position
+- Icons: Customize the size, reflection, hover effects, and other icon settings
+- Modules/Widgets: Integrate modules like a clock, weather forecast, CPU meter, etc
+- Sounds: Assign sounds to different actions like clicking or removing an icon
+- Shortcuts: Add shortcuts to your favorite applications, files, and directories
+
+Remember, the specific customization options might vary depending on the version of Nexus Dock you are using. 
+
 # Terminal
 
 - Tab - MenuComplete - Complete the input if there is a single completion, otherwise complete the input by selecting from a menu of possible
