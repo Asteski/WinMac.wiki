@@ -23,6 +23,5 @@ Please support creators however you can for their wonderful work!
 
 # Planned features
 
-- Dock - Give a choice between Dock or Taskbar experience before installation
-- Force Taskbar to go automatically on top upon deployment
+- Dock - Give a choice between Dock or Taskbar experience before installation,
 - WinMac theme.
