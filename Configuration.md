@@ -27,7 +27,7 @@ Nexus Dock is a customizable dock for Windows that allows users to add shortcuts
 - Indicators: You can choose indicators for specific theme and dock position
 - Icons: Customize the size, reflection, hover effects, and other icon settings
 - Modules/Widgets: Integrate modules like a clock, weather forecast, CPU meter, etc
-- Sounds: Assign sounds to different actions like clicking or removing an icon
+- Sounds: Assign sounds to different actions like clicking, removing an icon or recycling your bin
 - Shortcuts: Add shortcuts to your favorite applications, files, and directories
 
 Remember, the specific customization options might vary depending on the version of Nexus Dock you are using. 
