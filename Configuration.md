@@ -1,7 +1,3 @@
-```
-This page is work in progress.
-```
-
 # PowerToys
 Microsoft PowerToys is a set of utilities designed to enhance productivity and customization on Windows systems. It provides users with additional functionalities to streamline their workflow and personalize their computing experience. By default, WinMac activates these PowerToys utilities:
 
@@ -43,9 +39,9 @@ completions, using either Tab or Shift+Tab to go vertically, or by using arrow k
 # StartAllBack
 StartAllBack is a versatile software that provides users with numerous configuration options to customize their experience. Configuration is accessible in taskbar context menu and start menu under Properties. Here's a breakdown of each configuration option:
 
-- Taskbar - brings back Windows 10 taskbar, with options to change position, choose taskbar style and tweak behaviour and transparency,
+- Taskbar - brings back Windows 10 taskbar, with options to change position, choose Taskbar style and tweak behaviour and transparency,
 - Tray Icons - choose flyout style, turn system icons on or off and hide/show system tray icons,
-- Explorer - choose between Win11, Win10 and Win7 (default) explorer styles, turn mica effect on top and bring back classic context menu (default).
+- Explorer - choose between 11, 10 and 7 (default) Explorer styles, turn mica effect on top and bring back classic context menu (default).
 
 Keep in mind that StartAllBack is not a free software and requires license to run permanently. Free version will stop working after 100 days.
 
