@@ -17,7 +17,7 @@ Microsoft PowerToys is a set of utilities designed to enhance productivity and c
 
 PowerToys include many other utilities, which are all detailed in [MS Documentation](https://learn.microsoft.com/en-us/windows/powertoys/).
 
-# Nexus Dock
+# Nexus
 Nexus Dock is a customizable dock for Windows that allows users to add shortcuts and widgets for quick access. You can access it by going to Nexus _Preferences_ in tray or Dock context menu. Here are some of the customization options available:
 
 - Modules: Integrate widgets like a clock, weather forecast, CPU meter, etc.
@@ -41,8 +41,14 @@ completions, using either Tab or Shift+Tab to go vertically, or by using arrow k
 - UpArrow - HistorySearchBackward - Search for the previous item in the history that starts with the current input.
 
 # StartAllBack
-...
+StartAllBack is a versatile software that provides users with numerous configuration options to customize their experience. Configuration is accessible in taskbar context menu and start menu under Properties. Here's a breakdown of each configuration option:
 
-# WinMac Start Menu
+- Taskbar - brings back Windows 10 taskbar, with options to change position, choose taskbar style and tweak behaviour and transparency,
+- Tray Icons - choose flyout style, turn system icons on or off and hide/show system tray icons,
+- Explorer - choose between Win11, Win10 and Win7 (default) explorer styles, turn mica effect on top and bring back classic context menu (default).
+
+Keep in mind that StartAllBack is not a free software and requires license to run permanently. Free version will stop working after 100 days.
+
+# WinMac Menu
 Start Menu have been replaced with customized Power User Menu called WinX, which can be customized with [WinX Menu Editor](https://winaero.com/winx-menu-editor-v3-0/) made by Winaero. This utility only works with Windows 10 taskbar (which is part of WinMac by default).
 
