@@ -26,7 +26,7 @@ Nexus Dock is a customizable dock for Windows that allows users to add shortcuts
 - Appearance: You can adjust dock transparency, icons size, icon shadows, label settings, choose indicators for specific theme and dock position
 - Effects: Add special effects like magnification or bounce on mouse-over
 - Themes: You can choose from a variety of themes to change the look of your dock
-- Sounds: Assign sounds to different actions like clicking, removing an icon or recycling your bin
+- Sounds: Assign sounds to different actions like launching item, hiding dock or recycling your bin
 - Tasks: Adjust appearance of running tasks or permanently hide taskbar
 - Shortcuts: Add shortcuts to your favorite applications, files, and directories and show their content as list
 - About: Change Nexus preference window and dock context menus theme
