@@ -43,7 +43,7 @@ StartAllBack is a versatile software that provides users with numerous configura
 - Tray Icons - choose flyout style, turn system icons on or off and hide/show system tray icons,
 - Explorer - choose between 11, 10 and 7 (default) Explorer styles, turn mica effect on top and bring back classic context menu (default).
 
-Keep in mind that [StartAllBack](https://www.startallback.com) is not a free software and requires license to run permanently. Free version will stop working after 100 days.
+Keep in mind that [StartAllBack](https://www.startallback.com) is not a free software and requires license to run permanently. **Free version will stop working after 100 days.**
 
 # WinMac Menu
 Start Menu have been replaced with customized Power User Menu called WinX, which can be customized with [WinX Menu Editor](https://winaero.com/winx-menu-editor-v3-0/) made by Winaero. This utility only works with Windows 10 taskbar (which is part of WinMac by default).
