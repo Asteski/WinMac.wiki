@@ -31,7 +31,7 @@ Nexus Dock is a customizable dock for Windows that allows users to add shortcuts
 - Shortcuts: Add shortcuts to your favorite applications, files, and directories and show their content as list
 - About: Change Nexus preference window and dock context menus theme
 
-For more details ox Nexus Dock, please refer to [Winstep Documentation](https://www.winstep.net/nexus.asp).
+For more details on Nexus Dock, please refer to [Winstep Documentation](https://www.winstep.net/nexus.asp).
 
 # Terminal
 
