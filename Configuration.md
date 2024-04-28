@@ -20,7 +20,7 @@ PowerToys include many other utilities, which are all detailed in [MS Documentat
 # Nexus Dock
 Nexus Dock is a customizable dock for Windows that allows users to add shortcuts and widgets for quick access. You can access it by going to Nexus _Preferences_ in tray or Dock context menu. Here are some of the customization options available:
 
-- Modules: Integrate widgets like a clock, weather forecast, CPU meter, etc
+- Modules: Integrate widgets like a clock, weather forecast, CPU meter, etc.
 - Position: Place the dock on any edge of the screen and adjust its alignment
 - Behavior: Set the dock to auto-hide, stay on top, prevent dock overlapping or behave like a normal window
 - Appearance: You can adjust dock transparency, icons size, icon shadows, label settings, choose indicators for specific theme and dock position
