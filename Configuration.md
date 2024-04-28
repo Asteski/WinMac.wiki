@@ -29,13 +29,6 @@ Nexus Dock is a customizable dock for Windows that allows users to add shortcuts
 
 For more details on Nexus Dock, please refer to [Winstep Documentation](https://www.winstep.net/nexus.asp).
 
-# Terminal
-
-- Tab - MenuComplete - Complete the input if there is a single completion, otherwise complete the input by selecting from a menu of possible
-completions, using either Tab or Shift+Tab to go vertically, or by using arrow keys,
-- DownArrow - HistorySearchForward - Search for the next item in the history that starts with the current input,
-- UpArrow - HistorySearchBackward - Search for the previous item in the history that starts with the current input.
-
 # StartAllBack
 StartAllBack is a versatile software that provides users with numerous configuration options to customize their experience. Configuration is accessible in taskbar context menu and start menu under Properties. Here's a breakdown of each configuration option:
 
@@ -44,6 +37,13 @@ StartAllBack is a versatile software that provides users with numerous configura
 - Explorer - choose between 11, 10 and 7 (default) Explorer styles, turn mica effect on top and bring back classic context menu (default).
 
 Keep in mind that [StartAllBack](https://www.startallback.com) is not a free software and requires license to run permanently. **Free version will stop working after 100 days.**
+
+# Terminal
+
+- Tab - MenuComplete - Complete the input if there is a single completion, otherwise complete the input by selecting from a menu of possible
+completions, using either Tab or Shift+Tab to go vertically, or by using arrow keys,
+- DownArrow - HistorySearchForward - Search for the next item in the history that starts with the current input,
+- UpArrow - HistorySearchBackward - Search for the previous item in the history that starts with the current input.
 
 # WinMac Menu
 Start Menu have been replaced with customized Power User Menu called WinX, which can be customized with [WinX Menu Editor](https://winaero.com/winx-menu-editor-v3-0/) made by Winaero. This utility only works with Windows 10 taskbar (which is part of WinMac by default).
