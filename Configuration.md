@@ -16,17 +16,17 @@ PowerToys include many other utilities, which are all detailed in [MS Documentat
 # Nexus
 Nexus Dock is a customizable dock for Windows that allows users to add shortcuts and widgets for quick access. You can access it by going to Nexus _Preferences_ in tray or Dock context menu. Here are some of the customization options available:
 
-- Content: Minimize windows to the dock, combine dock icons, show/hide running applications and tray icons
-- Modules: Integrate widgets like a clock, weather forecast, CPU meter, etc.
-- Position: Place the dock on any edge of the screen and adjust its alignment
-- Behaviour: Set the dock to auto-hide, stay on top, prevent dock overlapping or behave like a normal window
-- Appearance: Adjust dock transparency, icons size, icon shadows, label settings, choose indicators for specific theme and dock position
-- Effects: Add special effects like magnification or bounce on mouse-over
-- Themes: You can choose from a variety of themes to change the look of your dock, and adjust dock colour and blur effect,
-- Sounds: Assign sounds to different actions like launching item, hiding dock or recycling your bin
-- Tasks: Adjust appearance of running tasks or permanently hide taskbar
-- Shortcuts: Add shortcuts to your favourite applications, files, and directories and show their content as list
-- About: Change Nexus preference window and dock context menus theme
+- Content - Minimize windows to the dock, combine dock icons, show/hide running applications and tray icons
+- Modules - Integrate widgets like a clock, weather forecast, CPU meter, etc.
+- Position - Place the dock on any edge of the screen and adjust its alignment
+- Behaviour - Set the dock to auto-hide, stay on top, prevent dock overlapping or behave like a normal window
+- Appearance - Adjust dock transparency, icons size, icon shadows, label settings, choose indicators for specific theme and dock position
+- Effects - Add special effects like magnification or bounce on mouse-over
+- Themes - You can choose from a variety of themes to change the look of your dock, and adjust dock colour and blur effect,
+- Sounds - Assign sounds to different actions like launching item, hiding dock or recycling your bin
+- Tasks - Adjust appearance of running tasks or permanently hide taskbar
+- Shortcuts - Add shortcuts to your favourite applications, files, and directories and show their content as list
+- About - Change Nexus preference window and dock context menus theme
 
 For more details on Nexus Dock, please refer to [Winstep Documentation](https://www.winstep.net/nexus.asp).
 
