@@ -20,9 +20,9 @@ Nexus Dock is a customizable dock for Windows that allows users to add shortcuts
 - Modules - integrate widgets like a clock, weather forecast, CPU meter, etc.
 - Position - place the dock on any edge of the screen and adjust its alignment
 - Behaviour - set the dock to auto-hide, stay on top, prevent dock overlapping or behave like a normal window
-- Appearance - adjust dock transparency, icons size, icon shadows, label settings, choose indicators for specific theme and dock position
+- Appearance - adjust dock transparency, dock colour and blur effect, icons size, icon shadows, label settings, choose indicators for specific theme and dock position,
 - Effects - add special effects like magnification or bounce on mouse-over
-- Themes - you can choose from a variety of themes to change the look of your dock, and adjust dock colour and blur effect,
+- Themes - you can choose from a variety of themes to change the look of your dock,
 - Sounds - assign sounds to different actions like launching item, hiding dock or recycling your bin
 - Tasks - adjust appearance of running tasks or permanently hide taskbar
 - Shortcuts - add shortcuts to your favourite applications, files, and directories and show their content as list
