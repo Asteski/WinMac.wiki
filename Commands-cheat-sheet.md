@@ -81,5 +81,5 @@ These commands are part of Terminal (Powershell) by default:
 - *user/getuser* - list all users
 - *user/getuser username* - show specific user
 - *adduser username* - add new user account
-- *rmuser username* - removes user account
+- *rmuser username* - remove user account
 - *passwd username* - assign or change user account password
