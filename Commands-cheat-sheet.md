@@ -8,7 +8,7 @@ WinMac provides new and most of the commonly used MacOS/Linux commands to Window
 - *psversion, version, psver* - shows current Powershell version
 - *battery* - battery info
 - *computerinfo, info* - shows computer and bios details
-- *printenv, setenv, rmenv* - environment variable management functions
+- *env/printenv, setenv, rmenv* - environment variable management functions
 - *apt, brew* - package manager (winget aliases)
 - *random* - generate random string
 - *user/getuser, adduser, rmuser, passwd* - User management
