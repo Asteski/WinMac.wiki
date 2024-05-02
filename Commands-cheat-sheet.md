@@ -36,7 +36,7 @@ These commands are part of Terminal (Powershell) by default:
 - *mkdir* - create folder
 - *mv* - move file/folder
 - *cp* - copy file/folder
-- *rm* - remove file/folder
+- *rm, rmdir* - remove file/folder
 - *clear* - clear terminal
 - *cat* - show file content in Terminal
 - *echo* - print string or variable
