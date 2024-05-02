@@ -11,6 +11,7 @@ WinMac provides new and most of the commonly used MacOS/Linux commands to Window
 - *printenv, setenv, rmenv* - environment variable management functions
 - *apt, brew* - package manager (winget aliases)
 - *random* - generate random string
+- *user/getuser, adduser, rmuser, passwd* - User management
 
 # Linux/MacOS-like commands
 
@@ -74,3 +75,11 @@ These commands are part of Terminal (Powershell) by default:
 
 - *random* - get random string with 10 char length
 - *random 32* - get random string with 32 char length
+
+## user
+
+- *user/getuser* - list all users
+- *user/getuser username* - show specific user
+- *adduser username* - add new user account
+- *rmuser username* - removes user account
+- *passwd username* - assign or change user account password
