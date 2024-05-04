@@ -49,8 +49,8 @@ These commands are part of Terminal (Powershell) by default:
 - *wl* - winget list
 - *wr* - winget uninstall
 - *ws* - winget search
-- *ww* - winget show
 - *wu* - winget upgrade
+- *ww* - winget show
 
 # Examples
 
