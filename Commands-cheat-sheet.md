@@ -12,7 +12,7 @@ WinMac provides new and most of the commonly used MacOS/Linux commands to Window
 - *apt, brew* - package manager (winget aliases)
 - *random* - generate random string
 - *user/getuser, adduser, rmuser, passwd* - User management
-- test-admin - check terminal session elevation status
+- *test-admin* - check terminal session elevation status
 
 # Linux/MacOS-like commands
 
