@@ -9,5 +9,5 @@ Additional utilities I tested and recommend to check out:
 - [Oh My Posh](https://ohmyposh.dev/) is a feature-rich prompt theme engine for Powershell,
 - [WinXCorners](https://github.com/vhanla/winxcorners) allows you to assign events to trigger on your main monitor corners, it activates when you move your mouse cursor to your screen edges,
 - [AltSnap](https://github.com/RamonUnch/AltSnap) to move and resize windows by using the Alt key,
-- [Window switcher](https://github.com/sigoden/window-switcher) Easily switch between windows of the same app with Alt+`,
+- [Window Switcher](https://github.com/sigoden/window-switcher) to easily switch between windows of the same app with Alt+`,
 - [Twinkle Tray](https://github.com/xanderfrangos/twinkle-tray) to control brightness of multiple monitors from tray icon.
