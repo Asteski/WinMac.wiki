@@ -42,6 +42,7 @@ These commands are part of Terminal (Powershell) by default:
 - *cat* - show file content in Terminal
 - *echo* - print string or variable
 - *zip* - manage zip files
+- *whoami* - show current username
 
 # Winget aliases
 
