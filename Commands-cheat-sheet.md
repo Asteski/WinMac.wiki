@@ -18,7 +18,7 @@ WinMac provides new and most of the commonly used MacOS/Linux commands to Window
 
 New Linux-like commands that are added as part of WinMac:
 - *ditto* - copy folder content to another folder
-- *grep* - search strings in files and files content in current directory (-r flag included)
+- *grep* - search strings in files and files content in current directory
 - *killall, kill* - terminate process
 - *ll, la* - show directory content
 - *top* - list top 10 CPU intensive processes
