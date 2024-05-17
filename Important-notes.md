@@ -4,4 +4,4 @@ For the most reliable deployment process, I recommend to have the latest version
 - Powershell Core
 - Winget
 
-Other OS versions like dev and canary channel won't be tested nor troubleshoot for WinMac.
+Other OS versions like dev and canary won't be tested nor troubleshoot for WinMac.
