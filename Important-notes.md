@@ -1,6 +1,6 @@
 For the most reliable deployment process, I recommend to have the latest versions of:
 
-- Windows 11 Home/Pro - latest stable version only
+- Windows 11 Home or Professional - stable version only
 - Powershell Core
 - Winget
 
