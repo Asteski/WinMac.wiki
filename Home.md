@@ -25,5 +25,6 @@ Please support creators however you can for their wonderful work!
 
 # Planned features
 
-- Droptop Four theme,
+- Tasklist object to resemble top-level menus of macOS menu bar,
+- more Dock customization,
 - more functions.
