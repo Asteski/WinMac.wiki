@@ -25,5 +25,5 @@ Please support creators however you can for their wonderful work!
 
 # Planned features
 
-- WinMac theme,
+- Droptop Four theme,
 - more functions.
