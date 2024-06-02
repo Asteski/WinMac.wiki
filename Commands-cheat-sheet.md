@@ -15,7 +15,7 @@ WinMac provides new and most of the commonly used MacOS/Linux commands to Window
 - *user/getuser, adduser, rmuser, passwd* - User management
 - *test-admin* - check terminal session elevation status
 - *ld* to list only directories in current folder
-- *l* - _ld_ alias
+- *l* - _ls_ alias
 - *c* - _cd .._ alias
 
 # Linux/MacOS-like commands
