@@ -2,6 +2,7 @@ WinMac provides new and most of the commonly used MacOS/Linux commands to Window
 
 # WinMac commands
 
+- *run, lnk* - run program shortcuts from _Programs_ folder
 - *history, hist* - history of commands used in current and older sessions
 - *note, np* - notepad text editor alias
 - *open, of* - function that opens current, specified folder/directory or root folder of specific file in Explorer
