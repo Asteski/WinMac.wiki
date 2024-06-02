@@ -15,8 +15,8 @@ WinMac provides new and most of the commonly used MacOS/Linux commands to Window
 - *user/getuser, adduser, rmuser, passwd* - User management
 - *test-admin* - check terminal session elevation status
 - *ld* to list only directories in current folder
-- *l* - _ls_ alias
-- *c* - _cd .._ alias
+- *stack* - create stack in Stahky directory
+
 
 # Linux/MacOS-like commands
 
@@ -53,7 +53,7 @@ These commands are part of Terminal (Powershell) by default:
 I recommend to check [Keyboard shortcuts](https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec) to find default keybindings in Windows. 
 You can modify them or add custom ones using [Keyboard Manager utility](https://learn.microsoft.com/en-us/windows/powertoys/keyboard-manager) in PowerToys. 
 
-# Winget aliases
+# Other aliases
 
 - *wi* - winget install
 - *wl* - winget list
@@ -61,6 +61,8 @@ You can modify them or add custom ones using [Keyboard Manager utility](https://
 - *ws* - winget search
 - *wu* - winget upgrade
 - *ww* - winget show
+- *l* - _ls_ alias
+- *c* - _cd .._ alias
 
 # Examples
 
