@@ -39,6 +39,10 @@ StartAllBack is a versatile software that provides users with numerous configura
 
 Keep in mind that [StartAllBack](https://www.startallback.com) is not a free software and requires license to run permanently. **Free version will stop working after 100 days.**
 
+# Stahky
+
+...
+
 # Terminal
 
 - Tab - MenuComplete - complete the input if there is a single completion, otherwise complete the input by selecting from a menu of possible
