@@ -41,7 +41,11 @@ Keep in mind that [StartAllBack](https://www.startallback.com) is not a free sof
 
 # Stahky
 
-...
+Configuration file is part of Stahky installation directory, which you can access using _stack go_ command. It also includes _config_ subfolder, with config templates and predefined shortcuts.
+
+[Usage description](https://github.com/joedf/stahky?tab=readme-ov-file#usage)
+
+Set 
 
 # Terminal
 
