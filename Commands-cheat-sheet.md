@@ -4,7 +4,7 @@ WinMac provides new and most of the commonly used MacOS/Linux commands to Window
 
 - *run, lnk* - run program shortcuts from _Programs_ folder
 - *history, hist* - history of commands used in current and older sessions
-- *note, np* - notepad text editor alias
+- *stack* - create stack in Stahky directory
 - *open, of* - function that opens current, specified folder/directory or root folder of specific file in Explorer
 - *psversion, version, psver* - shows current Powershell version
 - *battery* - battery info
@@ -15,8 +15,6 @@ WinMac provides new and most of the commonly used MacOS/Linux commands to Window
 - *user/getuser, adduser, rmuser, passwd* - User management
 - *test-admin* - check terminal session elevation status
 - *ld* to list only directories in current folder
-- *stack* - create stack in Stahky directory
-
 
 # Linux/MacOS-like commands
 
@@ -55,6 +53,7 @@ You can modify them or add custom ones using [Keyboard Manager utility](https://
 
 # Other aliases
 
+- *note, np* - notepad
 - *wi* - winget install
 - *wl* - winget list
 - *wr* - winget uninstall
