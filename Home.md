@@ -25,6 +25,6 @@ Please support creators however you can for their wonderful work!
 
 # Planned features
 
-- Tasklist object to resemble top-level menus of macOS menu bar,
-- more Dock customization,
+- Modern OS theme,
+- more Dock themes,
 - more functions.
