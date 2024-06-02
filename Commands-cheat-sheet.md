@@ -96,3 +96,9 @@ You can modify them or add custom ones using [Keyboard Manager utility](https://
 - *adduser username* - add new user account
 - *rmuser username* - remove user account
 - *passwd username* - assign or change user account password
+
+## stack
+
+- *stack <directory>* - create Stack shortcut for specific directory
+- *stack .* - create Stack shortcut for current directory
+- *stack go* - go to Stahky directory
