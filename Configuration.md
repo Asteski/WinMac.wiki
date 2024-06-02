@@ -45,7 +45,7 @@ Configuration file is part of Stahky installation directory, which you can acces
 
 [Usage description](https://github.com/joedf/stahky?tab=readme-ov-file#usage)
 
-Set _iconSize=-1_ in stahky.ini for no icons in menu.
+Set _iconSize=-1_ in _stahky.ini_ for no icons in menu.
 
 # Terminal
 
