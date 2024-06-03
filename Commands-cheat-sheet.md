@@ -101,4 +101,4 @@ You can modify them or add custom ones using [Keyboard Manager utility](https://
 
 - *stack C:\Users\username\Favorites* - create Stack shortcut for specific directory
 - *stack .* - create Stack shortcut for current directory
-- *stack go* - go to Stahky directory
+- *stack go* - go to Stahky directory in Explorer.
