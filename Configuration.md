@@ -47,6 +47,8 @@ Configuration file is part of Stahky installation directory, which you can acces
 
 Set _iconSize=-1_ in _stahky.ini_ for no icons in menu.
 
+WinX Editor can be used to create control panel shortcuts or other customized shortcuts.
+
 # Terminal
 
 - Tab - MenuComplete - complete the input if there is a single completion, otherwise complete the input by selecting from a menu of possible
