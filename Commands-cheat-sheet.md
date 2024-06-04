@@ -45,6 +45,7 @@ These commands are part of Terminal (Powershell) by default:
 - *echo* - print string or variable
 - *zip* - manage zip files
 - *whoami* - show current username
+- *curl* - download files
 
 # Keyboard shortcuts
 
