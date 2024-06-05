@@ -14,7 +14,8 @@ WinMac provides new and most of the commonly used MacOS/Linux commands to Window
 - *random* - generate random string
 - *user/getuser, adduser, rmuser, passwd* - User management
 - *test-admin* - check terminal session elevation status
-- *ld* to list only directories in current folder
+- *ld* to list directories in current folder
+- *find/fi* - search for files in current directory recursively
 
 # Linux/MacOS-like commands
 
