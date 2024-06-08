@@ -19,7 +19,7 @@ For more information on how to configure each of the components you can go to li
 - [Everything home page](https://www.voidtools.com/)
 - [Nexus home page](https://www.winstep.net/nexus.asp)
 
-Keep in mind that StartAllBack is not a free software and requires license to run permanently. **Free version will stop working after 100 days. **
+Keep in mind that StartAllBack is not a free software and requires license to run permanently. **Free version will stop working after 100 days.**
 
 Please support creators however you can for their wonderful work!
 
