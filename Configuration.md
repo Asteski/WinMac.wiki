@@ -9,7 +9,7 @@ Microsoft PowerToys is a set of utilities designed to enhance productivity and c
 - [Image Resizer](https://learn.microsoft.com/en-us/windows/powertoys/image-resizer) - right click from File Explorer and instantly resize one or many images
 - [Color Picker](https://learn.microsoft.com/en-us/windows/powertoys/color-picker) - activated with Win+C
 - [Advanced Paste](https://learn.microsoft.com/en-us/windows/powertoys/advanced-paste) - activated with Ctrl+Shift+V
-- [Everything](https://github.com/lin-ycv/EverythingPowerToys) plugin for PowerToys Run, which is activated with ?
+- [Everything](https://github.com/lin-ycv/EverythingPowerToys) - quick search plugin for PowerToys Run, activated with ?
 
 PowerToys include many other utilities, which are all detailed in [MS Documentation](https://learn.microsoft.com/en-us/windows/powertoys/).
 
