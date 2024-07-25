@@ -25,6 +25,7 @@ Please support creators however you can for their wonderful work!
 
 # Planned features
 
+- Windows 11 24H2 support,
 - Windows on ARM support,
 - Auto Dark Mode toggle theme script,
 - Stage Manager,
