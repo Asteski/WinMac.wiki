@@ -25,6 +25,7 @@ Please support creators however you can for their wonderful work!
 
 # Planned features
 
-- Modern OS theme,
-- more Dock themes,
+- Windows on ARM support,
+- Auto Dark Mode toggle theme script,
+- Stage Manager,
 - more functions.
