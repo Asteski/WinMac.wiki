@@ -56,14 +56,13 @@ You can modify them or add custom ones using [Keyboard Manager utility](https://
 # Other aliases
 
 - *note, np* - notepad
+- *c* - _cd .._ alias
 - *wi* - winget install
 - *wl* - winget list
 - *wr* - winget uninstall
 - *ws* - winget search
 - *wu* - winget upgrade
 - *ww* - winget show
-- *l* - _ls_ alias
-- *c* - _cd .._ alias
 
 # Examples
 
