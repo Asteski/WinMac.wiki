@@ -50,6 +50,14 @@ These commands are part of Terminal (Powershell) by default:
 
 # Keyboard shortcuts
 
+WinMac deploys familair macOS keyboard shortcuts usign AutoHotkey scripts, which were programmed to run on every log on, using Task Scheduler.
+
+- _alt+`_ - switch between the windows of the app you're currently using,
+- _alt+m_ - minimize currently focused window,
+- _ctrl+alt+m_ - minimize all windwos,
+- _ctrl+alt+esc_ - end task(s) of currently focused window.
+- _ctrl+alt+d_ - show or hide Dock (part of Winstep Nexus configuration)
+
 I recommend to check [Keyboard shortcuts](https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec) to find default keybindings in Windows. 
 You can modify them or add custom ones using [Keyboard Manager utility](https://learn.microsoft.com/en-us/windows/powertoys/keyboard-manager) in PowerToys. 
 
@@ -106,7 +114,7 @@ You can modify them or add custom ones using [Keyboard Manager utility](https://
 
 ## grep
 
-- *grep string* or *grep "hello world"* - search for specific string in files in current folder
+- *grep string* or *grep "hello world"* or *grep "show this $value"* - search for specific string in files in current folder
 - *grep string -r* or *grep -r string* - search for specific string in files recursively
 - *grep string -f* or *grep string -e* - include (-f) or exclude (-e) specific files or file extensions in search for current folder:
     - *grep string -f/-e file1.ps1*
