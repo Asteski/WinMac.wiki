@@ -52,10 +52,10 @@ These commands are part of Terminal (Powershell) by default:
 
 WinMac deploys familair macOS keyboard shortcuts usign AutoHotkey scripts, which were programmed to run on every log on, using Task Scheduler.
 
-- _alt+`_ - switch between the windows of the app you're currently using,
+- _alt+`_ - switch between the windows of currently focused app,
 - _alt+m_ - minimize currently focused window,
 - _ctrl+alt+m_ - minimize all windows,
-- _ctrl+alt+esc_ - end task(s) of currently focused window,
+- _ctrl+alt+esc_ - end task(s) of currently focused app,
 - _ctrl+alt+d_ - show or hide Dock (defined and configurable in Winstep Nexus).
 
 I recommend to check [Keyboard shortcuts](https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec) to find default keybindings in Windows. 
