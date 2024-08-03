@@ -111,6 +111,6 @@ You can modify them or add custom ones using [Keyboard Manager utility](https://
 - *grep string -f* or *grep string -e* - include (-f) or exclude (-e) specific files or file extensions in search for current folder:
 
 *grep string -f/-e file1.ps1*
-*grep string -f/-e file1.ps1,file2.md
+*grep string -f/-e file1.ps1,file2.md*
 *grep string -f/-e *.ps1*
 *grep string -f/-e *.ps1,*.md*
