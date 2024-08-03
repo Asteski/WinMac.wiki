@@ -50,7 +50,7 @@ These commands are part of Terminal (Powershell) by default:
 
 # Keyboard shortcuts
 
-WinMac deploys familair macOS keyboard shortcuts usign AutoHotkey scripts, which were programmed to run on every log on, using Task Scheduler.
+WinMac deploys familiar macOS keyboard shortcuts with AutoHotkey scripts, which were programmed to run at every log on using Task Scheduler.
 
 - _alt+`_ - switch between the windows of currently focused app,
 - _alt+m_ - minimize currently focused window,
@@ -58,8 +58,13 @@ WinMac deploys familair macOS keyboard shortcuts usign AutoHotkey scripts, which
 - _ctrl+alt+esc_ - end task(s) of currently focused app,
 - _ctrl+alt+d_ - show or hide Dock (defined and configurable in Winstep Nexus).
 
-I recommend to check [Keyboard shortcuts](https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec) to find default keybindings in Windows. 
-You can modify them or add custom ones using [Keyboard Manager utility](https://learn.microsoft.com/en-us/windows/powertoys/keyboard-manager) in PowerToys. 
+Recommended shortcuts to set up in PowerToys Keyboard Manager:
+
+- *ctrl + q* → to → *ctrl + w* - close tab
+- *ctrl + alt + q* → to → *alt + F4* - close window
+- *ctrl + alt + f* → to → *F11* - toggle full screen mode
+
+I also recommend to check [Windows Keyboard shortcuts](https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec) to find default keybindings in Windows. 
 
 # Other aliases
 
