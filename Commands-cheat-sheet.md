@@ -103,3 +103,13 @@ You can modify them or add custom ones using [Keyboard Manager utility](https://
 - *stack C:\Users\username\Favorites* - create Stack shortcut for specific directory
 - *stack .* - create Stack shortcut for current directory
 - *stack go* - go to Stahky directory in Explorer
+
+## grep
+
+- *grep string* or *grep "hello world" - search for specific string in files in current folder
+- *grep string -r* or *grep -r string* - search for specific string in files recursively
+- *grep string -f* or *grep string -e* - include (-f) or exclude (-e) specific files or file extensions in search for current folder:
+
+*grep string -f/-e file1.ps1,file2.
+
+*grep string -f/-e
