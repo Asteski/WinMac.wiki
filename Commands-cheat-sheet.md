@@ -120,3 +120,7 @@ I also recommend to check [Windows Keyboard shortcuts](https://support.microsoft
     - *grep string -f/-e file1.ps1,file2.md*
     - *grep string -f/-e \*.ps1*
     - *grep string -f/-e \*.ps1,\*.md*
+
+## find
+
+- *find string* - search for file that includes specific string recursively
