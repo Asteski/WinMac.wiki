@@ -124,5 +124,5 @@ I also recommend to check [Windows Keyboard shortcuts](https://support.microsoft
 ## find
 
 - *find string* - search for file that includes specific string recursively
-- *find /*.json* - search for file that have specific extension recursively
-- *find string/*.json* - search for file that includes specific string and have specific extension recursively
+- *find \*.json* - search for file that have specific extension recursively
+- *find string\*.json* - search for file that includes specific string and have specific extension recursively
