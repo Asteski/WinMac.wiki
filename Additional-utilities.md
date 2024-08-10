@@ -1,6 +1,5 @@
 Additional utilities I tested and recommend to check out:
 
-- [WinX Menu Editor](https://winaero.com/winx-menu-editor-v3-0/) to edit WinX Menu entries, 
 - [Quicklook](https://github.com/QL-Win/QuickLook) resembles Peak utility from PowerToys, but can be called out using only space like on MacOS,
 - [Eartrumpet](https://eartrumpet.app/) is a great replacement for standard audio tray panel, that allows to control volume for all running apps,
 - [Auto Dark Mode](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode) is a theme automation tool,
@@ -12,4 +11,5 @@ Additional utilities I tested and recommend to check out:
 - [Droptop Four](https://droptopfour.com/) is a dropdown menu bar & app launcher for [Rainmeter](https://www.rainmeter.net/),
 - [Far Manager](https://www.farmanager.com/) is a program for managing files and archives in Terminal,
 - [Web Search PTRun Shortcut](https://github.com/Daydreamer-riri/PowerToys-Run-WebSearchShortcut) is a PowerToys plugin to type and run a specific search engine via keyword prefixes,
-- [ChatGPT PTRun Shortcut](https://github.com/ferraridavide/ChatGPTPowerToys) is a ChatGPT plugin for PowerToys Run.
+- [ChatGPT PTRun Shortcut](https://github.com/ferraridavide/ChatGPTPowerToys) is a ChatGPT plugin for PowerToys Run,
+- [WinX Menu Editor](https://winaero.com/winx-menu-editor-v3-0/) to edit WinX Menu entries.
