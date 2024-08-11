@@ -14,8 +14,7 @@ WinMac includes six major components:
 For more information on how to configure each of the components you can go to links below:
 
 - [PowerToys home page](https://learn.microsoft.com/en-us/windows/powertoys/)
-- [PowerToys utilities](https://learn.microsoft.com/en-us/windows/powertoys/#current-p
-owertoy-utilities)
+- [PowerToys utilities](https://learn.microsoft.com/en-us/windows/powertoys/#current-powertoy-utilities)
 - [Everything home page](https://www.voidtools.com/)
 - [StartAllBack home page](https://www.startallback.com/)
 - [AutoHotkey home page](https://autohotkey.com/)
