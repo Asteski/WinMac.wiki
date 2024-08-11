@@ -59,3 +59,5 @@ completions, using either Tab or Shift+Tab to go vertically, or by using arrow k
 # WinMac Menu
 Start Menu have been replaced with customized Power User Menu called WinX, which can be customized with [WinX Menu Editor](https://winaero.com/winx-menu-editor-v3-0/) made by Winaero. This utility only works with Windows 10 taskbar (which is part of WinMac by default).
 
+WiMac menu is triggered with windows key, both left and right mouse key, with different behavior for mouse clicks.
+
