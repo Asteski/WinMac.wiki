@@ -61,5 +61,5 @@ Start Menu have been replaced with customized Power User Menu called WinX, which
 
 WiMac menu is triggered with windows key, both left and right mouse key, with different behavior for mouse clicks.
 
-Each of the options can be run using with windows key combination, after windows key is released, like Win + t for Task manager, or Win + n for System settings.
+Each of the options can be run with windows key combination, after windows key is released, like Win + t for Task manager, or Win + n for System settings.
 
