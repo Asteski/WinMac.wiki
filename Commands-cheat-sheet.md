@@ -121,6 +121,7 @@ I also recommend to check [Windows Keyboard shortcuts](https://support.microsoft
     - *grep string -f/-e file1.ps1,file2.md*
     - *grep string -f/-e \*.ps1*
     - *grep string -f/-e \*.ps1,\*.md*
+- *grep string -rf* or *grep string -re* - include (-rf) or exclude (-re) specific files or file extensions in recursive search
 
 ## find
 
