@@ -28,6 +28,12 @@ Nexus Dock is a customizable dock for Windows that allows users to add shortcuts
 - Shortcuts - add shortcuts to your favourite applications, files, and directories and show their content as list
 - About - change Nexus preference window and dock context menus theme
 
+When Thumbnails for running app is enabled, it can cause some graphical issues (explorer top bar randomly flashes) for apps with mica effect enabled. To fix that, either disable Thumbnails in Nexus preferences in Advanced tab -> Performance Settings -> Advanced -> Disable window thumbnails, or disable mica effect (Taskbar Properties -> Explorer -> disable Mica effect on top.
+
+Nexus has a glitch, which doesn't loads correct dock separator on install, showing a default separator instead. To activate the correct one, simply go to Nexus Preferences -> Themes -> select desired or keep current theme and click apply.
+
+Recent Items content can be cleared by either going directly to Recent Items folder in Explorer, and deleting all files in it, or in StartAllBack Properties: Taskbar Properties -> Advanced -> Clear list for either items (files, folders) or programs (exe, lnk).
+
 For more details on Nexus Dock, please refer to [Winstep Documentation](https://www.winstep.net/nexus.asp).
 
 # StartAllBack
@@ -63,10 +69,10 @@ WiMac menu can be triggered with windows key, ctrl+esc, left, middle and right m
 
 You can choose to have both Classic and WinMac menu available at the same time, by installing WinMac Menu, enabling Start Menu option in taskbar properties (right click empty space on taskbar -> properties) and manipulating list of enabled tasks in Task Scheduler, by disabling behaviors with which you don't want to trigger WinMac Menu. Each of the tasks have distinct name, to recognize their behavior:
 
-CtrlEsc - ctrl+esc keyboard shortcut
-MiddleMouseButton - middle mouse button click on start menu orb
-StartButton - left mouse button click on start menu orb
-WindowsKey - windows key
+- CtrlEsc - ctrl+esc keyboard shortcut
+- MiddleMouseButton - middle mouse button click on start menu orb
+- StartButton - left mouse button click on start menu orb
+- WindowsKey - windows key
 
 Once modified, just simply restart your PC.
 
