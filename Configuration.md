@@ -30,9 +30,9 @@ Nexus Dock is a customizable dock for Windows that allows users to add shortcuts
 
 When Thumbnails for running app is enabled, it can cause some graphical issues (explorer top bar randomly flashes) for apps with mica effect enabled. To fix that, either disable Thumbnails in Nexus preferences in Advanced tab -> Performance Settings -> Advanced -> Disable window thumbnails, or disable mica effect (Taskbar Properties -> Explorer -> disable Mica effect on top.
 
-Nexus has a glitch, which doesn't loads correct dock separator on first run after installation, showing a default separator instead. To activate the correct one, simply go to Nexus Preferences -> Themes -> select desired or keep current theme and click apply.
+Nexus has a glitch, that doesn't load correct dock separator on fthe irst run after installation, showing a default separator instead. To activate the correct one, simply go to Nexus Preferences -> Themes -> select desired or keep current theme and click apply.
 
-Recent Items content can be cleared by either going directly to Recent Items folder in Explorer, and deleting all files in it, or in StartAllBack Properties: Taskbar Properties -> Advanced -> Clear list for either items (files, folders) or programs (exe, lnk).
+Recent Items content can be cleared by either going directly to Recent Items folder in Explorer by double-clicking Dock icon, and delete all files inside, or in StartAllBack Properties: Taskbar Properties -> Advanced -> Clear list for either items or programs.
 
 For more details on Nexus Dock, please refer to [Winstep Documentation](https://www.winstep.net/nexus.asp).
 
@@ -67,7 +67,7 @@ Start Menu have been replaced with customized Power User Menu called WinX, which
 
 WiMac menu can be triggered with windows key, ctrl+esc, left, middle and right mouse buttons, with different behavior for left and right mouse clicks.
 
-You can choose to have both Classic and WinMac menu available at the same time, by installing WinMac Menu, enabling Start Menu option in taskbar properties (right click empty space on taskbar -> properties) and manipulating list of enabled tasks in Task Scheduler by disabling tasks for behaviors, for which you don't want to trigger WinMac menu. Each of the tasks have distinct name, to recognize their behavior:
+You can choose to have both Classic and WinMac menu available at the same time, by installing WinMac Menu, enabling Start Menu option in taskbar properties (right click empty space on taskbar -> properties) and manipulating list of enabled tasks in Task Scheduler by disabling tasks of behaviors, for which you don't want to trigger WinMac menu. Each of the tasks have distinct name, to recognize their behavior:
 
 - CtrlEsc - ctrl+esc keyboard shortcut
 - MiddleMouseButton - middle mouse button click on start menu orb
