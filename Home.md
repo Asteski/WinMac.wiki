@@ -27,6 +27,5 @@ Please support creators however you can for their wonderful work!
 
 # Planned features
 
-- Windows on ARM support,
 - Auto Dark Mode toggle theme script,
 - more and improved functions.
