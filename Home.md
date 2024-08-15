@@ -28,4 +28,5 @@ Please support creators however you can for their wonderful work!
 # Planned features
 
 - Auto Dark Mode toggle theme script,
+- more keyboard shortcuts,
 - more and improved functions.
