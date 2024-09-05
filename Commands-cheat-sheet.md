@@ -2,6 +2,7 @@ WinMac provides new and most of the commonly used MacOS and Linux commands to Wi
 
 # WinMac commands
 
+- *l* - show directory content
 - *ls* - lists directory content horitzontally
 - *lls* - lists directory content horitzontally, incl. hidden files/folders
 - *run, lnk* - run program shortcuts from _Programs_ folder
@@ -38,7 +39,6 @@ These commands are part of Terminal (Powershell) by default:
 - *alias* - create Terminal alias
 - *pwd* - show current directory
 - *cd* - change directory
-- *l* - show directory content
 - *mkdir* - create folder
 - *mv* - move file/folder
 - *cp* - copy file/folder
