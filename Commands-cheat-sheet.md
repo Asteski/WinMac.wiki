@@ -2,9 +2,11 @@ WinMac provides new and most of the commonly used MacOS and Linux commands to Wi
 
 # WinMac commands
 
+- *ls* - lists directory content horitzontally
+- *lls* - lists directory content horitzontally, incl. hidden files/folders
 - *run, lnk* - run program shortcuts from _Programs_ folder
 - *history, hist* - history of commands used in current and older sessions
-- *stack* - create stack in Stahky directory
+- *stack* - create taskbar stack icon
 - *open, of* - function that opens current, specified folder/directory or root folder of specific file in Explorer
 - *psversion, version, psver* - shows current Powershell version
 - *battery* - battery info
@@ -14,7 +16,7 @@ WinMac provides new and most of the commonly used MacOS and Linux commands to Wi
 - *random* - generate random string
 - *user/getuser, adduser, rmuser, passwd* - User management
 - *test-admin* - check terminal session elevation status
-- *ld* to list directories in current folder
+- *ld* - list directories in current folder
 - *find/fi* - search for files in current directory recursively
 
 # Linux/MacOS-like commands
@@ -36,7 +38,7 @@ These commands are part of Terminal (Powershell) by default:
 - *alias* - create Terminal alias
 - *pwd* - show current directory
 - *cd* - change directory
-- *ls* - show directory content
+- *l* - show directory content
 - *mkdir* - create folder
 - *mv* - move file/folder
 - *cp* - copy file/folder
