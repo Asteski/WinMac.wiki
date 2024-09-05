@@ -7,7 +7,7 @@ WinMac provides new and most of the commonly used MacOS and Linux commands to Wi
 - *lls* - lists directory content horitzontally, incl. hidden files/folders
 - *run, lnk* - run program shortcuts from _Programs_ folder
 - *history, hist* - history of commands used in current and older sessions
-- *stack* - create taskbar stack icon
+- *stack* - create taskbar stack shortcut
 - *open, of* - function that opens current, specified folder/directory or root folder of specific file in Explorer
 - *psversion, version, psver* - shows current Powershell version
 - *battery* - battery info
