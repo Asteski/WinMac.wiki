@@ -51,6 +51,8 @@ Configuration file is part of Stahky installation directory, which you can acces
 
 [Usage description](https://github.com/joedf/stahky?tab=readme-ov-file#usage)
 
+Once custom stack shortcut is created, you can assign different icon in shortcut file properties.
+
 Set _iconSize=-1_ in _stahky.ini_ for no icons in menu.
 
 WinX Editor can be used to create control panel shortcuts or other customized shortcuts.
