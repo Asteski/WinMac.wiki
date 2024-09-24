@@ -1,5 +1,6 @@
 Additional utilities I tested and recommend to check out:
 
+- [Rectify11](https://github.com/Rectify11/Installer) improves UI consistency of Windows 11
 - [Quicklook](https://github.com/QL-Win/QuickLook) resembles Peak utility from PowerToys, but can be called out using only space like on MacOS,
 - [Eartrumpet](https://eartrumpet.app/) is a great replacement for standard audio tray panel, that allows to control volume for all running apps,
 - [Auto Dark Mode](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode) is a theme automation tool,
