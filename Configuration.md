@@ -71,14 +71,5 @@ Start Menu have been replaced with customized Power User Menu called WinX, which
 
 WiMac menu can be triggered with windows key, ctrl+esc, left, middle and right mouse buttons, with different behavior for left and right mouse clicks.
 
-You can choose to have both Classic and WinMac menu available at the same time, by installing WinMac Menu, enabling Start Menu option in taskbar properties (right click empty space on taskbar -> properties) and manipulating list of enabled tasks in Task Scheduler by disabling tasks of behaviors, for which you don't want to trigger WinMac menu. Each of the tasks have distinct name, to recognize their behavior:
-
-- CtrlEsc - ctrl+esc keyboard shortcut
-- MiddleMouseButton - middle mouse button click on start menu orb
-- StartButton - left mouse button click on start menu orb
-- WindowsKey - windows key
-
-Once modified, just simply restart your PC.
-
 Each of the options in WinMac Menu can be run with windows key combination, by pushing the other key after windows key is released, like Win + t for Task manager, Win + n for System settings, or Win + u + r to Restart.
 
