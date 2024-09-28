@@ -51,9 +51,9 @@ Configuration file is part of Stahky installation directory, which you can acces
 
 [Usage description](https://github.com/joedf/stahky?tab=readme-ov-file#usage)
 
-Once custom stack shortcut is created, you can assign different icon in shortcut file properties.
-Set _iconSize=-1_ in _stahky.ini_ for no icons in menu.
-WinX Editor can be used to create control panel shortcuts or other customized shortcuts.
+Once custom stack shortcut is created, you can assign different icon in shortcut file properties.\
+Set _iconSize=-1_ in _stahky.ini_ for no icons in menu.\
+WinX Editor can be used to create control panel shortcuts or other customized shortcuts.\
 Use [Super God Mode](https://github.com/ThioJoe/Windows-Super-God-Mode) to generate shortcuts to all special shell folders, named folders, task links, system settings, deep links, and URL protocols in Windows, which you can use as a context menu entries.
 
 # Terminal
