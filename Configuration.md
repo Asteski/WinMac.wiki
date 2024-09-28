@@ -32,7 +32,9 @@ When Thumbnails for running app is enabled, it can cause some graphical issues (
 
 Nexus has a glitch, that doesn't load correct dock separator on the first run after installation, showing a default separator instead. To activate the correct one, simply go to Nexus Preferences -> Themes -> select desired or keep current theme and click apply.
 
-Recent Items content can be cleared by either going directly to Recent Items folder in Explorer by double-clicking icon in Dock, and delete all files inside, or in StartAllBack Properties: Taskbar Properties -> Advanced -> Clear list for either items or programs.
+Recent Items content can be cleared using:
+- context menu of Recent Items icon in Dock,
+- StartAllBack Properties: Taskbar Properties -> Advanced -> Clear list for either items or programs.
 
 For more details on Nexus Dock, please refer to [Winstep Documentation](https://www.winstep.net/nexus.asp).
 
@@ -46,7 +48,6 @@ StartAllBack is a versatile software that provides users with numerous configura
 Keep in mind that [StartAllBack](https://www.startallback.com) is not a free software and requires license to run permanently. **Free version will stop working after 100 days.**
 
 # Stahky
-
 Configuration file is part of Stahky installation directory, which you can access using _stack go_ command. It also includes _config_ subfolder, with config templates and predefined shortcuts.
 
 [Usage description](https://github.com/joedf/stahky?tab=readme-ov-file#usage)
@@ -60,7 +61,6 @@ Use [Super God Mode](https://github.com/ThioJoe/Windows-Super-God-Mode) to gener
 WinX Editor can be used to create control panel shortcuts or other customized shortcuts.
 
 # Terminal
-
 - Tab - MenuComplete - complete the input if there is a single completion, otherwise complete the input by selecting from a menu of possible
 completions, using either Tab or Shift+Tab to go vertically, or by using arrow keys,
 - DownArrow - HistorySearchForward - search for the next item in the history that starts with the current input,
