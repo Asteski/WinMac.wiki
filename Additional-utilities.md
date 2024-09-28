@@ -14,3 +14,4 @@ Additional utilities I tested and recommend to check out:
 - [Web Search PTRun Shortcut](https://github.com/Daydreamer-riri/PowerToys-Run-WebSearchShortcut) is a PowerToys plugin to type and run a specific search engine via keyword prefixes
 - [ChatGPT PTRun Shortcut](https://github.com/ferraridavide/ChatGPTPowerToys) is a ChatGPT plugin for PowerToys Run
 - [WinX Menu Editor](https://winaero.com/winx-menu-editor-v3-0/) to edit WinX Menu entries
+- [Super God Mode](https://github.com/ThioJoe/Windows-Super-God-Mode) to generate shortcuts to all special shell folders, named folders, task links, system settings, deep links, and URL protocols in Windows
