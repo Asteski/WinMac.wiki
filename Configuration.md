@@ -37,7 +37,7 @@ Recent Items content can be cleared using:
 - context menu of Recent Items icon in Dock,
 - StartAllBack Properties: Taskbar Properties -> Advanced -> Clear list for either items or programs.
 
-For more details on Nexus Dock, please refer to [Winstep Documentation](https://www.winstep.net/nexus.asp).
+For more details on Nexus Dock, please visit [Winstep Documentation](https://www.winstep.net/nexus.asp).
 
 # StartAllBack
 StartAllBack is a versatile software that provides users with numerous configuration options to customize their experience. Configuration is accessible in taskbar context menu and start menu under Properties. Here's a breakdown of each configuration option:
