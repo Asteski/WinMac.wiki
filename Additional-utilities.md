@@ -1,6 +1,8 @@
 Additional utilities I tested and recommend to check out:
 
 - [Rectify11](https://github.com/Rectify11/Installer) improves UI consistency of Windows 11
+- [Visual Studio PT Run Plugin](https://github.com/davidegiacometti/PowerToys-Run-VisualStudio) is a PowerToys plugin to list Visual Studio projects
+- [Super God Mode](https://github.com/ThioJoe/Windows-Super-God-Mode) to generate shortcuts to all special shell folders, named folders, task links, system settings, deep links, and URL protocols in Windows
 - [Quicklook](https://github.com/QL-Win/QuickLook) resembles Peak utility from PowerToys, but can be called out using only space like on MacOS
 - [Eartrumpet](https://eartrumpet.app/) is a great replacement for standard audio tray panel, that allows to control volume for all running apps
 - [Auto Dark Mode](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode) is a theme automation tool
@@ -13,6 +15,4 @@ Additional utilities I tested and recommend to check out:
 - [Far Manager](https://www.farmanager.com/) is a program for managing files and archives in Terminal
 - [Web Search PT Run Plugin](https://github.com/Daydreamer-riri/PowerToys-Run-WebSearchShortcut) is a PowerToys plugin to type and run a specific search engine via keyword prefixes
 - [ChatGPT PT Run Plugin](https://github.com/ferraridavide/ChatGPTPowerToys) is a ChatGPT plugin for PowerToys Run
-- [Visual Studio PT Run Plugin](https://github.com/davidegiacometti/PowerToys-Run-VisualStudio) is a PowerToys plugin to list Visual Studio projects
 - [WinX Menu Editor](https://winaero.com/winx-menu-editor-v3-0/) to edit WinX Menu entries
-- [Super God Mode](https://github.com/ThioJoe/Windows-Super-God-Mode) to generate shortcuts to all special shell folders, named folders, task links, system settings, deep links, and URL protocols in Windows
