@@ -64,7 +64,3 @@ It is recommended to uninstall all components as an Administrator.
 Vim and Winstep Nexus will show prompt you need to click through to uninstall, as they do not support silent uninstallation process.
 
 For install/uninstall overview, you can read through logs that are genenerated in *log* sub-folder in WinMac folder.
-
-Shell corners style option can enforce specific corners style on windows, context menus and other flyouts menu if possible.
-
-By choosing theme style, you tell WinMac deployment script to which mode you want installer to adapt its components themeing to.
