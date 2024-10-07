@@ -1,3 +1,5 @@
+## Installation guide
+
 **WinMac** includes centralized method of managing installation and uninstallation process of all its components. With *EasyLauncher*, you can run both fully in terminal or with help of GUI launcher, which will make deloyment much easier. It is recommended to install/uninstall components as an Administartor, but for some of them it is mandatory to do so and for *Dock* (Winstep Nexus) it is mandatory to install in *non-elevated (user) session*. 
 
 In order to ensure successfull deployment process, it is mandatory to run script in Powershell 7 (**not Windows Powershell!**). You can install it either [manually](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.4) or by using winget command: *winget install microsoft.powershell*. Everything else (including [Nuget](https://learn.microsoft.com/en-us/powershell/gallery/powershellget/supported-repositories?view=powershellget-3.x) and [Winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/)) will be installed automatically, if not already installed.
@@ -66,11 +68,3 @@ For install/uninstall overview, you can read through logs that are genenerated i
 Shell corners style option can enforce specific corners style on windows, context menus and other flyouts menu if possible.
 
 By choosing theme style, you tell WinMac deployment script to which mode you want installer to adapt its components themeing to.
-
-## Uninstallation details
-
-It is recommended to uninstall all components as an Administrator.
-
-Vim and Winstep Nexus will show prompt you need to click through to uninstall, as they do not support silent uninstallation process.
-
-For install/uninstall overview, you can read through logs that are genenerated in *log* sub-folder in WinMac folder.
