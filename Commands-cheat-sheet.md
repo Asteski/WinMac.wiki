@@ -73,6 +73,7 @@ I also recommend to check [Windows Keyboard shortcuts](https://support.microsoft
 - *ws* - winget search
 - *wu* - winget upgrade
 - *ww* - winget show
+- *ss* - search-string
 
 # Examples
 
@@ -123,7 +124,7 @@ I also recommend to check [Windows Keyboard shortcuts](https://support.microsoft
     - *grep string -f/-e file1.ps1,file2.md*
     - *grep string -f/-e \*.ps1*
     - *grep string -f/-e \*.ps1,\*.md*
-- *grep string -rf* or *grep string -re* - include (-rf) or exclude (-re) specific files or file extensions in recursive search
+- *grep string -r -f/-e* or *grep -r string -f/-e* - include (-f) or exclude (-e) specific files or file extensions in recursive search
 
 ## find
 
