@@ -66,7 +66,7 @@ I also recommend to check [Windows Keyboard shortcuts](https://support.microsoft
 # Other aliases
 
 - *note, np* - notepad
-- *c* - _cd .._ alias
+- *c* - set-location ..
 - *wi* - winget install
 - *wl* - winget list
 - *wr* - winget uninstall
