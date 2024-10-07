@@ -49,6 +49,7 @@ These commands are part of Terminal (Powershell) by default:
 - *zip* - manage zip files
 - *whoami* - show current username
 - *curl* - download files
+- *gc* - get-content alias
 
 # Keyboard shortcuts
 
