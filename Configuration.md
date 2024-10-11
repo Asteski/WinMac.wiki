@@ -70,7 +70,13 @@ completions, using either Tab or Shift+Tab to go vertically, or by using arrow k
 # WinMac Menu
 Start Menu have been replaced with customized Power User Menu called WinX, which can be customized with [WinX Menu Editor](https://winaero.com/winx-menu-editor-v3-0/) made by Winaero. This utility only works with Windows 10 taskbar (which is part of WinMac by default).
 
-WiMac menu can be triggered with windows key, ctrl+esc, left, middle and right mouse buttons, with different behavior for left and right mouse clicks.
+WiMac menu can be triggered with windows key, ctrl+esc, left, middle and right mouse buttons, with different behavior for left and right mouse clicks. You can assign different start menus to different keyboard shortcuts by disabling specific binary in Task Scheduler mentioned below.
 
 Each of the options in WinMac Menu can be run with windows key combination, by pushing the other key after windows key is released, like Win + t for Task manager, Win + n for System settings, or Win + u + r to Restart.
 
+# Task Scheduler
+
+Each binary file have been configured as tasks, that run on each user login. WinMac task group includes:
+- KeyShortcuts - custom keyboard shortcuts programmed using AutoHotkey, described in [Commands cheat sheet](https://github.com/Asteski/WinMac/wiki/Commands-cheat-sheet#keyboard-shortcuts)
+- WindowsKey - C# program to trigger WinX menu, using Win key, while keeping default and custom shortcuts with Win key supported
+- StartButton - every WinX/Classic start menu call, using keys mentioned in [WinMac menu topic](https://github.com/Asteski/WinMac/wiki/Configuration#winmac-menu).
