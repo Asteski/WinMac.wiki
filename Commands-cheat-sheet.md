@@ -63,7 +63,6 @@ I recommend to check [Windows Keyboard shortcuts](https://support.microsoft.com/
 # Other aliases
 
 - *note, np* - notepad
-- *c* - set-location ..
 - *wi* - winget install
 - *wl* - winget list
 - *wr* - winget uninstall
