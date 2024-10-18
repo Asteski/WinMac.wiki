@@ -3,19 +3,20 @@ WinMac provides new and most of the commonly used MacOS and Linux commands to Wi
 # WinMac commands
 
 - *l, ll, ls, la, ld, lf* - show directory content
-- *run, lnk* - run program shortcuts from _Programs_ folder
-- *history, hist, h* - history of commands used in current and older sessions
-- *stack* - create taskbar stack shortcut
+- *cd, c, cc, ..2, ..3, ..4, ..5* - change directory
 - *open, of* - function that opens current, specified folder/directory or root folder of specific file in Explorer
-- *psversion, version, psver* - shows current Powershell version
+- *apt, brew* - package manager (winget aliases)
+- *history, hist, h* - history of commands used in current and older sessions
+- *find/fi* - search for files in current directory recursively
+- *stack* - create taskbar stack shortcut
+- *run, lnk* - run program shortcuts from _Programs_ folder
 - *battery* - battery info
 - *computerinfo, info* - shows computer and bios details
 - *env/printenv, setenv, rmenv* - environment variable management functions
-- *apt, brew* - package manager (winget aliases)
 - *random* - generate random string
 - *user/getuser, adduser, rmuser, passwd* - User management
 - *test-admin* - check terminal session elevation status
-- *find/fi* - search for files in current directory recursively
+- *psversion, version, psver* - shows current Powershell version
 
 # Linux/MacOS-like commands
 
@@ -34,7 +35,6 @@ New Linux-like commands that are added as part of WinMac:
 These commands are part of Terminal (Powershell) by default:
 - *alias* - create Terminal alias
 - *pwd* - show current directory
-- *cd, c, cc, ..2, ..3, ..4, ..5* - change directory
 - *mkdir* - create folder
 - *mv* - move file/folder
 - *cp* - copy file/folder
