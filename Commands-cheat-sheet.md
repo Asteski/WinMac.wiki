@@ -4,10 +4,10 @@ WinMac provides new and most of the commonly used MacOS and Linux commands to Wi
 
 - *l, ll, ls, la, ld, lf* - show directory content
 - *cd, c, cc, ..2, ..3, ..4, ..5* - change directory
-- *open, of* - function that opens current, specified folder/directory or root folder of specific file in Explorer
+- *of, open* - function that opens current, specified folder/directory or root folder of specific file in Explorer
 - *apt, brew* - package manager (winget aliases)
-- *history, hist, h* - history of commands used in current and older sessions
 - *find/fi* - search for files in current directory recursively
+- *history, hist, h* - history of commands used in current and older sessions
 - *stack* - create taskbar stack shortcut
 - *run, lnk* - run program shortcuts from _Programs_ folder
 - *battery* - battery info
