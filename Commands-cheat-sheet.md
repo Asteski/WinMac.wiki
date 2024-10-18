@@ -15,7 +15,6 @@ WinMac provides new and most of the commonly used MacOS and Linux commands to Wi
 - *random* - generate random string
 - *user/getuser, adduser, rmuser, passwd* - User management
 - *test-admin* - check terminal session elevation status
-- *ld* - list directories in current folder
 - *find/fi* - search for files in current directory recursively
 
 # Linux/MacOS-like commands
@@ -35,7 +34,7 @@ New Linux-like commands that are added as part of WinMac:
 These commands are part of Terminal (Powershell) by default:
 - *alias* - create Terminal alias
 - *pwd* - show current directory
-- *cd* - change directory
+- *cd, c, cc, ..2, ..3, ..4, ..5* - change directory
 - *mkdir* - create folder
 - *mv* - move file/folder
 - *cp* - copy file/folder
