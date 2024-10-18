@@ -2,11 +2,9 @@ WinMac provides new and most of the commonly used MacOS and Linux commands to Wi
 
 # WinMac commands
 
-- *l* - show directory content
-- *ls* - lists directory content horitzontally
-- *lls* - lists directory content horitzontally, incl. hidden files/folders
+- *l, ll, ls, la, ld, lf* - show directory content
 - *run, lnk* - run program shortcuts from _Programs_ folder
-- *history, hist* - history of commands used in current and older sessions
+- *history, hist, h* - history of commands used in current and older sessions
 - *stack* - create taskbar stack shortcut
 - *open, of* - function that opens current, specified folder/directory or root folder of specific file in Explorer
 - *psversion, version, psver* - shows current Powershell version
@@ -26,7 +24,6 @@ New Linux-like commands that are added as part of WinMac:
 - *ditto* - copy folder content to another folder
 - *grep* - search strings in files and files content in current directory
 - *killall, kill* - terminate process
-- *ll, la* - show directory content
 - *top* - list top 10 CPU intensive processes
 - [*ntop, htop*](https://github.com/gsass1/NTop) - more detailed equivalent of top command
 - [*tree*](https://github.com/santisq/PSTree) - display the directory structure in a tree-like format
@@ -77,6 +74,16 @@ I recommend to check [Windows Keyboard shortcuts](https://support.microsoft.com/
 - *ss* - search-string
 
 # Examples
+
+## list
+
+- *l* or *l itemName* - detailed list of all items
+- *ll* or *ll itemName* - detailed list of all items, excl. hidden and starting with dot
+- *la* or *la itemName* - vertical list of all items
+- *ls* or *ls itemName* - vertical list of all items, excl. hidden and starting with dot
+- *ls -v* or *la -v* - simple vertical list in a single column
+- *ld* or *ld folderName* - list only directories
+- *lf* or *lf fileName* - list only files
 
 ## open
 
