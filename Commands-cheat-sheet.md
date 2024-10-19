@@ -64,7 +64,7 @@ I recommend to check [Windows Keyboard shortcuts](https://support.microsoft.com/
 
 - add - git add 
 - status, st - git status
-- commit - git commit -m %args%
+- commit - git commit -m
 - push - git push
 - pull, pu - git pull 
 - rebase - git pull --rebase
