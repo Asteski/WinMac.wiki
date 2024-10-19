@@ -22,7 +22,7 @@ WinMac provides new and most of the commonly used MacOS and Linux commands to Wi
 
 New Linux-like commands that are added as part of WinMac:
 - *ditto* - copy folder content to another folder
-- *grep* - search strings in files and files content in current directory
+- *grep* - search strings in files content
 - *killall, kill* - terminate process
 - *top* - list top 10 CPU intensive processes
 - [*ntop, htop*](https://github.com/gsass1/NTop) - more detailed equivalent of top command
