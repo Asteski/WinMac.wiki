@@ -62,7 +62,7 @@ I recommend to check [Windows Keyboard shortcuts](https://support.microsoft.com/
 
 # Git aliases
 
-- add - git add 
+- add - git add %args%; git status 
 - status, st - git status
 - commit - git commit -m
 - push - git push
