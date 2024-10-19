@@ -1,5 +1,6 @@
 Additional utilities I tested and recommend to check out:
 
+- [WinDynamicDesktop](https://github.com/t1m0thyj/WinDynamicDesktop) is a port of macOS Mojave Dynamic Desktop feature to Windows
 - [Rectify11](https://github.com/Rectify11/Installer) improves UI consistency of Windows 11
 - [Visual Studio PT Run Plugin](https://github.com/davidegiacometti/PowerToys-Run-VisualStudio) is a PowerToys plugin to list Visual Studio projects
 - [Super God Mode](https://github.com/ThioJoe/Windows-Super-God-Mode) to generate shortcuts to all special shell folders, named folders, task links, system settings, deep links, and URL protocols in Windows
