@@ -39,7 +39,7 @@ These commands are part of Terminal (Powershell) by default:
 - *mv* - move file/folder
 - *cp* - copy file/folder
 - *rm, rmdir* - remove file/folder
-- *clear* - clear terminal
+- *clear, cls* - clear terminal
 - *cat* - show file content in Terminal
 - *echo* - print string or variable
 - *zip* - manage zip files
