@@ -42,7 +42,7 @@ For more details on Nexus Dock, please visit [Winstep Documentation](https://www
 # StartAllBack
 StartAllBack is a versatile software that provides users with numerous configuration options to customize their experience. Configuration is accessible in taskbar context menu and start menu under Properties. Here's a breakdown of each configuration option:
 
-- Taskbar - brings back Windows 10 taskbar, with options to change position, choose Taskbar style and Start Orb icon, tweak tasks icons alignment and transparency,
+- Taskbar - brings back Windows legacy taskbar, with options to change position, choose taskbar style and Start Orb icon, tweak tasks icons alignment and transparency,
 - Tray Icons - choose between 11, 10 (default) and 7 flyout style, turn system icons on or off and hide/show system tray icons,
 - Explorer - choose between 11, 10 and 7 (default) Explorer styles, turn mica effect on top and bring back classic context menu (default).
 
