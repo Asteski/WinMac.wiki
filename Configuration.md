@@ -77,6 +77,6 @@ Each of the options in WinMac Menu can be run with windows key combination, by p
 # Task Scheduler
 
 Each binary file have been configured as tasks with admin privileges, that run on each user login. WinMac task group includes:
-- KeyShortcuts - custom keyboard shortcuts [written using AutoHotkey](https://github.com/Asteski/WinMac/tree/main/src/keyshortcuts), described in [Commands cheat sheet](https://github.com/Asteski/WinMac/wiki/Commands-cheat-sheet#keyboard-shortcuts)
+- KeyShortcuts - custom keyboard shortcuts [defined using AutoHotkey](https://github.com/Asteski/WinMac/tree/main/src/keyshortcuts), described in [Commands cheat sheet](https://github.com/Asteski/WinMac/wiki/Commands-cheat-sheet#keyboard-shortcuts)
 - WindowsKey - [C# program](https://github.com/Asteski/WinMac/tree/main/src/windowskey) to trigger WinX menu using Win key, while keeping default and custom shortcuts with Win key supported
 - StartButton - every WinX/Classic start menu call, using keys mentioned in [WinMac menu configuration](https://github.com/Asteski/WinMac/wiki/Configuration#winmac-menu)
