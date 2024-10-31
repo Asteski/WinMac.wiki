@@ -42,11 +42,11 @@ Powershell Profile includes a ton of functions, aliases and terminal configurati
 
 - macOS prompt - default prompt known from macOS:
 
-`user_name@computer_name ~ %`
+`user_name@computer_name folder_name %`
 
-More details on what profile includes, check [Command cheat sheet](https://github.com/Asteski/WinMac/wiki/Commands-cheat-sheet#winmac-commands) and [Terminal configuration](https://github.com/Asteski/WinMac/wiki/Configuration#terminal).
+More details on what Powershell profile includes, check [Command cheat sheet](https://github.com/Asteski/WinMac/wiki/Commands-cheat-sheet#winmac-commands) and [Terminal configuration](https://github.com/Asteski/WinMac/wiki/Configuration#terminal).
 
-Start Menu includes two options to select from:
+Start Menu includes two options to choose from:
 
 - WinMac Menu is a customized WinX menu, that includes many useful options, that resembles Apple menu,
 - Classic Start Menu is a modernised version of start menu known from Windows 7.
