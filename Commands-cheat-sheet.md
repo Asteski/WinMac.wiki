@@ -68,20 +68,20 @@ I recommend to check [Windows Keyboard shortcuts](https://support.microsoft.com/
 
 # Git aliases
 
-- add - git add %args%; git status 
-- status, st - git status
-- commit - git commit -m
-- push - git push
-- pull, pu - git pull 
-- rebase - git pull --rebase
-- stash - git stash
-- branch - git branch
-- checkout, ch - git checkout
-- merge - git merge
-- clone - git clone
-- log - git log
-- tag - git tag
-- pusha - git add -u; git status; git commit -m %args%; git push
+- *add* - git add %args%; git status 
+- *status, st* - git status
+- *commit* - git commit -m
+- *push* - git push
+- *pull, pu* - git pull 
+- *rebase* - git pull --rebase
+- *stash* - git stash
+- *branch* - git branch
+- *checkout, ch* - git checkout
+- *merge* - git merge
+- *clone* - git clone
+- *log* - git log
+- *tag* - git tag
+- *pusha* - git add -u; git status; git commit -m %args%; git push
 
 # Other aliases
 
