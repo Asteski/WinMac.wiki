@@ -17,6 +17,7 @@ WinMac provides new and most of the commonly used MacOS and Linux commands to Wi
 - *user/getuser, adduser, rmuser, passwd* - User management
 - *test-admin* - check terminal session elevation status
 - *psversion, version, psver* - shows current Powershell version
+- *cpy, pst* - copy string from Terminal and paste it to Terminal
 
 # Linux/MacOS-like commands
 
@@ -30,12 +31,15 @@ New Linux-like commands that are added as part of WinMac:
 - *touch* - creates a new text file
 - *vim, vi* - vim text editor
 - *whatis, man* - get help for specific command
+- *sed* - replace string in file
+- *df* - show storage infromation
 - and other like *less, head, tail, unzip, wget, nohup*
 
 These commands are part of Terminal (Powershell) by default:
 - *alias* - create Terminal alias
 - *pwd* - show current directory
 - *mkdir* - create folder
+- *mkcd* - create folder and go to it upon creation
 - *mv* - move file/folder
 - *cp* - copy file/folder
 - *rm, rmdir* - remove file/folder
@@ -57,6 +61,8 @@ WinMac deploys familiar macOS keyboard shortcuts with AutoHotkey scripts, which 
 - _ctrl+alt+m_ - minimize all windows
 - _ctrl+alt+esc_ - end task(s) of currently focused app
 - _ctrl+alt+d_ - show or hide Dock (defined and configurable in Winstep Nexus)
+- _win+alt+t_ - show or hide Taskbar
+- _ctrl+f_ - move to next suggested word in Terminal
 
 I recommend to check [Windows Keyboard shortcuts](https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec) to find default keybindings in Windows. You can modify them or add custom ones using [Keyboard Manager utility](https://learn.microsoft.com/en-us/windows/powertoys/keyboard-manager) in PowerToys.
 
@@ -96,7 +102,7 @@ I recommend to check [Windows Keyboard shortcuts](https://support.microsoft.com/
 - *ll* or *ll itemName* - detailed list of all items, excl. hidden and starting with dot
 - *la* or *la itemName* - vertical list of all items
 - *ls* or *ls itemName* - vertical list of all items, excl. hidden and starting with dot
-- *ls -v* or *la -v* - simple vertical list in a single column
+- *ls -v/lsv* or *la -vlav* - simple vertical list in a single column
 - *ld* or *ld folderName* - list only directories
 - *lf* or *lf fileName* - list only files
 
