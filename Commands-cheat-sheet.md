@@ -32,7 +32,7 @@ New Linux-like commands that are added as part of WinMac:
 - *vim, vi* - vim text editor
 - *whatis, man* - get help for specific command
 - *sed* - replace string in file
-- *df* - show storage infromation
+- *df* - show storage information
 - and other like *less, head, tail, unzip, wget, nohup*
 
 These commands are part of Terminal (Powershell) by default:
