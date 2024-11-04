@@ -102,7 +102,7 @@ I recommend to check [Windows Keyboard shortcuts](https://support.microsoft.com/
 - *ll* or *ll itemName* - detailed list of all items, excl. hidden and starting with dot
 - *la* or *la itemName* - vertical list of all items
 - *ls* or *ls itemName* - vertical list of all items, excl. hidden and starting with dot
-- *ls -v/lsv* or *la -vlav* - simple vertical list in a single column
+- *ls -v/lsv* or *la -v/lav* - simple vertical list in a single column
 - *ld* or *ld folderName* - list only directories
 - *lf* or *lf fileName* - list only files
 
