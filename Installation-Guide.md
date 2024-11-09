@@ -34,7 +34,7 @@ Other Settings includes these changes:
 - removes shortcut arrows,
 - removes Recycle Bin from Desktop,
 - adds End Task to context menu that behaves like Force Quit on macOS,
-- removes explorer context menu entries:
+- [removes explorer context menu entries](https://github.com/Asteski/WinMac/tree/main/config/contextmenu):
     - Give access to
     - Restore Previous Versions
     - Scan with Microsoft Defender
