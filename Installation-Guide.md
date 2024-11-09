@@ -38,6 +38,7 @@ Other Settings includes these changes:
     - Give access to
     - Restore Previous Versions
     - Scan with Microsoft Defender
+    - Troubleshoot Compatibility
     - Add to Favourites
 
 More details about other components can be found in [Configuration](https://github.com/Asteski/WinMac/wiki/Configuration) wiki page. 
