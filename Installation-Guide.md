@@ -23,13 +23,21 @@ Please remember to run *EasyLauncher.bat* as an Administrator, by clicking Run a
 10. [Windhawk](https://github.com/ramensoftware/windhawk) - **mandatory**,
 11. Other settings - recommended.
 
-Other Settings includes these changes:
+Windhawk includes these mods:
+- Better file sizes in Explorer details (explorer-details-better-file-sizes)
+- Dot Hide (dot-hide)
+- Name explorer windows (explorer-name-windows)
 
+Other Settings includes these changes:
 - installs and sets black cursor as default,
 - pins Home (user folder), Programs (start menu programs folder from user folder) and Recycle Bin to Quick Access,
 - removes shortcut arrows,
 - removes Recycle Bin from Desktop,
-- adds End Task to context menu that behaves like Force Quit on macOS.
+- adds End Task to context menu that behaves like Force Quit on macOS,
+- removes explorer context men u entries:
+    -
+    -
+    -
 
 More details about other components can be found in [Configuration](https://github.com/Asteski/WinMac/wiki/Configuration) wiki page. 
 
