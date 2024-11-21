@@ -1,6 +1,6 @@
-**WinMac** includes centralized method of managing installation and uninstallation process of all its components. With *EasyLauncher*, you can run both fully in terminal or with help of GUI launcher, which will make deloyment much easier. It is recommended to install/uninstall components as an Administartor, but for some of them it is mandatory to do so and for *Dock* (Winstep Nexus) it is mandatory to install in *non-elevated (user) session*. 
+**WinMac** includes centralized method of managing installation and uninstallation process of all its components. With *EasyLauncher*, you can run both fully in terminal or with help of GUI launcher, which will make deployment much easier. It is recommended to install/uninstall components as an Administrator, but for some of them it is mandatory to do so and for *Dock* (Winstep Nexus) it is mandatory to install in *non-elevated (user) session*. 
 
-In order to ensure successfull deployment process, it is mandatory to run script in Powershell 7 (**not Windows Powershell!**). You can install it either [manually](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.4) or by using winget command: *"winget install microsoft.powershell"*. Everything else (including [Nuget](https://learn.microsoft.com/en-us/powershell/gallery/powershellget/supported-repositories?view=powershellget-3.x) and [Winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/)) will be installed automatically, if not already installed.
+In order to ensure sucessfull deployment process, it is mandatory to run script in Powershell 7 (**not Windows Powershell!**). You can install it either [manually](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.4) or by using winget command *"winget install microsoft.powershell"*. Everything else (including [Nuget](https://learn.microsoft.com/en-us/powershell/gallery/powershellget/supported-repositories?view=powershellget-3.x) and [Winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/)) will be installed automatically, if not already installed.
 
 Download WinMac by cloning main branch locally (recommended), or using latest version from [release section](https://github.com/Asteski/WinMac/releases).
 
@@ -13,7 +13,7 @@ You can run *EasyLauncher.bat* manually in Explorer, but it's recommended to use
 - *EasyLayncher.bat -uninstall* runs uninstaller with GUI,
 - *EasyLayncher.bat -uninstallnogui* runs uninstaller fully in terminal.
 
-Please remember to run *EasyLauncher.bat* as an Administrator, by clicking Run as Administrator in Explorer context menu, or from elevated (administrator) terminal session. Here's the list of componenets that WinMac currently includes, with requirements to run as an Administrator:
+Please remember to run *EasyLauncher.bat* as an Administrator, by clicking Run as Administrator in Explorer context menu, or from elevated (administrator) terminal session. Here's the list of components that WinMac currently includes, with requirements to run as an Administrator:
 
 1. [PowerToys](https://github.com/Asteski/WinMac/wiki/Configuration#powertoys) - **mandatory**,
 2. [Everything](https://www.voidtools.com/) - **mandatory**,
@@ -49,7 +49,7 @@ More details about other components can be found in [Configuration](https://gith
 
 ## Configuration details
 
-Powershell Profile includes a ton of functions, aliases and terminal configurations, that improves terminal use, and implements many commands known from macOS and linux. Besides, it also includes two different powershell prompts to choose from:
+Powershell Profile includes a ton of functions, aliases and terminal configurations, that improves terminal use, and implements many commands known from macOS and linux. Besides, it also includes two different Powershell prompts to choose from:
 
 - WinMac prompt:
 
@@ -68,7 +68,7 @@ Start Menu includes two options to choose from:
 
 Shell corners style option can enforce specific corners style on windows, context menus and other flyouts menu if possible.
 
-By choosing theme style, you tell WinMac deployment script to which mode you want installer to adapt its components themeing to.
+By choosing theme style, you tell WinMac deployment script to which mode you want installer to adapt its components theming to.
 
 Nexus Dock has a bug, that doesn't load correct dock separator on the first run, showing a default separator instead. To activate the correct one, simply go to Nexus Preferences -> Themes -> select desired or keep current theme and click apply.
 
