@@ -4,7 +4,7 @@ In order to ensure successfull deployment process, it is mandatory to run script
 
 Download WinMac by cloning main branch locally (recommended), or using latest version from [release section](https://github.com/Asteski/WinMac/releases).
 
-I do not recommend to install it on insiders build of Windows 11!
+I do not recommend installing WinMac on insiders build of Windows 11.
 
 You can run *EasyLauncher.bat* manually in Explorer, but it's recommended to use Powershell terminal, directly from WinMac directory. Here are the ways you can run different deployment mods:
 
