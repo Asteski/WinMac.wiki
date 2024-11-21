@@ -22,7 +22,7 @@ Please remember to run *EasyLauncher.bat* as an Administrator, by clicking Run a
 7. [Stahky](https://github.com/joedf/stahky) - recommended,
 8. [Keyboard Shortcuts](https://github.com/Asteski/WinMac/wiki/Commands-cheat-sheet#keyboard-shortcuts) - **mandatory**,
 9. [Nexus Dock](https://github.com/Asteski/WinMac/wiki/Configuration#nexus) - **not** **recommended**,
-10. [Windhawk](https://github.com/ramensoftware/windhawk) - **mandatory**, **not supported on ARM**
+10. [Windhawk](https://github.com/ramensoftware/windhawk) - **mandatory**, **not supported on ARM devices**
 11. Other settings - recommended.
 
 Windhawk includes these mods:
