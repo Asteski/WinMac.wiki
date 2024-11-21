@@ -13,7 +13,7 @@ You can run *EasyLauncher.bat* manually in Explorer, but it's recommended to use
 - *EasyLayncher.bat -uninstall* runs uninstaller with GUI,
 - *EasyLayncher.bat -uninstallnogui* runs uninstaller fully in terminal.
 
-Please remember to run *EasyLauncher.bat* as an Administrator, by clicking Run as Administror in Explorer context menu, or from elevated (administrator) terminal session. Here's the list of componenets that WinMac currently includes, with requirements to run as an Administrator:
+Please remember to run *EasyLauncher.bat* as an Administrator, by clicking Run as Administrator in Explorer context menu, or from elevated (administrator) terminal session. Here's the list of componenets that WinMac currently includes, with requirements to run as an Administrator:
 
 1. [PowerToys](https://github.com/Asteski/WinMac/wiki/Configuration#powertoys) - **mandatory**,
 2. [Everything](https://www.voidtools.com/) - **mandatory**,
