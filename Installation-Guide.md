@@ -2,7 +2,7 @@
 
 In order to ensure successfull deployment process, it is mandatory to run script in Powershell 7 (**not Windows Powershell!**). You can install it either [manually](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.4) or by using winget command: *winget install microsoft.powershell*. Everything else (including [Nuget](https://learn.microsoft.com/en-us/powershell/gallery/powershellget/supported-repositories?view=powershellget-3.x) and [Winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/)) will be installed automatically, if not already installed.
 
-Download WinMac using latest version from [release section](https://github.com/Asteski/WinMac/releases), or [clone main branch](https://git-scm.com/docs/git-clone) locally.
+Download WinMac using latest version from [release section](https://github.com/Asteski/WinMac/releases), or [clone main branch](https://git-scm.com/docs/git-clone) locally (recommended).
 
 You can run *EasyLauncher.bat* manually in Explorer, but it's recommended to use Powershell terminal, directly from WinMac directory. Here are the ways you can run different deployment mods:
 
@@ -11,7 +11,7 @@ You can run *EasyLauncher.bat* manually in Explorer, but it's recommended to use
 - *EasyLayncher.bat -uninstall* runs uninstaller with GUI,
 - *EasyLayncher.bat -uninstallnogui* runs uninstaller fully in terminal.
 
-Please remember to run *EasyLauncher.bat* as an Administrator, by clicking Run as Administaror in Explorer context menu, or from eleveated (administaror) terminal session. Here's the list of componenets that WinMac currently includes, with requirements to run as an Administrator:
+Please remember to run *EasyLauncher.bat* as an Administrator, by clicking Run as Administror in Explorer context menu, or from elevated (administrator) terminal session. Here's the list of componenets that WinMac currently includes, with requirements to run as an Administrator:
 
 1. [PowerToys](https://github.com/Asteski/WinMac/wiki/Configuration#powertoys) - **mandatory**,
 2. [Everything](https://www.voidtools.com/) - **mandatory**,
