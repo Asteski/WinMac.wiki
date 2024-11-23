@@ -13,19 +13,19 @@ You can run *EasyLauncher.bat* manually in Explorer, but it's recommended to use
 - *EasyLayncher.bat -uninstall* runs uninstaller with GUI,
 - *EasyLayncher.bat -uninstallnogui* runs uninstaller fully in terminal.
 
-Please remember to run *EasyLauncher.bat* as an Administrator, by clicking Run as Administrator in Explorer context menu, or from elevated (administrator) terminal session. Here's the list of components that WinMac currently includes, with requirements to run as an Administrator:
+Please remember to run *EasyLauncher.bat* as an Administrator, by clicking Run as Administrator in Explorer context menu, or from elevated (administrator) terminal session. Here's the list of components that WinMac currently includes:
 
-1. [PowerToys](https://github.com/Asteski/WinMac/wiki/Configuration#powertoys) - **mandatory**,
-2. [Everything](https://www.voidtools.com/) - **mandatory**,
-3. Powershell Profile - recommended,
-4. [StartAllBack](https://startallback.com) - recommended,
-5. [WinMac Menu](https://github.com/Asteski/WinMac/wiki/Configuration#winmac-menu) - **mandatory**,
-6. [TopNotify](https://github.com/SamsidParty/TopNotify) - recommended,
-7. [Stahky](https://github.com/joedf/stahky) - recommended,
-8. [Keyboard Shortcuts](https://github.com/Asteski/WinMac/wiki/Commands-cheat-sheet#keyboard-shortcuts) - **mandatory**,
-9. [Nexus Dock](https://github.com/Asteski/WinMac/wiki/Configuration#nexus) - **not** **recommended**,
-10. [Windhawk](https://github.com/ramensoftware/windhawk) - **mandatory**, **not supported on ARM devices**
-11. Other settings - recommended.
+1. [PowerToys](https://github.com/Asteski/WinMac/wiki/Configuration#powertoys),
+2. [Everything](https://www.voidtools.com),
+3. Powershell Profile,
+4. [StartAllBack](https://startallback.com),
+5. [WinMac Menu](https://github.com/Asteski/WinMac/wiki/Configuration#winmac-menu),
+6. [TopNotify](https://github.com/SamsidParty/TopNotify),
+7. [Stahky](https://github.com/joedf/stahky),
+8. [Keyboard Shortcuts](https://github.com/Asteski/WinMac/wiki/Commands-cheat-sheet#keyboard-shortcuts),
+9. [Nexus Dock](https://github.com/Asteski/WinMac/wiki/Configuration#nexus),
+10. [Windhawk](https://github.com/ramensoftware/windhawk) (**not supported on ARM devices**)
+11. Other settings.
 
 Windhawk includes these mods:
 - Better file sizes in Explorer details (explorer-details-better-file-sizes)
