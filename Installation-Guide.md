@@ -2,7 +2,7 @@
 
 In order to ensure sucessfull deployment process, it is mandatory to run script in Powershell 7 (**not Windows Powershell!**). You can install it either [manually](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.4) or by using winget command *"winget install microsoft.powershell"*. Everything else (including [Nuget](https://learn.microsoft.com/en-us/powershell/gallery/powershellget/supported-repositories?view=powershellget-3.x) and [Winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/)) will be installed automatically, if not already installed.
 
-Download WinMac by cloning main branch locally (recommended), or using latest version from [release section](https://github.com/Asteski/WinMac/releases).
+Download WinMac by cloning main branch locally (**recommended**), or using latest version from [release section](https://github.com/Asteski/WinMac/releases).
 
 I do not recommend installing WinMac on any insiders build of Windows 11. You can try but I can't promise its stability nor support in case of issues.
 
