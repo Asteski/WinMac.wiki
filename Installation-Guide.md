@@ -72,6 +72,8 @@ By choosing theme style, you tell WinMac deployment script to which mode you wan
 
 Nexus Dock has a bug, that doesn't load correct dock separator on the first run, showing a default separator instead. To activate the correct one, simply go to Nexus Preferences -> Themes -> select desired or keep current theme and click apply.
 
+Nexus Dock has a bug, that doesn't load correct dock separator on the first run. To activate the correct one, simply go to Nexus Preferences -> Themes -> select desired or keep current theme and click apply.
+
 ## Uninstallation details
 
 It is recommended to uninstall all components as an Administrator.
