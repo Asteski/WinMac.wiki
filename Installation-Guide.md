@@ -28,8 +28,8 @@ Please remember to run *EasyLauncher.bat* as an Administrator, by clicking Run a
 11. Other settings
 
 Windhawk includes these mods:
-- Better file sizes in Explorer details (explorer-details-better-file-sizes)
-- Dot Hide (dot-hide)
+- Show file sizes in Explorer details (explorer-details-better-file-sizes)
+- Hide folders and files starting with dot (dot-hide)
 - Name explorer windows (explorer-name-windows)
 
 Other Settings includes these changes:
