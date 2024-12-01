@@ -24,10 +24,3 @@ For more information on how to configure each of the components you can go to li
 Keep in mind that StartAllBack is not a free software and requires license to run permanently. **Free version will stop working after 100 days.**
 
 Please support creators however you can for their wonderful work!
-
-# Planned features
-
-- custom WinMac theme,
-- toggle theme script,
-- more keyboard shortcuts,
-- more and improved functions.
