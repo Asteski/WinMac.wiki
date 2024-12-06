@@ -39,7 +39,7 @@ Other Settings includes these changes:
 - removes shortcut arrows
 - removes Recycle Bin from Desktop
 - removes Home and Gallery from Explorer navigation pane
-- adds End Task to context menu
+- adds End Task to Taskbar context menu
 - [removes explorer context menu entries](https://github.com/Asteski/WinMac/tree/main/config/contextmenu):
     - Give access to
     - Restore Previous Versions
