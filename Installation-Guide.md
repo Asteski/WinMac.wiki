@@ -81,6 +81,6 @@ Nexus Dock has a bug, that doesn't load correct dock separator on the first run.
 
 It is recommended to uninstall all components as an Administrator.
 
-Vim, Winstep Nexus, Windhawk and Icon Pack (TBC) will show prompt you need to click through to uninstall, as they do not support silent uninstallation process.
+Vim, Winstep Nexus, Windhawk and Icon Pack will show prompt you need to click through to uninstall, as they do not support silent uninstallation process.
 
 For install/uninstall overview, you can read through logs that are generated in *log* sub-folder in WinMac folder.
