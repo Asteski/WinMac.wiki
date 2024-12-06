@@ -33,19 +33,20 @@ Windhawk includes these mods:
 - Name explorer windows (explorer-name-windows)
 
 Other Settings includes these changes:
-- installs icon pack,
-- installs and sets black cursor as default,
-- pins User folder, Programs and Recycle Bin to Quick Access,
-- removes shortcut arrows,
-- removes Recycle Bin from Desktop,
-- removes Home and Gallery from Explorer navigation pane,
-- adds End Task to context menu that behaves like Force Quit on macOS,
+- installs icon pack
+- installs and sets black cursor as default
+- pins User, Programs folders and Recycle Bin to Quick Access
+- removes shortcut arrows
+- removes Recycle Bin from Desktop
+- removes Home and Gallery from Explorer navigation pane
+- adds End Task to context menu
 - [removes explorer context menu entries](https://github.com/Asteski/WinMac/tree/main/config/contextmenu):
     - Give access to
     - Restore Previous Versions
     - Scan with Microsoft Defender
     - Troubleshoot Compatibility
     - Add to Favourites
+    - Edit with Photos
 
 More details about other components can be found in [Configuration](https://github.com/Asteski/WinMac/wiki/Configuration) wiki page. 
 
