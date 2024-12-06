@@ -35,7 +35,7 @@ Windhawk includes these mods:
 Other Settings includes these changes:
 - installs icon pack
 - installs and sets black cursor as default
-- pins User, Programs folders and Recycle Bin to Quick Access
+- pins User, Programs folders and Recycle Bin to Explorer quick access
 - removes shortcut arrows
 - removes Recycle Bin from Desktop
 - removes Home and Gallery from Explorer navigation pane
