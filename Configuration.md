@@ -35,7 +35,9 @@ Nexus Dock has a bug, that doesn't load correct dock separator on the first run,
 
 Recent Items content can be cleared using:
 - context menu of Recent Items icon in Dock,
-- StartAllBack Properties: Taskbar Properties -> Advanced -> Clear list for either items or programs.
+- StartAllBack Properties: Taskbar Properties -> Advanced -> Clear list for either items or programs.~
+
+Icons are stored in *C:\Users\Public\Documents\Winstep\Icons*
 
 For more details on Nexus Dock, please visit [Winstep Documentation](https://www.winstep.net/nexus.asp).
 
