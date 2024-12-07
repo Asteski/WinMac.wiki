@@ -92,6 +92,8 @@ I recommend to check [Windows Keyboard shortcuts](https://support.microsoft.com/
 - *ws* - winget search
 - *wu* - winget upgrade
 - *ww* - winget show
+- *wua* - winget upgrade --all
+- *wuu* - winget upgrade --all --include-unknown
 - *ss* - search-string
 
 # Examples
