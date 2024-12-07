@@ -90,8 +90,8 @@ I recommend to check [Windows Keyboard shortcuts](https://support.microsoft.com/
 - *wl* - winget list
 - *wr* - winget uninstall
 - *ws* - winget search
-- *wu* - winget upgrade
 - *ww* - winget show
+- *wu* - winget upgrade
 - *wua* - winget upgrade --all
 - *wuu* - winget upgrade --all --include-unknown
 - *ss* - search-string
