@@ -23,7 +23,7 @@ Please remember to run *EasyLauncher.bat* as an Administrator, by clicking Run a
 6. [TopNotify](https://github.com/SamsidParty/TopNotify)
 7. [Stahky](https://github.com/joedf/stahky)
 8. [Keyboard Shortcuts](https://github.com/Asteski/WinMac/wiki/Commands-cheat-sheet#keyboard-shortcuts)
-9. [Nexus Dock](https://github.com/Asteski/WinMac/wiki/Configuration#nexus)
+9. [Nexus Dock](https://github.com/Asteski/WinMac/wiki/Configuration#nexus) (**not recommended to install as Admin**)
 10. [Windhawk](https://github.com/ramensoftware/windhawk) (**not supported on ARM devices**)
 11. Other settings
 
