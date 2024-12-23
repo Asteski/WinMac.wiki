@@ -1,4 +1,4 @@
-**WinMac** includes centralized method of managing installation and uninstallation process of all its components. With *EasyLauncher*, you can run both fully in terminal or with help of GUI launcher, which will make deployment much easier. **It is recommended to install/uninstall components as an Administrator, but for some of them it is mandatory to do so and for *Dock* (Winstep Nexus) it is mandatory to install in *non-elevated (user) session*.**
+**WinMac** includes centralized method of managing installation and uninstallation process of all its components. With *EasyLauncher*, you can run both fully in terminal or with help of GUI launcher, which will make deployment much easier. **It is recommended to install/uninstall components as an Administrator, for some of them it is mandatory to do so, and for *Dock* (Winstep Nexus) it is mandatory to install in *non-elevated (user) session*.**
 
 In order to ensure sucessfull deployment process, it is mandatory to run batch script in Powershell 7 (**not Windows Powershell**). Do not run scripts directly from _pwsh_ directory!
 
