@@ -63,12 +63,6 @@ Use [Super God Mode](https://github.com/ThioJoe/Windows-Super-God-Mode) to gener
 
 WinX Editor can be used to create control panel shortcuts or other customized shortcuts.
 
-# Terminal
-- Tab - MenuComplete - complete the input if there is a single completion, otherwise complete the input by selecting from a menu of possible
-completions, using either Tab or Shift+Tab to go vertically, or by using arrow keys,
-- DownArrow - HistorySearchForward - search for the next item in the history that starts with the current input,
-- UpArrow - HistorySearchBackward - search for the previous item in the history that starts with the current input.
-
 # WinMac Menu
 Start Menu have been replaced with customized Power User Menu called WinX, which can be customized with [WinX Menu Editor](https://winaero.com/winx-menu-editor-v3-0/) made by Winaero. This utility only works with Windows 10 taskbar (which is part of WinMac by default).
 
