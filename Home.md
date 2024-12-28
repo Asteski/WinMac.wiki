@@ -27,4 +27,4 @@ Keep in mind that StartAllBack is not a free software and requires license to ru
 
 Please support creators however you can for their wonderful work!
 
-* Windows 10 22H2 is also supported, without StartAllBack and WinMac Menu.
+<sub>\* Windows 10 22H2+ is also supported without StartAllBack and WinMac Menu.</sub>
