@@ -6,7 +6,7 @@ _EasyLauncher_ batch file serves as a wrapper to invoke Powershell scripts, prov
 
 WinMac is supported on Windows 11 with x64 & ARM based platforms.
 
-Before running WinMac scripts, check [Installation guide](https://github.com/Asteski/WinMac/wiki/Installation-Guide) wiki page.
+Before running WinMac, check [Installation guide](https://github.com/Asteski/WinMac/wiki/Installation-Guide) wiki page.
 
 WinMac includes these components:
 
