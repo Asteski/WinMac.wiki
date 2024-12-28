@@ -1,18 +1,5 @@
-# PowerToys
-Microsoft PowerToys is a set of utilities designed to enhance productivity and customization on Windows systems. It provides users with additional functionalities to streamline their workflow and personalize their computing experience. By default, WinMac activates these PowerToys utilities:
-
-- [PowerToys Run](https://learn.microsoft.com/en-us/windows/powertoys/run) - Spotlight-like utility, activated with Ctrl+Space
-- [Always On Top](https://learn.microsoft.com/en-us/windows/powertoys/always-on-top) - activated with Win+A
-- [FancyZones](https://learn.microsoft.com/en-us/windows/powertoys/fancyzones) - activated by holding Shift while dragging a window
-- [Find My Mouse](https://learn.microsoft.com/en-us/windows/powertoys/mouse-utilities) - find cursor by shaking your mouse
-- [Peek](https://learn.microsoft.com/en-us/windows/powertoys/peek) - QuickLook like extension, activated with Alt+Space
-- [Image Resizer](https://learn.microsoft.com/en-us/windows/powertoys/image-resizer) - right click from File Explorer and instantly resize one or many images
-- [Color Picker](https://learn.microsoft.com/en-us/windows/powertoys/color-picker) - activated with Win+C
-- [Advanced Paste](https://learn.microsoft.com/en-us/windows/powertoys/advanced-paste) - activated with Ctrl+Shift+V
-- [Workspaces](https://learn.microsoft.com/en-us/windows/powertoys/workspaces) -  desktop manager utility for launching a set of applications to custom positions and configurations, activated with Win+Ctrl+`
-- [Everything](https://github.com/lin-ycv/EverythingPowerToys) - quick search plugin for PowerToys Run, activated with ?
-
-PowerToys include many other utilities, which are all detailed in [MS Documentation](https://learn.microsoft.com/en-us/windows/powertoys/).
+# Hot Corners
+``` TBA ``` 
 
 # Nexus
 Nexus Dock is a customizable dock for Windows that allows users to add shortcuts and widgets for quick access. You can access it by going to Nexus _Preferences_ in tray or Dock context menu. Here are some of the customization options available:
@@ -41,6 +28,22 @@ Icons are stored in *C:\Users\Public\Documents\Winstep\Icons*
 
 For more details on Nexus Dock, please visit [Winstep Documentation](https://www.winstep.net/nexus.asp).
 
+# PowerToys
+Microsoft PowerToys is a set of utilities designed to enhance productivity and customization on Windows systems. It provides users with additional functionalities to streamline their workflow and personalize their computing experience. By default, WinMac activates these PowerToys utilities:
+
+- [PowerToys Run](https://learn.microsoft.com/en-us/windows/powertoys/run) - Spotlight-like utility, activated with Ctrl+Space
+- [Always On Top](https://learn.microsoft.com/en-us/windows/powertoys/always-on-top) - activated with Win+A
+- [FancyZones](https://learn.microsoft.com/en-us/windows/powertoys/fancyzones) - activated by holding Shift while dragging a window
+- [Find My Mouse](https://learn.microsoft.com/en-us/windows/powertoys/mouse-utilities) - find cursor by shaking your mouse
+- [Peek](https://learn.microsoft.com/en-us/windows/powertoys/peek) - QuickLook like extension, activated with Alt+Space
+- [Image Resizer](https://learn.microsoft.com/en-us/windows/powertoys/image-resizer) - right click from File Explorer and instantly resize one or many images
+- [Color Picker](https://learn.microsoft.com/en-us/windows/powertoys/color-picker) - activated with Win+C
+- [Advanced Paste](https://learn.microsoft.com/en-us/windows/powertoys/advanced-paste) - activated with Ctrl+Shift+V
+- [Workspaces](https://learn.microsoft.com/en-us/windows/powertoys/workspaces) -  desktop manager utility for launching a set of applications to custom positions and configurations, activated with Win+Ctrl+`
+- [Everything](https://github.com/lin-ycv/EverythingPowerToys) - quick search plugin for PowerToys Run, activated with ?
+
+PowerToys include many other utilities, which are all detailed in [MS Documentation](https://learn.microsoft.com/en-us/windows/powertoys/).
+
 # StartAllBack
 StartAllBack is a versatile software that provides users with numerous configuration options to customize their experience. Configuration is accessible in taskbar context menu and start menu under Properties. Here's a breakdown of each configuration option:
 
@@ -63,15 +66,15 @@ Use [Super God Mode](https://github.com/ThioJoe/Windows-Super-God-Mode) to gener
 
 WinX Editor can be used to create control panel shortcuts or other customized shortcuts.
 
-# WinMac Menu
-Start Menu have been replaced with customized Power User Menu called WinX, which can be customized with [WinX Menu Editor](https://winaero.com/winx-menu-editor-v3-0/) made by Winaero. This utility only works with Windows 10 taskbar (which is part of WinMac by default).
-
-WiMac menu can be triggered with windows key, ctrl+esc, left, middle and right mouse buttons, with different behavior for left and right mouse clicks on Start Orb.
-Each of the options in WinMac Menu can be run with windows key combination, by pushing the other key after windows key is released, like Win + t for Task manager, Win + n for System settings, or Win + u + r to Restart.
-
 # Task Scheduler
 
 Each binary file have been configured as tasks with admin privileges, that run on each user login. WinMac task group includes:
 - Keyboard Shortcuts - custom keyboard shortcuts [defined using AutoHotkey](https://github.com/Asteski/WinMac/tree/main/src/keyshortcuts), described in [Commands cheat sheet](https://github.com/Asteski/WinMac/wiki/Commands-cheat-sheet#keyboard-shortcuts)
 - Windows Key - [C# program](https://github.com/Asteski/WinMac/tree/main/src/windowskey) to trigger WinX menu using Win key, while keeping default and custom shortcuts with Win key supported
 - Start Button - every WinX/Classic start menu call, using keys mentioned in [WinMac menu configuration](https://github.com/Asteski/WinMac/wiki/Configuration#winmac-menu)
+
+# WinMac Menu
+Start Menu have been replaced with customized Power User Menu called WinX, which can be customized with [WinX Menu Editor](https://winaero.com/winx-menu-editor-v3-0/) made by Winaero. This utility only works with Windows 10 taskbar (which is part of WinMac by default).
+
+WiMac menu can be triggered with windows key, ctrl+esc, left, middle and right mouse buttons, with different behavior for left and right mouse clicks on Start Orb.
+Each of the options in WinMac Menu can be run with windows key combination, by pushing the other key after windows key is released, like Win + t for Task manager, Win + n for System settings, or Win + u + r to Restart.
