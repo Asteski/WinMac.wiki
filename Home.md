@@ -2,24 +2,20 @@
 
 **WinMac** is a revolutionary modification that brings together the best of both Windows and macOS operating systems, offering users a unique and seamless computing experience.
 
-WinMac includes six major components:
+WinMac includes these components:
 
-- PowerToys by Microsoft
-- Everything by David Carpenter
-- StartAllBack by Stanislav Zinukhov
-- AutoHotkey by AutoHotkey Fundation
-- TopNotify by SamsidParty
-- Nexus by Winstep
-
-For more information on how to configure each of the components you can go to links below:
-
-- [PowerToys home page](https://learn.microsoft.com/en-us/windows/powertoys/)
-- [PowerToys utilities](https://learn.microsoft.com/en-us/windows/powertoys/#current-powertoy-utilities)
-- [Everything home page](https://www.voidtools.com/)
-- [StartAllBack home page](https://www.startallback.com/)
-- [AutoHotkey home page](https://autohotkey.com/)
-- [TopNotify GitHub page](https://github.com/SamsidParty/TopNotify)
-- [Nexus home page](https://www.winstep.net/nexus.asp)
+- [PowerToys](https://learn.microsoft.com/en-us/windows/powertoys/) by Microsoft
+- [Everything](https://www.voidtools.com/) by David Carpenter
+- [StartAllBack](https://www.startallback.com/) by Tihiy
+- [TopNotify](https://github.com/SamsidParty/TopNotify) by SamsidParty
+- [Stahky](https://github.com/joedf/stahky) by joedf
+- [AutoHotkey](https://www.autohotkey.com/) by AutoHotkey Foundation
+- [Nexus](https://www.winstep.net/nexus.asp) by Winstep
+- [NewModernWinver](https://github.com/torchgm/NewModernWinver) by torchgm
+- [Windhawk](https://github.com/ramensoftware/windhawk) by Ramen Software
+- [PSTree](https://github.com/santisq/PSTree) by santisq
+- [ntop](https://github.com/gsass1/NTop) by gsass1
+- [ptr](https://github.com/8LWXpg/ptr) by 8LWXpg
 
 Keep in mind that StartAllBack is not a free software and requires license to run permanently. **Free version will stop working after 100 days.**
 
