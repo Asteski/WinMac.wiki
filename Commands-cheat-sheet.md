@@ -70,10 +70,14 @@ WinMac deploys familiar macOS keyboard shortcuts with AutoHotkey scripts, which 
 ## Taskbar
 
 - _win+alt+t_ - show or hide Taskbar
+- _win, then r_ - taskbar properties
+- _win, then u_ - shutdown options
+- _win, then t_ - taskbar properties
+- _win, then v_ - event viewer
 
 ## Dock
 
-- _ctrl+alt+d_ - show or hide Dock (defined and configurable in Winstep Nexus)
+- _ctrl+alt+d_ - show or hide Dock
 - _ctrl+shift_ - hold while clicking an icon to run as Administrator
 
 I recommend to check [Windows Keyboard shortcuts](https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec) to find default keybindings in Windows. You can modify them or add custom ones using [Keyboard Manager utility](https://learn.microsoft.com/en-us/windows/powertoys/keyboard-manager) in PowerToys.
