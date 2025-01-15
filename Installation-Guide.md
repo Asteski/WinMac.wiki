@@ -29,12 +29,14 @@ Please remember to run *EasyLauncher.bat* as an Administrator, by clicking Run a
 8. [Keyboard Shortcuts](https://github.com/Asteski/WinMac/wiki/Commands-cheat-sheet#keyboard-shortcuts)
 9. [Nexus Dock](https://github.com/Asteski/WinMac/wiki/Configuration#nexus)
 10. [Windhawk](https://github.com/ramensoftware/windhawk) (**not supported on ARM devices**)
-11. Other settings
+11. [HotCorners](https://github.com/vhanla/winxcorners), including [Simple Sticky Notes](https://www.simplestickynotes.com/) and [WinLaunch](https://github.com/jensroth-git/WinLaunch)
+12. Other settings
 
 Windhawk includes these mods:
-- Show file sizes in Explorer details (explorer-details-better-file-sizes)
-- Hide folders and files starting with dot (dot-hide)
-- Name explorer windows (explorer-name-windows)
+- Show file sizes in Explorer details
+- Hide folders and files starting with dot
+- Name explorer windows
+- Modernize Folder Picker Dialog
 
 Other Settings includes these changes:
 - installs icon pack
@@ -43,6 +45,7 @@ Other Settings includes these changes:
 - removes shortcut arrows
 - removes Recycle Bin from Desktop
 - removes Home and Gallery from Explorer navigation pane
+- removes Widgets
 - adds End Task to Taskbar context menu
 - [removes explorer context menu entries](https://github.com/Asteski/WinMac/tree/main/config/contextmenu):
     - Give access to
@@ -60,7 +63,7 @@ Powershell Profile includes a ton of functions, aliases and terminal configurati
 
 - WinMac prompt:
 
-`12:00:00 user_name @ folder_name >`
+`00:00:00 user_name @ folder_name >`
 
 - macOS prompt - default prompt known from macOS:
 
@@ -80,6 +83,8 @@ By choosing theme style, you tell WinMac deployment script to which mode you wan
 Nexus Dock has a bug, that doesn't load correct dock separator on the first run, showing a default separator instead. To activate the correct one, simply go to Nexus Preferences -> Themes -> select desired or keep current theme and click apply.
 
 Nexus Dock has a bug, that doesn't load correct dock separator on the first run. To activate the correct one, simply go to Nexus Preferences -> Themes -> select desired or keep current theme, click apply and restart Nexus.
+
+PowerToys may sometime not install at first try, if that happens, just try to install it again.
 
 ## Uninstallation details
 
