@@ -42,7 +42,7 @@ I recommend to check [Windows Keyboard shortcuts](https://support.microsoft.com/
 
 - _win+q_ - alt+f4 shortcut
 - _ctrl+`_ - ctrl+shift+tab shortcut
-- _win+w_ - ctrl+alt+d shortcut
+- _win+w_ - ctrl+alt+d shortcut (show/hide Dock)
 - _ctrl+alt+f_ - F11 shortcut (full screen)
 - _win+s_ - win+shift+s shortcut (Snipping Tool)
 - _win+shift+s_ - win+prtsc shortcut (screenshot)
