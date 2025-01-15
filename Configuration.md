@@ -1,8 +1,12 @@
 # Hot Corners
-WinXCorners allows to configure each of the screen corner to trigger specific actions. Default setup includes two triggers at the bottom corners, with actions:
+WinXCorners allows to configure each of the screen corner to trigger specific actions. Advanced settings allow to configure triger delays, showing countdown and disabling hot corners on full screen app.
+
+HotCorners component installs two additonal apps: Simple Sticky Notes and WinLaunch.
+
+Default setup includes two triggers at the bottom corners, with actions:
 
 - Launchpad (WinLaunch) at bottom left (Custom Command 2)
-- create new note (Simple Sticky Notes) at bottom right (Custom Command 3)
+- create new note (Simple Sticky Notes alt+n hotkey) at bottom right (Custom Command 3)
 
 WinXCorners already includes many default actions from which you can choose from, like:
 
@@ -18,6 +22,10 @@ Other custom commands:
 
 - Custom Command 1 - run file explorer
 - Custom Command 4 - hide unfocused windows as an alternative to _Hide Other Windows_ action if not working
+
+[Here's a guide on how to configure custom commands to trigger keyboard shortcuts.](https://github.com/vhanla/winxcorners?tab=readme-ov-file#-custom-hotkeys--%EF%B8%8F)
+
+Custom commands supports running executable files, by simply providing executable file path to Custom Command in Advanced settings.
 
 # Nexus
 Nexus Dock is a customizable dock for Windows that allows users to add shortcuts and widgets for quick access. You can access it by going to Nexus _Preferences_ in tray or Dock context menu. Here are some of the customization options available:
