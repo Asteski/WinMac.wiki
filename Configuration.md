@@ -1,8 +1,8 @@
 # Hot Corners
 WinXCorners allows to configure each of the screen corner to trigger specific actions. Default setup includes two triggers at the bottom corners, with actions:
 
-- Launchpad (WinLaunch) at bottom right (Custom Command 2)
-- create new note (Simple Sticky Notes) at bottom left (Custom Command 3)
+- Launchpad (WinLaunch) at bottom left (Custom Command 2)
+- create new note (Simple Sticky Notes) at bottom right (Custom Command 3)
 
 WinXCorners already includes many default actions from which you can choose from, like:
 
