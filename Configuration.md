@@ -23,9 +23,11 @@ Other custom commands:
 - Custom Command 1 - run file explorer
 - Custom Command 4 - hide unfocused windows as an alternative to _Hide Other Windows_ action if not working
 
+Custom commands supports running executable files, by simply providing executable file path to Custom Command in Advanced settings.
+
 [Here's a guide on how to configure custom commands to trigger keyboard shortcuts.](https://github.com/vhanla/winxcorners?tab=readme-ov-file#-custom-hotkeys--%EF%B8%8F)
 
-Custom commands supports running executable files, by simply providing executable file path to Custom Command in Advanced settings.
+You can easily change Simple Sticky Notes trigger behavior, by changing keyboard shortcut for Custom Command 3. [List of available SSN hotkeys.](https://github.com/Asteski/WinMac/wiki/Keyboard-Shortcuts#notes)
 
 # Nexus
 Nexus Dock is a customizable dock for Windows that allows users to add shortcuts and widgets for quick access. You can access it by going to Nexus _Preferences_ in tray or Dock context menu. Here are some of the customization options available:
