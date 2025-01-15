@@ -34,7 +34,7 @@ WinMac deploys familiar macOS keyboard shortcuts with AutoHotkey scripts, which 
 - _alt+s_ - show all notes
 - _alt+h_ - hide all notes
 - _alt+g_ - go to next note
-- _alt+n_ - notes explorer
+- _alt+x_ - notes explorer
 
 ## Recommended
 
