@@ -27,6 +27,15 @@ WinMac deploys familiar macOS keyboard shortcuts with AutoHotkey scripts, which 
 - _shift_ - hold while clicking an icon to run another instance
 - _ctrl+shift_ - hold while clicking an icon to run as Administrator
 
+## Notes
+
+- _alt+n_ - new note
+- _alt+v_ - new note from clipboard
+- _alt+s_ - show all notes
+- _alt+h_ - hide all notes
+- _alt+g_ - go to next note
+- _alt+n_ - explore notes
+
 ## Recommended
 
 I recommend to check [Windows Keyboard shortcuts](https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec) to find default keybindings in Windows. You can modify them or add custom ones using [Keyboard Manager utility](https://learn.microsoft.com/en-us/windows/powertoys/keyboard-manager) in PowerToys.
@@ -34,4 +43,6 @@ I recommend to check [Windows Keyboard shortcuts](https://support.microsoft.com/
 - _win+q_ - alt+f4 shortcut
 - _ctrl+`_ - ctrl+shift+tab shortcut
 - _win+w_ - ctrl+alt+d shortcut
-- _ctrl+alt+f_ - F11 (full screen) shortcut
+- _ctrl+alt+f_ - F11 shortcut (full screen)
+- _win+s_ - win+shift+s shortcut (Snipping Tool)
+- _win+shift+s_ - win+prtsc shortcut (screenshot)
