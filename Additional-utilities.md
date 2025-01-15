@@ -10,7 +10,6 @@ Additional utilities I tested and recommend to check out:
 - [Auto Dark Mode](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode) is a theme automation tool
 - [privacy.sexy](https://github.com/undergroundwires/privacy.sexy) is a privacy tool to maximize your privacy and security and to get rid of unwanted bloat
 - [Oh My Posh](https://ohmyposh.dev/) is a feature-rich prompt theme engine for Powershell
-- [WinXCorners](https://github.com/vhanla/winxcorners) allows you to assign events to trigger on your screen corners
 - [AltSnap](https://github.com/RamonUnch/AltSnap) to move and resize windows by using the Alt key
 - [Twinkle Tray](https://github.com/xanderfrangos/twinkle-tray) to control brightness of multiple monitors from tray icon
 - [Droptop Four](https://droptopfour.com/) is a dropdown menu bar & app launcher for [Rainmeter](https://www.rainmeter.net/)
