@@ -19,6 +19,9 @@ WinMac includes these components:
 - [Nexus](https://www.winstep.net/nexus.asp) by Winstep
 - [NewModernWinver](https://github.com/torchgm/NewModernWinver) by torchgm
 - [Windhawk](https://github.com/ramensoftware/windhawk) by Ramen Software
+- [WinXCorners](https://github.com/vhanla/winxcorners) by vhanla
+- [Simple Sticky Notes](https://www.simplestickynotes.com/) by Simnet
+- [WinLaunch](https://github.com/jensroth-git/WinLaunch) by jensroth
 - [PSTree](https://github.com/santisq/PSTree) by santisq
 - [ntop](https://github.com/gsass1/NTop) by gsass1
 - [ptr](https://github.com/8LWXpg/ptr) by 8LWXpg
