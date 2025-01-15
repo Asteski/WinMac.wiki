@@ -1,5 +1,23 @@
 # Hot Corners
-``` WIP ``` 
+WinXCorners allows to configure each of the screen corner to trigger specific actions. Default setup includes two triggers at the bottom corners, with actions:
+
+- Launchpad (WinLaunch) at bottom right (Custom Command 2)
+- create new note (Simple Sticky Notes) at bottom left (Custom Command 3)
+
+WinXCorners already includes many default actions from which you can choose from, like:
+
+- Show All Windows - activate Windows Task View Win+Tab
+- Show Desktop - minimize all windows and reveal the desktop
+- Start Screen Saver - trigger screen saver
+- Turn Off Monitors - turn off display
+- Start Menu - invoke the Start Menu
+- Action Center - invoke the Action Center
+- Hide Other Windows - triggers Win+Home
+
+Other custom commands:
+
+- Custom Command 1 - run file explorer
+- Custom Command 4 - hide unfocused windows as an alternative to _Hide Other Windows_ action if not working
 
 # Nexus
 Nexus Dock is a customizable dock for Windows that allows users to add shortcuts and widgets for quick access. You can access it by going to Nexus _Preferences_ in tray or Dock context menu. Here are some of the customization options available:
