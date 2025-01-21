@@ -1,6 +1,6 @@
 Additional utilities I tested and recommend to check out:
 
-- [Traffic Monitor](https://github.com/zhongyang219/TrafficMonitor) is a hardware use and traffic analyzer as a taskbar widget
+- [Traffic Monitor](https://github.com/zhongyang219/TrafficMonitor) is a hardware and network traffic monitoring widget for taskbar
 - [WinDynamicDesktop](https://github.com/t1m0thyj/WinDynamicDesktop) is a port of macOS Mojave Dynamic Desktop feature to Windows
 - [Rectify11](https://github.com/Rectify11/Installer) improves UI and icons consistency of Windows 11
 - [Visual Studio PT Run Plugin](https://github.com/davidegiacometti/PowerToys-Run-VisualStudio) is a PowerToys plugin to list Visual Studio projects
