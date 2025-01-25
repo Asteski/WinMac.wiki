@@ -1,7 +1,5 @@
 `WIP`
 
-## WinMac installation on Windows 10
-
 Most WinMac components can be installed on Windows 10 22H2+ as well. Only components that are not supported are:
 
 1. StartAllBack
