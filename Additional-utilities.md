@@ -15,7 +15,7 @@ Additional utilities I tested and recommend to check out:
 - [Oh My Posh](https://ohmyposh.dev/) is a feature-rich prompt theme engine for Powershell
 - [AltSnap](https://github.com/RamonUnch/AltSnap) to move and resize windows by using the Alt key
 - [Twinkle Tray](https://github.com/xanderfrangos/twinkle-tray) to control brightness of multiple monitors from tray icon
-- [Droptop Four](https://droptopfour.com/) is a dropdown menu bar & app launcher for [Rainmeter](https://www.rainmeter.net/)
+- [Droptop Four](https://droptopfour.com/) is a dropdown menu bar and app launcher for [Rainmeter](https://www.rainmeter.net/)
 - [Far Manager](https://www.farmanager.com/) is a program for managing files and archives in Terminal
 - [Web Search PT Run Plugin](https://github.com/Daydreamer-riri/PowerToys-Run-WebSearchShortcut) is a PowerToys plugin to type and run a specific search engine via keyword prefixes
 - [ChatGPT PT Run Plugin](https://github.com/ferraridavide/ChatGPTPowerToys) is a ChatGPT plugin for PowerToys Run
