@@ -1,5 +1,6 @@
 Additional utilities I tested and recommend to check out:
 
+- [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/) allows to run a GNU/Linux environment in Windows Terminal
 - [Flow Launcher](https://www.flowlauncher.com/) is an alternative quick launcher, which can be triggered using Win key
 - [Traffic Monitor](https://github.com/zhongyang219/TrafficMonitor) is a hardware usage and network traffic monitoring widget for taskbar
 - [WinDynamicDesktop](https://github.com/t1m0thyj/WinDynamicDesktop) is a port of macOS Mojave Dynamic Desktop feature to Windows
