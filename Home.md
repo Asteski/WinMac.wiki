@@ -30,6 +30,6 @@ Keep in mind that StartAllBack is not a free software and requires license to ru
 
 Please support creators however you can for their wonderful work!
 
-<sub>\* Windows 10 22H2+ is also supported without StartAllBack and WinMac Menu.</sub>
+<sub>\* Windows 10 22H2+ is also supported, excluding StartAllBack and WinMac Menu.</sub>
 
 <sub>\** Windhawk is not supported on ARM.</sub>
