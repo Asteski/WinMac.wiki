@@ -14,6 +14,6 @@ You can use [TaskbarX](https://taskbarx.org/) and [OldNewExplorer](https://www.m
 
 2. TaskbarX moves tasks icons to center by default, so you just need to make taskbar smaller, and move it to top. Additionally you need to set *Combine taskbar buttons* to *Never* in Windows Taskbar settings.
 
-For WinMac Menu you need to replace content of *C:\Users\%USERNAME%\AppData\Local\Microsoft\Windows\WinX* folder, by removing its content first, and copying files from [WinX folder from repository](https://github.com/Asteski/WinMac/tree/main/config/winx) to WinX folder in AppData.
+For WinMac Menu you need to replace content of *C:\Users\\%USERNAME%\AppData\Local\Microsoft\Windows\WinX* folder, by removing its content first, and copying files from [WinX folder from repository](https://github.com/Asteski/WinMac/tree/main/config/winx) to WinX folder in AppData.
 
 Additionally, you need to replace About Windows option in WinMac menu, using [WinX Menu Editor](https://winaero.com/winx-menu-editor-v3-0/), by removing About Windows, and replacing it with System option, using *Add a program* -> *Add a Control Panel item* -> filter by *System* -> *Select*. This method only replaces WinX menu content, triggering that menu with Win key or left mouse click and etc. is not supported.
