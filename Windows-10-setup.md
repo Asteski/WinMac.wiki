@@ -5,7 +5,7 @@ Most WinMac components can be installed on Windows 10 22H2+ as well. Only compon
 1. StartAllBack
 2. WinMac Menu
 
-You can use [TaskbarX](https://taskbarx.org/) and [OldNewExplorer](https://www.majorgeeks.com/files/details/oldnewexplorer.html) to immitate StartAllBack functionality, by enabling in:
+You can use [TaskbarX](https://taskbarx.org/) and [OldNewExplorer](https://www.majorgeeks.com/files/details/oldnewexplorer.html) to immitate StartAllBack functionality:
 
 1. OldNewExplorer:
 
