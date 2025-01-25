@@ -19,6 +19,7 @@ WinMac deploys familiar macOS keyboard shortcuts with AutoHotkey scripts, which 
 - _win, then r_ - taskbar properties (StartAllBack control panel)
 - _win, then u_ - shutdown options
 - _win, then t_ - task manager
+- _win, then n_ - Windows settings
 - _win, then v_ - event viewer
 
 ## Dock
