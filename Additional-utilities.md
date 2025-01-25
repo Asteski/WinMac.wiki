@@ -1,6 +1,6 @@
 Additional utilities I tested and recommend to check out:
 
-- [Flow Launcher](https://www.flowlauncher.com/) is an alternative quick launcher, but can be triggered using Win key
+- [Flow Launcher](https://www.flowlauncher.com/) is an alternative quick launcher, which can be triggered using Win key
 - [Traffic Monitor](https://github.com/zhongyang219/TrafficMonitor) is a hardware usage and network traffic monitoring widget for taskbar
 - [WinDynamicDesktop](https://github.com/t1m0thyj/WinDynamicDesktop) is a port of macOS Mojave Dynamic Desktop feature to Windows
 - [Rectify11](https://github.com/Rectify11/Installer) improves UI and icons consistency of Windows 11
