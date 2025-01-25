@@ -2,7 +2,7 @@
 
 ## WinMac installation on Windows 10
 
-WinMac can be partially installed on Windows 10 22H2+ as well. Only components that are not supported are:
+Most WinMac components can be installed on Windows 10 22H2+ as well. Only components that are not supported are:
 
 1. StartAllBack
 2. WinMac Menu
