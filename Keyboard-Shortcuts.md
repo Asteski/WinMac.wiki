@@ -25,7 +25,7 @@ WinMac deploys familiar macOS keyboard shortcuts with AutoHotkey scripts, which 
 ## Dock
 
 - _ctrl+alt+d_ - show or hide Dock
-- _shift_ - hold while clicking an icon to run another instance
+- _shift_ - hold while clicking an icon to run another app instance
 - _ctrl+shift_ - hold while clicking an icon to run as Administrator
 
 ## Notes
