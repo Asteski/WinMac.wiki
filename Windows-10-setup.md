@@ -12,7 +12,11 @@ You can use [TaskbarX](https://taskbarx.org/) and [OldNewExplorer](https://www.m
 - *Use command bar instead of Ribbon* for Windows 7 File Explorer style
 - *Use classical drive grouping in This PC*
 
-2. TaskbarX moves tasks icons to center by default, so you just need to make taskbar smaller, and move it to top. Additionally you need to set *Combine taskbar buttons* to *Never* in Windows Taskbar settings.
+2. TaskbarX moves tasks icons to center by default, so you just need to:
+- make taskbar smaller
+- move it to top
+- set *Combine taskbar buttons* to *Never* in Windows Taskbar settings
+- install _Middle click to close on the taskbar_ mod in Windhawk
 
 For WinMac Menu you need to replace content of *C:\Users\\%USERNAME%\AppData\Local\Microsoft\Windows\WinX* folder, by removing its content first, and copying files from [WinX folder from repository](https://github.com/Asteski/WinMac/tree/main/config/winx) to WinX folder in AppData. I recommend to backup default WinX content, or you can restore it using [WinX-default.zip](https://github.com/Asteski/WinMac/blob/main/config/WinX-default.zip).
 
