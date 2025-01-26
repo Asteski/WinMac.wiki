@@ -86,8 +86,6 @@ Nexus Dock has a bug, that doesn't load correct dock separator on the first run.
 
 PowerToys may sometime not install at first try, if that happens, just try to install it again.
 
-TopNotify can sometimes takes long time to install, sometimes even up to 15 minutes. If it still won't install after 20 minutes, stop the installation process, and restart it, starting from next component from the list.
-
 ## Uninstallation
 
 It is recommended to uninstall all components as an Administrator.
