@@ -57,7 +57,7 @@ Other Settings includes these changes:
 
 More details about other components can be found in [Configuration](https://github.com/Asteski/WinMac/wiki/Configuration) wiki page. 
 
-## Configuration details
+## Configuration
 
 Powershell Profile includes a ton of functions, aliases and terminal configurations, that improves terminal use, and implements many commands known from macOS and linux. Besides, it also includes two different Powershell prompts to choose from:
 
@@ -80,13 +80,15 @@ Shell corners style option can enforce specific corners style on windows, contex
 
 By choosing theme style, you tell WinMac deployment script to which mode you want installer to adapt its components theming to.
 
-Nexus Dock has a bug, that doesn't load correct dock separator on the first run, showing a default separator instead. To activate the correct one, simply go to Nexus Preferences -> Themes -> select desired or keep current theme and click apply.
+## Issues
 
 Nexus Dock has a bug, that doesn't load correct dock separator on the first run. To activate the correct one, simply go to Nexus Preferences -> Themes -> select desired or keep current theme, click apply and restart Nexus.
 
 PowerToys may sometime not install at first try, if that happens, just try to install it again.
 
-## Uninstallation details
+TopNotify can sometimes takes long time to install, sometimes even up to 15 minutes. If it still won't install after 20 minutes, stop the installation process, and restart it, starting from next component from the list.
+
+## Uninstallation
 
 It is recommended to uninstall all components as an Administrator.
 
