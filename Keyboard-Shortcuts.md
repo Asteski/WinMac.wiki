@@ -37,6 +37,10 @@ WinMac deploys familiar macOS keyboard shortcuts with AutoHotkey scripts, which 
 - _alt+g_ - go to next note
 - _alt+x_ - notes explorer
 
+## Launchpad
+
+- _F4_ - show/hide WinLaunch
+
 ## Recommendations
 
 I recommend to check [Windows Keyboard shortcuts](https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec) to find default keybindings in Windows. You can modify them or add custom ones using [Keyboard Manager utility](https://learn.microsoft.com/en-us/windows/powertoys/keyboard-manager) in PowerToys.
