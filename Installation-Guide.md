@@ -47,6 +47,8 @@ Other Settings includes these changes:
 - removes Home and Gallery from Explorer navigation pane
 - removes Widgets
 - adds End Task to Taskbar context menu
+- adds Themes option to Desktop context menu
+- adds Hidden items option to Desktop and File Explorer context menu
 - [removes explorer context menu entries](https://github.com/Asteski/WinMac/tree/main/config/contextmenu):
     - Give access to
     - Restore Previous Versions
