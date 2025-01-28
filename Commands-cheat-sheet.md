@@ -66,7 +66,7 @@ These commands are part of Terminal (Powershell) by default:
 - *clone* - git clone
 - *log* - git log
 - *tag* - git tag
-- *pusha* - git add -u; git status; git commit -m %args%; git push
+- *pusha, pa* - git add -u; git status; git commit -m %args%; git push
 
 # Other aliases
 
