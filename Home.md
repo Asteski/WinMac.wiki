@@ -1,5 +1,3 @@
-# WinMac: The Ultimate Windows and macOS Hybrid
-
 **WinMac** is a revolutionary modification that brings together the best of both Windows and macOS operating systems, offering users a unique and seamless computing experience.
 
 _EasyLauncher_ batch file serves to invoke PowerShell scripts, providing a simple and efficient way to run installation without directly interacting with PowerShell, by using GUI. This setup ensures seamless execution, handles environment setup, and can pass parameters or configurations to the _EasyLauncher_ as needed.
