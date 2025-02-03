@@ -2,9 +2,7 @@
 
 **It is recommended to install/uninstall components as an Administrator. *Dock* (Winstep Nexus) installation will be skipped in admin session, as it is mandatory to install it in *non-elevated (user) session*.**
 
-In order to ensure sucessfull deployment process, it is mandatory to run batch script in Powershell 7 (**not Windows Powershell**). Do not run scripts directly from _pwsh_ directory!
-
-You can install it either [manually](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.4) or by using winget command *"winget install microsoft.powershell"*. Everything else (including [Nuget](https://learn.microsoft.com/en-us/powershell/gallery/powershellget/supported-repositories?view=powershellget-3.x) and [Winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/)) will be installed automatically, if not already installed. 
+In order to ensure sucessfull deployment process, it is mandatory to run batch script in Powershell 7 (**not Windows Powershell**). Do not run scripts directly from _pwsh_ directory! You can install it either [manually](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.4) or by using winget command *"winget install microsoft.powershell"*. Everything else (including [Nuget](https://learn.microsoft.com/en-us/powershell/gallery/powershellget/supported-repositories?view=powershellget-3.x) and [Winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/)) will be installed automatically, if not already installed. 
 
 Download WinMac by cloning main branch locally (**recommended**), or using latest version from [release section](https://github.com/Asteski/WinMac/releases).
 
