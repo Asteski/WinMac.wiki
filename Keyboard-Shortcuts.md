@@ -37,7 +37,7 @@ WinMac deploys familiar macOS keyboard shortcuts with AutoHotkey scripts, which 
 - _alt+h_ - hide all notes
 - _alt+g_ - go to next note
 - _alt+d_ - duplicate note
-- _alt+t_ - make specific not always on top
+- _alt+t_ - always on top for selected note
 - _alt+l_ - lock note
 - _alt+m_ - minimize note
 - _alt+F4_ - hide nore
