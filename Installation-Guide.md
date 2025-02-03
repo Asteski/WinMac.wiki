@@ -10,9 +10,9 @@ I do not recommend installing WinMac on any insiders build of Windows 11. You ca
 
 You can run *EasyLauncher.bat* manually in Explorer, but it's recommended to use Powershell terminal, directly from WinMac directory. Here are the ways you can run different deployment mods:
 
-- *EasyLauncher.bat* runs installer with GUI by default,
+- *EasyLauncher.bat* runs installation GUI by default,
 - *EasyLayncher.bat -nogui* or *-n* runs installer fully in terminal,
-- *EasyLayncher.bat -uninstall* or *-u* runs uninstaller with GUI,
+- *EasyLayncher.bat -uninstall* or *-u* runs uninstallation GUI,
 - *EasyLayncher.bat -uninstallnogui*  or *-un* runs uninstaller fully in terminal.
 
 Please remember to run *EasyLauncher.bat* as an Administrator, by clicking Run as Administrator in Explorer context menu, or from elevated (administrator) terminal session. Here's the list of components that WinMac currently includes:
