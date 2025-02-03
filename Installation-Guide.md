@@ -29,7 +29,7 @@ Please remember to run *EasyLauncher.bat* as an Administrator, by clicking Run a
 8. [Keyboard Shortcuts](https://github.com/Asteski/WinMac/wiki/Commands-cheat-sheet#keyboard-shortcuts)
 9. [Nexus Dock](https://github.com/Asteski/WinMac/wiki/Configuration#nexus)
 10. [Windhawk](https://github.com/ramensoftware/windhawk) (**not supported on ARM devices**)
-11. [HotCorners](https://github.com/vhanla/winxcorners), including [Simple Sticky Notes](https://www.simplestickynotes.com/) and [WinLaunch](https://github.com/jensroth-git/WinLaunch)
+11. [HotCorners](https://github.com/vhanla/winxcorners), including [WinXCorners](https://github.com/vhanla/winxcorners), [Simple Sticky Notes](https://www.simplestickynotes.com/) and [WinLaunch](https://github.com/jensroth-git/WinLaunch)
 12. Other settings
 
 Windhawk includes these mods:
