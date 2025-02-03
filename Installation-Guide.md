@@ -1,4 +1,4 @@
-**WinMac** allows for centralized of managing installation and uninstallation process of all its components. With *EasyLauncher*, you can run it either fully in terminal or with help of GUI launcher, which will make deployment much easier. 
+**WinMac** simplifies the management process by enabling the use of a single bash script, for both installation and uninstallation. _EasyLauncher_ supports both a user-friendly graphical user interface (GUI) and a command-line interface for terminal use, making it accessible for users of all technical backgrounds.
 
 **It is recommended to install/uninstall components as an Administrator. *Dock* (Winstep Nexus) installation will be skipped in admin session, as it is mandatory to install it in *non-elevated (user) session*.**
 
@@ -33,10 +33,10 @@ Please remember to run *EasyLauncher.bat* as an Administrator, by clicking Run a
 12. Other settings
 
 Windhawk includes these mods:
-- Show file sizes in Explorer details
+- Show folder sizes in Explorer details
 - Hide folders and files starting with dot
-- Name explorer windows
-- Modernize Folder Picker Dialog
+- Name Explorer windows
+- Modernize folder picker dialog
 
 Other Settings includes these changes:
 - installs icon pack
@@ -86,7 +86,7 @@ By choosing theme style, you tell WinMac deployment script to which mode you wan
 
 Nexus Dock has a bug, that doesn't load correct dock separator on the first run. To activate the correct one, simply go to Nexus Preferences -> Themes -> select desired or keep current theme, click apply and restart Nexus.
 
-PowerToys may sometime not install at first try, if that happens, just try to install it again.
+DLL files, that are replaced by Icons Pack, can often be replaced by Windows Update. If that happens, you don't need to uninstall and install _Others_ component again, for you can just simply run [either icon pack manually](https://github.com/Asteski/WinMac/tree/main/bin), and safely reinstall those DLLs.
 
 ## Uninstallation
 
