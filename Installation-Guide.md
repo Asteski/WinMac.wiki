@@ -1,4 +1,4 @@
-**WinMac** includes centralized method of managing installation and uninstallation process of all its components. With *EasyLauncher*, you can run both fully in terminal or with help of GUI launcher, which will make deployment much easier. 
+**WinMac** includes centralized method of managing installation and uninstallation process of all its components. With *EasyLauncher*, you can run it either fully in terminal or with help of GUI launcher, which will make deployment much easier. 
 
 **It is recommended to install/uninstall components as an Administrator. *Dock* (Winstep Nexus) installation will be skipped in admin session, as it is mandatory to install it in *non-elevated (user) session*.**
 
