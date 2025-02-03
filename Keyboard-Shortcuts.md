@@ -31,10 +31,16 @@ WinMac deploys familiar macOS keyboard shortcuts with AutoHotkey scripts, which 
 ## Notes
 
 - _alt+n_ - new note
-- _alt+v_ - new note from clipboard
+- _alt+delete_ - delete note
+- _alt+x_ - notes explorer
 - _alt+s_ - show all notes
 - _alt+h_ - hide all notes
 - _alt+g_ - go to next note
+- _alt+d_ - duplicate note
+- _alt+t_ - make specific not always on top
+- _alt+l_ - lock note
+- _alt+m_ - minimize note
+- _alt+F4_ - hide nore
 - _alt+x_ - notes explorer
 
 ## Launchpad
