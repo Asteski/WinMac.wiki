@@ -3,7 +3,7 @@ WinMac deploys familiar macOS keyboard shortcuts with AutoHotkey scripts, which 
 ## Windows Management
 
 - _alt+`_ - switch forward between windows of currently focused app
-- _alt+shift+`_ - switch back between windows of currently focused app
+- _alt+shift+`_ - switch backward between windows of currently focused app
 - _ctrl+win+m_ - maximize current window
 - _alt+m_ - minimize currently focused window
 - _ctrl+alt+m_ - minimize all windows
