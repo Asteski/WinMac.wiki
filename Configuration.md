@@ -29,6 +29,12 @@ Custom commands supports running executable files, by simply providing executabl
 
 You can easily change Simple Sticky Notes trigger behavior, by changing keyboard shortcut for Custom Command 3. [List of available SSN hotkeys.](https://github.com/Asteski/WinMac/wiki/Keyboard-Shortcuts#notes)
 
+# WinMac Menu
+Start Menu have been replaced with customized Power User Menu called WinX, which can be customized with [WinX Menu Editor](https://winaero.com/winx-menu-editor-v3-0/) made by Winaero. This utility only works with Windows 10 taskbar (which is part of WinMac by default).
+
+WiMac menu can be triggered with windows key, ctrl+esc, left, middle and right mouse buttons.
+Each of the options in WinMac Menu can be run with windows key combination, by pushing the other key after windows key is released, like Win + t for Task manager, Win + n for System settings, or Win + u + r to Restart.
+
 # Nexus
 Nexus Dock is a customizable dock for Windows that allows users to add shortcuts and widgets for quick access. You can access it by going to Nexus _Preferences_ in tray or Dock context menu. Here are some of the customization options available:
 
@@ -100,9 +106,3 @@ Each binary file have been configured as tasks with admin privileges, that run o
 - Keyboard Shortcuts - custom keyboard shortcuts [defined using AutoHotkey](https://github.com/Asteski/WinMac/tree/main/src/keyshortcuts), described in [Commands cheat sheet](https://github.com/Asteski/WinMac/wiki/Commands-cheat-sheet#keyboard-shortcuts)
 - Windows Key - [C# program](https://github.com/Asteski/WinMac/tree/main/src/windowskey) to trigger WinX menu using Win key, while keeping default and custom shortcuts with Win key supported
 - Start Button - every WinX/Classic start menu call, using keys mentioned in [WinMac menu configuration](https://github.com/Asteski/WinMac/wiki/Configuration#winmac-menu)
-
-# WinMac Menu
-Start Menu have been replaced with customized Power User Menu called WinX, which can be customized with [WinX Menu Editor](https://winaero.com/winx-menu-editor-v3-0/) made by Winaero. This utility only works with Windows 10 taskbar (which is part of WinMac by default).
-
-WiMac menu can be triggered with windows key, ctrl+esc, left, middle and right mouse buttons.
-Each of the options in WinMac Menu can be run with windows key combination, by pushing the other key after windows key is released, like Win + t for Task manager, Win + n for System settings, or Win + u + r to Restart.
