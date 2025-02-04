@@ -40,7 +40,7 @@ WinMac deploys familiar macOS keyboard shortcuts with AutoHotkey scripts, which 
 - _alt+t_ - note being always on top
 - _alt+l_ - lock note
 - _alt+m_ - minimize note
-- _alt+F4_ - hide nore
+- _alt+F4_ - hide note
 - _alt+x_ - notes explorer
 
 ## Launchpad
