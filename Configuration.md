@@ -10,13 +10,13 @@ Default setup includes two triggers at the bottom corners, with actions:
 
 WinXCorners already includes many default actions from which you can choose from, like:
 
-- Show All Windows - activate Windows Task View Win+Tab
-- Show Desktop - minimize all windows and reveal the desktop
-- Start Screen Saver - trigger screen saver
-- Turn Off Monitors - turn off display
-- Start Menu - invoke the Start Menu
-- Action Center - invoke the Action Center
-- Hide Other Windows - triggers Win+Home
+- Show All Windows
+- Show Desktop
+- Start Screen Saver
+- Turn Off Monitors
+- Start Menu
+- Action Center
+- Hide Other Windows
 
 Other custom commands:
 
