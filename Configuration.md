@@ -44,10 +44,10 @@ Nexus Dock is a customizable dock for Windows that allows users to add shortcuts
 - Behaviour - set the dock to auto-hide, stay on top, prevent dock overlapping or behave like a normal window
 - Appearance - adjust dock transparency, dock colour and blur effect, icons size, icon shadows, label settings, choose indicators for specific theme and dock position,
 - Effects - add special effects like magnification or bounce on mouse-over
-- Themes - you can choose from a variety of themes to change the look of your dock,
-- Sounds - assign sounds to different actions like launching item, hiding dock or recycling your bin
+- Themes - choose from a variety of themes to change the look of your dock,
+- Sounds - assign sounds to different actions like launching item, hiding dock or recycling bin
 - Tasks - adjust appearance of running tasks or permanently hide taskbar
-- Shortcuts - add shortcuts to your favourite applications, files, and directories and show their content as list
+- Shortcuts - add shortcuts to your favourite applications, files, directories and show their content as list
 - About - change Nexus preference window and dock context menus theme
 
 When Thumbnails for running app is enabled, it can cause some graphical issues (explorer top bar randomly flashes) for apps with mica effect enabled. To fix that, either disable Thumbnails in Nexus preferences in Advanced tab -> Performance Settings -> Advanced -> Disable window thumbnails, or disable mica effect (Taskbar Properties -> Explorer -> disable Mica effect on top.
