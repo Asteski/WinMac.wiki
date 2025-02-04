@@ -60,7 +60,7 @@ Recent Items content can be cleared using:
 
 Icons are stored in *C:\Users\Public\Documents\Winstep\Icons*
 
-For more details on Nexus Dock, please visit [Winstep Documentation](https://www.winstep.net/nexus.asp).
+For more details on Nexus, please visit [Winstep Documentation](https://www.winstep.net/nexus.asp).
 
 # PowerToys
 Microsoft PowerToys is a set of utilities designed to enhance productivity and customization on Windows systems. It provides users with additional functionalities to streamline their workflow and personalize their Windows experience. By default, WinMac activates these PowerToys utilities:
