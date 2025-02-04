@@ -24,7 +24,7 @@ Please remember to run *EasyLauncher.bat* as an Administrator, by clicking Run a
 5. [WinMac Menu](https://github.com/Asteski/WinMac/wiki/Configuration#winmac-menu) (including [NewModernWinver](https://github.com/torchgm/NewModernWinver))
 6. [TopNotify](https://github.com/SamsidParty/TopNotify)
 7. [Stahky](https://github.com/joedf/stahky)
-8. [Keyboard Shortcuts](https://github.com/Asteski/WinMac/wiki/Commands-cheat-sheet#keyboard-shortcuts)
+8. [Keyboard Shortcuts](https://github.com/Asteski/WinMac/wiki/Keyboard-Shortcuts)
 9. [Nexus](https://github.com/Asteski/WinMac/wiki/Configuration#nexus)
 10. [Windhawk](https://github.com/ramensoftware/windhawk) (**not supported on ARM devices**)
 11. [HotCorners](https://github.com/Asteski/WinMac/wiki/Configuration#hot-corners) (including [WinXCorners](https://github.com/vhanla/winxcorners), [Simple Sticky Notes](https://www.simplestickynotes.com/) and [WinLaunch](https://github.com/jensroth-git/WinLaunch))
