@@ -2,11 +2,11 @@
 
 **It is recommended to install/uninstall components as an Administrator. *Dock* (Winstep Nexus) installation will be skipped in admin session, as it is mandatory to install it in *non-elevated (user) session*.**
 
+**Please disable Windows Defender/3rd party Anti-virus to prevent issues with installing and uninstalling icons pack. Icon Pack installer replaces system files, so Windows Defender will detect it as a security risk.**
+
 In order to ensure sucessfull deployment process, it is mandatory to run batch script in Powershell 7 (**not Windows Powershell**). Do not run scripts directly from _pwsh_ directory! You can install it either [manually](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.4) or by using winget command *"winget install microsoft.powershell"*. Everything else (including [Nuget](https://learn.microsoft.com/en-us/powershell/gallery/powershellget/supported-repositories?view=powershellget-3.x) and [Winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/)) will be installed automatically, if not already installed. 
 
 Download WinMac by cloning main branch locally (**recommended**), or using latest version from [release section](https://github.com/Asteski/WinMac/releases).
-
-**Please disable Windows Defender/3rd party Anti-virus to prevent issues with installing and uninstalling icons pack. Icon Pack installer replaces system files, so Windows Defender will detect it as a security risk.**
 
 I do not recommend installing WinMac on any insiders build of Windows 11. You can try but I can't promise its stability nor support in case of issues.
 
