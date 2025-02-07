@@ -6,7 +6,7 @@ In order to ensure sucessfull deployment process, it is mandatory to run batch s
 
 Download WinMac by cloning main branch locally (**recommended**), or using latest version from [release section](https://github.com/Asteski/WinMac/releases).
 
-Please disable Windows Defender/3rd party Anti-virus to prevent issues with applying icons pack or exclude _.\bin\iconpack_ subdirectory in locally cloned WinMac folder. Icon Pack installer replaces system dll files, so Windows Defender will detect it as a security risk, when in reality it just replaces icons part of system files.
+**Please disable Windows Defender/3rd party Anti-virus to prevent issues with installing and uninstalling icons pack. Icon Pack installer replaces system dll files, so Windows Defender will detect it as a security risk, when in reality it just replaces system files, that has icons.**
 
 I do not recommend installing WinMac on any insiders build of Windows 11. You can try but I can't promise its stability nor support in case of issues.
 
