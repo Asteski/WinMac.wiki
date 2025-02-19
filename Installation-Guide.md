@@ -86,7 +86,7 @@ By choosing theme style, you tell WinMac deployment script to which mode you wan
 
 Nexus Dock has a bug, that doesn't load correct dock separator on the first run. To activate the correct one, simply go to Nexus Preferences -> Themes -> select desired or keep current theme, click apply and restart Nexus.
 
-System DLL files that are replaced by Icons Pack, can often be replaced by Windows Update. If that happens, you don't need to uninstall and install _Others_ component again, you can just simply run [either icon pack manually](https://github.com/Asteski/WinMac/tree/main/bin), and safely redeploy those DLLs. You'd need to run it twice - once for uninstallation, and again for installation.
+System DLL files that are replaced by Icons Pack, can often be replaced by Windows Update. If that happens, you don't need to uninstall and install _Others_ component again, you can just simply run [either icon pack manually](https://github.com/Asteski/WinMac/tree/main/bin/iconpack), and safely redeploy those DLLs. You'd need to run it twice - once for uninstallation, and again for installation.
 
 ## Uninstallation
 
