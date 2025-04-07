@@ -20,9 +20,9 @@ Additional utilities I tested and recommend to check out:
 ## Terminal
 
 - [Far Manager](https://www.farmanager.com/) - manage files and archives in Terminal
-- [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/) - run a GNU/Linux environment in Windows Terminal
 - [Oh My Posh](https://ohmyposh.dev/) - feature-rich prompt theme engine for Powershell
 - [Super God Mode](https://github.com/ThioJoe/Windows-Super-God-Mode) - generate shortcuts to all special shell folders, named folders, task links, system settings, deep links, and URL protocols in Windows
+- [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/) - run a GNU/Linux environment in Windows Terminal
 - [Winutil](https://github.com/ChrisTitusTech/winutil) - install Programs, Tweaks, Fixes, Updates and remove Windows bloat
 
 ## PowerToys Run plugins
