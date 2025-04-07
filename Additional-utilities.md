@@ -23,7 +23,7 @@ Additional utilities I tested and recommend to check out:
 - [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/) - run a GNU/Linux environment in Windows Terminal
 - [Oh My Posh](https://ohmyposh.dev/) - feature-rich prompt theme engine for Powershell
 - [Super God Mode](https://github.com/ThioJoe/Windows-Super-God-Mode) - generate shortcuts to all special shell folders, named folders, task links, system settings, deep links, and URL protocols in Windows
-- [Winutil](https://github.com/ChrisTitusTech/winutil) - install Programs, Tweaks, Fixes, Updates and remove unnecessary bloat
+- [Winutil](https://github.com/ChrisTitusTech/winutil) - install Programs, Tweaks, Fixes, Updates and remove Windows bloat
 
 ## PowerToys Run plugins
 - [Visual Studio](https://github.com/davidegiacometti/PowerToys-Run-VisualStudio) - list Visual Studio projects
