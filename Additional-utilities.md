@@ -2,27 +2,28 @@ Additional utilities I tested and recommend to check out:
 
 ## Programs
 
-- [Advanced Window Snap](https://gist.github.com/park-brian/f3f790e559e5145b99bf0f19c7928dd8) is an advance Window snapping script written in AHK
-- [AltSnap](https://github.com/RamonUnch/AltSnap) to move and resize windows by using the Alt key
-- [Auto Dark Mode](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode) is a theme automation tool
-- [Droptop Four](https://droptopfour.com/) is a dropdown menu bar and app launcher for [Rainmeter](https://www.rainmeter.net/)
-- [Eartrumpet](https://eartrumpet.app/) is a great replacement for standard audio tray panel, that allows to control volume for all running apps
-- [Flow Launcher](https://www.flowlauncher.com/) is an alternative quick launcher, which can be triggered using Win key
-- [privacy.sexy](https://github.com/undergroundwires/privacy.sexy) is a privacy tool to maximize your privacy and security and to get rid of unwanted bloat
-- [Quicklook](https://github.com/QL-Win/QuickLook) resembles Peak utility from PowerToys, but can be triggered using only space bar like on MacOS
-- [Rectify11](https://github.com/Rectify11/Installer) improves UI and icons consistency of Windows 11
+- [Advanced Window Snap](https://gist.github.com/park-brian/f3f790e559e5145b99bf0f19c7928dd8) - advance Window snapping script written in AHK
+- [AltSnap](https://github.com/RamonUnch/AltSnap) - move and resize windows by using the Alt key
+- [Auto Dark Mode](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode) - theme automation tool
+- [Droptop Four](https://droptopfour.com/) - dropdown menu bar and app launcher for [Rainmeter](https://www.rainmeter.net/)
+- [Eartrumpet](https://eartrumpet.app/) - replacement of standard audio tray panel, that allows to control volume for all running apps
+- [Flow Launcher](https://www.flowlauncher.com/) - alternative quick launcher, which can be triggered using Win key
+- [privacy.sexy](https://github.com/undergroundwires/privacy.sexy) - privacy tool to maximize your privacy and security and to get rid of unwanted bloat
+- [Quicklook](https://github.com/QL-Win/QuickLook) - resembles Peak utility from PowerToys, but can be triggered using only space bar like on MacOS
+- [Rectify11](https://github.com/Rectify11/Installer) - improves UI and icons consistency of Windows 11
 - [T-Clock](https://github.com/White-Tiger/T-Clock) - highly customizable Windows taskbar clock
-- [Traffic Monitor](https://github.com/zhongyang219/TrafficMonitor) is a hardware usage and network traffic monitoring widget for taskbar
-- [Twinkle Tray](https://github.com/xanderfrangos/twinkle-tray) to control brightness of multiple monitors from tray icon
-- [WinDynamicDesktop](https://github.com/t1m0thyj/WinDynamicDesktop) is a port of macOS Mojave Dynamic Desktop feature to Windows
-- [WinX Menu Editor](https://winaero.com/winx-menu-editor-v3-0/) to edit WinX Menu entries
+- [Traffic Monitor](https://github.com/zhongyang219/TrafficMonitor) - hardware usage and network traffic monitoring widget for taskbar
+- [Twinkle Tray](https://github.com/xanderfrangos/twinkle-tray) - control brightness of multiple monitors from tray icon
+- [WinDynamicDesktop](https://github.com/t1m0thyj/WinDynamicDesktop) - port of macOS Mojave Dynamic Desktop feature to Windows
+- [WinX Menu Editor](https://winaero.com/winx-menu-editor-v3-0/) - edit WinX Menu entries
 
 ## Terminal
 
-- [Far Manager](https://www.farmanager.com/) is a program for managing files and archives in Terminal
-- [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/) allows to run a GNU/Linux environment in Windows Terminal
-- [Oh My Posh](https://ohmyposh.dev/) is a feature-rich prompt theme engine for Powershell
-- [Super God Mode](https://github.com/ThioJoe/Windows-Super-God-Mode) to generate shortcuts to all special shell folders, named folders, task links, system settings, deep links, and URL protocols in Windows
+- [Far Manager](https://www.farmanager.com/) - manage files and archives in Terminal
+- [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/) - run a GNU/Linux environment in Windows Terminal
+- [Oh My Posh](https://ohmyposh.dev/) - feature-rich prompt theme engine for Powershell
+- [Super God Mode](https://github.com/ThioJoe/Windows-Super-God-Mode) - generate shortcuts to all special shell folders, named folders, task links, system settings, deep links, and URL protocols in Windows
+- [Winutil](https://github.com/ChrisTitusTech/winutil) - install Programs, Tweaks, Fixes, Updates and remove unnecessary bloat
 
 ## PowerToys Run plugins
 - [Visual Studio](https://github.com/davidegiacometti/PowerToys-Run-VisualStudio) - list Visual Studio projects
