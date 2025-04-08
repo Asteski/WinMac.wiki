@@ -26,9 +26,13 @@ Additional utilities I tested and recommend to check out:
 - [Winutil](https://github.com/ChrisTitusTech/winutil) - install Programs, Tweaks, Fixes, Updates and remove Windows bloat
 
 ## PowerToys Run plugins
+- [Process Killer](https://github.com/8LWXpg/PowerToysRun-ProcessKiller) - kill processes
+- [SSH Plugin](https://github.com/8LWXpg/PowerToysRun-SSH) - connect to SSH clients
+- [RemoteDesktopUWP](https://github.com/8LWXpg/PowerToysRun-RemoteDesktopUWP) - open connections in Microsoft Remote Desktop UWP app 
+- [Firefox Bookmark](https://github.com/8LWXpg/PowerToysRun-FirefoxBookmark) - open bookmarks in Firefox or Firefox-based browsers like Zen
 - [Visual Studio](https://github.com/davidegiacometti/PowerToys-Run-VisualStudio) - list Visual Studio projects
 - [Web Search](https://github.com/Daydreamer-riri/PowerToys-Run-WebSearchShortcut) - run specific search engine via keyword prefixes
 - [ChatGPT](https://github.com/ferraridavide/ChatGPTPowerToys) - ChatGPT plugin
 - [Clipboard Manager](https://github.com/CoreyHayward/PowerToys-Run-ClipboardManager) - search and paste from clipboard history
 - [Spotify](https://github.com/waaverecords/PowerToys-Run-Spotify) - search Spotify and control its player
-- [Awesome PowerToys Run Plugins](https://github.com/hlaueriksson/awesome-powertoys-run-plugins) - list of other useful PTR plugins
+- [Awesome PowerToys Run Plugins](https://github.com/hlaueriksson/awesome-powertoys-run-plugins) - list of other useful plugins
