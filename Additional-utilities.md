@@ -32,7 +32,7 @@ Additional utilities I tested and recommend to check out:
 - [Firefox Bookmark](https://github.com/8LWXpg/PowerToysRun-FirefoxBookmark) - open bookmarks in Firefox or Firefox-based browsers like Zen
 - [Visual Studio](https://github.com/davidegiacometti/PowerToys-Run-VisualStudio) - list Visual Studio projects
 - [Web Search](https://github.com/Daydreamer-riri/PowerToys-Run-WebSearchShortcut) - run specific search engine via keyword prefixes
-- [ChatGPT](https://github.com/ferraridavide/ChatGPTPowerToys) - ChatGPT plugin
+- [ChatGPT](https://github.com/ferraridavide/ChatGPTPowerToys) - launch ChatGPT queries in the browser
 - [Clipboard Manager](https://github.com/CoreyHayward/PowerToys-Run-ClipboardManager) - search and paste from clipboard history
 - [Spotify](https://github.com/waaverecords/PowerToys-Run-Spotify) - search Spotify and control its player
 - [Awesome PowerToys Run Plugins](https://github.com/hlaueriksson/awesome-powertoys-run-plugins) - list of other useful plugins
