@@ -8,7 +8,6 @@ Additional utilities I tested and recommend to check out:
 - [Droptop Four](https://droptopfour.com/) - dropdown menu bar and app launcher for [Rainmeter](https://www.rainmeter.net/)
 - [Eartrumpet](https://eartrumpet.app/) - replacement of standard audio tray panel, that allows to control volume for all running apps
 - [Flow Launcher](https://www.flowlauncher.com/) - alternative quick launcher, which can be triggered using Win key
-- [privacy.sexy](https://github.com/undergroundwires/privacy.sexy) - privacy tool to maximize your privacy and security and to get rid of unwanted bloat
 - [Quicklook](https://github.com/QL-Win/QuickLook) - resembles Peak utility from PowerToys, but can be triggered using only space bar like on MacOS
 - [Rectify11](https://github.com/Rectify11/Installer) - improves UI and icons consistency of Windows 11
 - [T-Clock](https://github.com/White-Tiger/T-Clock) - highly customizable Windows taskbar clock
