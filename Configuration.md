@@ -122,7 +122,7 @@ Windhawk includes these mods:
 - Windows 11 Notification Center Styler
 - Classic Desktop icons
 
-In order to show an app icon and name in Audio Flyuot:
+In order to show an app icon and name in Audio Flyuot, go to Mod Settings in Advanced tab of Windows 11 Notification Center Styler mod, and:
 
-- icon - replace "controlStyles[4].styles[0]": "Visibility=Collapsed" to "controlStyles[4].styles[0]": "Margin=109,-20,0,-90",
-- name - replace "controlStyles[5].styles[0]": "Visibility=Collapsed" to "controlStyles[5].styles[0]": "Margin=7,-20,0,-90"
+- icon - replace _"controlStyles[4].styles[0]": "Visibility=Collapsed"_ with _"controlStyles[4].styles[0]": "Margin=109,-20,0,-90"_,
+- name - replace `"controlStyles[5].styles[0]": "Visibility=Collapsed"` with "_controlStyles[5].styles[0]": "Margin=7,-20,0,-90"_
