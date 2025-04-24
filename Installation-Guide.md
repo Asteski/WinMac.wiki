@@ -32,12 +32,6 @@ Please remember to run *EasyLauncher.bat* as an Administrator, by clicking Run a
 11. [HotCorners](https://github.com/Asteski/WinMac/wiki/Configuration#hot-corners) (including [WinXCorners](https://github.com/vhanla/winxcorners), [Simple Sticky Notes](https://www.simplestickynotes.com/) and [WinLaunch](https://github.com/jensroth-git/WinLaunch))
 12. Other settings
 
-Windhawk includes these mods:
-- Show folder sizes in Explorer details
-- Hide folders and files starting with dot
-- Name Explorer windows
-- Modernize folder picker dialog
-
 Other Settings includes these changes:
 - installs icon pack
 - installs and sets black cursor as default
