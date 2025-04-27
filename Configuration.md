@@ -14,6 +14,14 @@ Microsoft PowerToys is a set of utilities designed to enhance productivity and c
 
 PowerToys include many other utilities, which are all detailed in [MS Documentation](https://learn.microsoft.com/en-us/windows/powertoys/).
 
+# StartAllBack
+StartAllBack is a versatile software that provides users with numerous configuration options to customize their experience. Configuration is accessible in taskbar context menu and start menu under Properties. Here's a breakdown of each configuration option:
+
+- Taskbar - brings back Windows legacy taskbar, with options to change position, choose taskbar style and Start Orb icon, tweak tasks icons alignment and transparency,
+- Tray Icons - choose between 11, 10 (default) and 7 flyout style, turn system icons on or off and hide/show system tray icons,
+- Explorer - choose between 11, 10 and 7 (default) Explorer styles, turn mica effect on top and bring back classic context menu (default).
+
+Keep in mind that [StartAllBack](https://www.startallback.com) is not a free software and requires license to run permanently. **Free version will stop working after 100 days.**
 
 # WinMac Menu
 Start Menu have been replaced with customized Power User Menu called WinX, which can be customized with [WinX Menu Editor](https://winaero.com/winx-menu-editor-v3-0/) made by Winaero. This utility only works with Windows 10 taskbar (which is part of WinMac by default).
@@ -101,24 +109,7 @@ Use [Super God Mode](https://github.com/ThioJoe/Windows-Super-God-Mode) to gener
 
 WinX Editor can be used to create control panel shortcuts or other customized shortcuts.
 
-# StartAllBack
-StartAllBack is a versatile software that provides users with numerous configuration options to customize their experience. Configuration is accessible in taskbar context menu and start menu under Properties. Here's a breakdown of each configuration option:
-
-- Taskbar - brings back Windows legacy taskbar, with options to change position, choose taskbar style and Start Orb icon, tweak tasks icons alignment and transparency,
-- Tray Icons - choose between 11, 10 (default) and 7 flyout style, turn system icons on or off and hide/show system tray icons,
-- Explorer - choose between 11, 10 and 7 (default) Explorer styles, turn mica effect on top and bring back classic context menu (default).
-
-Keep in mind that [StartAllBack](https://www.startallback.com) is not a free software and requires license to run permanently. **Free version will stop working after 100 days.**
-
-# Task Scheduler
-
-Each binary file have been configured as tasks with admin privileges, that run on each user login. WinMac task group includes:
-- Keyboard Shortcuts - custom keyboard shortcuts [defined using AutoHotkey](https://github.com/Asteski/WinMac/tree/main/src/keyshortcuts), described in [Commands cheat sheet](https://github.com/Asteski/WinMac/wiki/Commands-cheat-sheet#keyboard-shortcuts)
-- Windows Key - [C# program](https://github.com/Asteski/WinMac/tree/main/src/windowskey) to trigger WinX menu using Win key, while keeping default and custom shortcuts with Win key supported
-- Start Button - every WinX/Classic start menu call, using keys mentioned in [WinMac menu configuration](https://github.com/Asteski/WinMac/wiki/Configuration#winmac-menu)
-
 # Windhawk
-
 Windhawk includes these mods:
 - Show folder sizes in Explorer details
 - Hide folders and files starting with dot
@@ -130,3 +121,9 @@ In order to show an app icon and name in Audio Flyuot, go to Mod Settings in Adv
 
 - icon - replace `"controlStyles[4].styles[0]": "Visibility=Collapsed"` with `"controlStyles[4].styles[0]": "Margin=109,-20,0,-90"`
 - name - replace `"controlStyles[5].styles[0]": "Visibility=Collapsed"` with `"controlStyles[5].styles[0]": "Margin=7,-20,0,-90"`
+
+# Task Scheduler
+Each binary file have been configured as tasks with admin privileges, that run on each user login. WinMac task group includes:
+- Keyboard Shortcuts - custom keyboard shortcuts [defined using AutoHotkey](https://github.com/Asteski/WinMac/tree/main/src/keyshortcuts), described in [Commands cheat sheet](https://github.com/Asteski/WinMac/wiki/Commands-cheat-sheet#keyboard-shortcuts)
+- Windows Key - [C# program](https://github.com/Asteski/WinMac/tree/main/src/windowskey) to trigger WinX menu using Win key, while keeping default and custom shortcuts with Win key supported
+- Start Button - every WinX/Classic start menu call, using keys mentioned in [WinMac menu configuration](https://github.com/Asteski/WinMac/wiki/Configuration#winmac-menu)
