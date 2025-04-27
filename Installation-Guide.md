@@ -74,6 +74,10 @@ Shell corners style option can enforce specific corners style on windows, contex
 
 By choosing theme style, you tell WinMac deployment script to which mode you want installer to adapt its components theming to.
 
+Default Dock resembles native macOS style, [reserving whole screen width at the bottom](https://github.com/Asteski/WinMac/blob/main/img/winmac_dark_04.png).
+
+Dynamic Dock [allows windows to fill whole screen space](https://github.com/Asteski/WinMac/blob/main/img/winmac_light_02.png), keeping dock on top and hide it when window will be maximized.
+
 ## Issues
 
 Nexus Dock has a bug, that doesn't load correct dock separator upon installation. To activate the correct one, simply go to Nexus Preferences -> Themes -> select desired or keep current theme, click apply and restart Nexus.
