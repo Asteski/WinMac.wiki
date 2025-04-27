@@ -55,7 +55,7 @@ Nexus Dock is a customizable dock for Windows that allows users to add shortcuts
 - Shortcuts - add shortcuts to your favourite applications, files, directories and show their content as list
 - About - change Nexus preference window and dock context menus theme
 
-There are 2 choices during installation:
+There are two styling choices you can make:
 - Default Dock resembles native macOS style, [reserving whole screen width at the bottom](https://github.com/Asteski/WinMac/blob/main/img/winmac_dark_04.png).
 - Dynamic Dock [allows windows to fill whole screen space](https://github.com/Asteski/WinMac/blob/main/img/winmac_light_02.png), keeping dock on top and hide it when window will be maximized.
 
