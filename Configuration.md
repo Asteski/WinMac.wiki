@@ -120,7 +120,6 @@ Windhawk includes these mods:
 - Name Explorer windows
 - Modernize folder picker dialog
 - Windows 11 Notification Center Styler
-- Classic Desktop icons
 
 In order to show an app icon and name in Audio Flyuot, go to Mod Settings in Advanced tab of Windows 11 Notification Center Styler mod, and:
 
