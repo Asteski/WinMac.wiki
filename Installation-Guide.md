@@ -12,10 +12,8 @@ I do not recommend installing WinMac on any insiders build of Windows 11. You ca
 
 You can run *EasyLauncher.bat* manually in Explorer, but it's recommended to use Powershell terminal, directly from WinMac directory. Here are the ways you can run different deployment mods:
 
-- *EasyLauncher.bat* runs installation GUI by default,
-- *EasyLayncher.bat -nogui* or *-n* runs installer fully in terminal,
-- *EasyLayncher.bat -uninstall* or *-u* runs uninstallation GUI,
-- *EasyLayncher.bat -uninstallnogui*  or *-un* runs uninstaller fully in terminal.
+- *EasyLauncher.bat* runs installation GUI by default
+- *EasyLayncher.bat -nogui* or *-n* runs installer fully in terminal
 
 Please remember to run *EasyLauncher.bat* as an Administrator, by clicking Run as Administrator in Explorer context menu, or from elevated (administrator) terminal session. Here's the list of components that WinMac currently includes:
 
@@ -84,6 +82,9 @@ System DLL files that are replaced by Icons Pack, can often be replaced by Windo
 
 ## Uninstallation
 
-It is recommended to uninstall all components as an Administrator.
+Run Administrator Powershell session, directly from WinMac directory. Here are the ways you can run different mods:
+
+- *EasyLayncher.bat -uninstall* or *-u* runs uninstallation GUI
+- *EasyLayncher.bat -uninstallnogui*  or *-un* runs uninstaller fully in terminal
 
 Vim, Winstep Nexus, Windhawk and Icon Pack will show prompt you need to click through to uninstall, as they do not support silent uninstallation process.
