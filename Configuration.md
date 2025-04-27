@@ -1,33 +1,19 @@
-# Hot Corners
-WinXCorners allows to configure each of the screen corner to trigger specific actions. Advanced settings allow to configure triger delays, showing countdown and disabling hot corners on full screen app.
+# PowerToys
+Microsoft PowerToys is a set of utilities designed to enhance productivity and customization on Windows systems. It provides users with additional functionalities to streamline their workflow and personalize their Windows experience. By default, WinMac activates these PowerToys utilities:
 
-HotCorners component installs two additonal apps: Simple Sticky Notes and WinLaunch.
+- [PowerToys Run](https://learn.microsoft.com/en-us/windows/powertoys/run) - Spotlight-like utility, activated with Ctrl+Space
+- [Always On Top](https://learn.microsoft.com/en-us/windows/powertoys/always-on-top) - activated with Win+A
+- [FancyZones](https://learn.microsoft.com/en-us/windows/powertoys/fancyzones) - activated by holding Shift while dragging a window
+- [Find My Mouse](https://learn.microsoft.com/en-us/windows/powertoys/mouse-utilities) - find cursor by shaking your mouse
+- [Peek](https://learn.microsoft.com/en-us/windows/powertoys/peek) - QuickLook-like extension, activated with Alt+Space
+- [Image Resizer](https://learn.microsoft.com/en-us/windows/powertoys/image-resizer) - right click from File Explorer and instantly resize one or many images
+- [Color Picker](https://learn.microsoft.com/en-us/windows/powertoys/color-picker) - activated with Win+C
+- [Advanced Paste](https://learn.microsoft.com/en-us/windows/powertoys/advanced-paste) - activated with Ctrl+Shift+V
+- [Workspaces](https://learn.microsoft.com/en-us/windows/powertoys/workspaces) -  desktop manager utility for launching a set of applications to custom positions and configurations, activated with Win+Ctrl+`
+- [Everything](https://github.com/lin-ycv/EverythingPowerToys) - quick search plugin for PowerToys Run, activated with ?
 
-Default setup includes two triggers at the bottom corners, with actions:
+PowerToys include many other utilities, which are all detailed in [MS Documentation](https://learn.microsoft.com/en-us/windows/powertoys/).
 
-- Launchpad (WinLaunch) at bottom left (Custom Command 2)
-- create new note (Simple Sticky Notes alt+n hotkey) at bottom right (Custom Command 3)
-
-WinXCorners already includes many default actions from which you can choose from, like:
-
-- Show All Windows
-- Show Desktop
-- Start Screen Saver
-- Turn Off Monitors
-- Start Menu
-- Action Center
-- Hide Other Windows
-
-Other custom commands:
-
-- Custom Command 1 - run file explorer
-- Custom Command 4 - hide unfocused windows as an alternative to _Hide Other Windows_ action if not working
-
-Custom commands supports running executable files, by simply providing executable file path to Custom Command in Advanced settings.
-
-[Here's a guide on how to configure custom commands to trigger keyboard shortcuts.](https://github.com/vhanla/winxcorners?tab=readme-ov-file#-custom-hotkeys--%EF%B8%8F)
-
-You can easily change Simple Sticky Notes trigger behavior, by changing keyboard shortcut for Custom Command 3. [List of available SSN hotkeys.](https://github.com/Asteski/WinMac/wiki/Keyboard-Shortcuts#notes)
 
 # WinMac Menu
 Start Menu have been replaced with customized Power User Menu called WinX, which can be customized with [WinX Menu Editor](https://winaero.com/winx-menu-editor-v3-0/) made by Winaero. This utility only works with Windows 10 taskbar (which is part of WinMac by default).
@@ -71,21 +57,36 @@ Icons are stored in *C:\Users\Public\Documents\Winstep\Icons*
 
 For more details on Nexus, please visit [Winstep Documentation](https://www.winstep.net/nexus.asp).
 
-# PowerToys
-Microsoft PowerToys is a set of utilities designed to enhance productivity and customization on Windows systems. It provides users with additional functionalities to streamline their workflow and personalize their Windows experience. By default, WinMac activates these PowerToys utilities:
+# Hot Corners
+WinXCorners allows to configure each of the screen corner to trigger specific actions. Advanced settings allow to configure triger delays, showing countdown and disabling hot corners on full screen app.
 
-- [PowerToys Run](https://learn.microsoft.com/en-us/windows/powertoys/run) - Spotlight-like utility, activated with Ctrl+Space
-- [Always On Top](https://learn.microsoft.com/en-us/windows/powertoys/always-on-top) - activated with Win+A
-- [FancyZones](https://learn.microsoft.com/en-us/windows/powertoys/fancyzones) - activated by holding Shift while dragging a window
-- [Find My Mouse](https://learn.microsoft.com/en-us/windows/powertoys/mouse-utilities) - find cursor by shaking your mouse
-- [Peek](https://learn.microsoft.com/en-us/windows/powertoys/peek) - QuickLook-like extension, activated with Alt+Space
-- [Image Resizer](https://learn.microsoft.com/en-us/windows/powertoys/image-resizer) - right click from File Explorer and instantly resize one or many images
-- [Color Picker](https://learn.microsoft.com/en-us/windows/powertoys/color-picker) - activated with Win+C
-- [Advanced Paste](https://learn.microsoft.com/en-us/windows/powertoys/advanced-paste) - activated with Ctrl+Shift+V
-- [Workspaces](https://learn.microsoft.com/en-us/windows/powertoys/workspaces) -  desktop manager utility for launching a set of applications to custom positions and configurations, activated with Win+Ctrl+`
-- [Everything](https://github.com/lin-ycv/EverythingPowerToys) - quick search plugin for PowerToys Run, activated with ?
+HotCorners component installs two additonal apps: Simple Sticky Notes and WinLaunch.
 
-PowerToys include many other utilities, which are all detailed in [MS Documentation](https://learn.microsoft.com/en-us/windows/powertoys/).
+Default setup includes two triggers at the bottom corners, with actions:
+
+- Launchpad (WinLaunch) at bottom left (Custom Command 2)
+- create new note (Simple Sticky Notes alt+n hotkey) at bottom right (Custom Command 3)
+
+WinXCorners already includes many default actions from which you can choose from, like:
+
+- Show All Windows
+- Show Desktop
+- Start Screen Saver
+- Turn Off Monitors
+- Start Menu
+- Action Center
+- Hide Other Windows
+
+Other custom commands:
+
+- Custom Command 1 - run file explorer
+- Custom Command 4 - hide unfocused windows as an alternative to _Hide Other Windows_ action if not working
+
+Custom commands supports running executable files, by simply providing executable file path to Custom Command in Advanced settings.
+
+[Here's a guide on how to configure custom commands to trigger keyboard shortcuts.](https://github.com/vhanla/winxcorners?tab=readme-ov-file#-custom-hotkeys--%EF%B8%8F)
+
+You can easily change Simple Sticky Notes trigger behavior, by changing keyboard shortcut for Custom Command 3. [List of available SSN hotkeys.](https://github.com/Asteski/WinMac/wiki/Keyboard-Shortcuts#notes)
 
 # Stahky
 Configuration file is part of Stahky installation directory, which you can access using _stack go_ command. It also includes _config_ subfolder, with config templates and predefined shortcuts.
