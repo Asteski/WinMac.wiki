@@ -55,6 +55,10 @@ Nexus Dock is a customizable dock for Windows that allows users to add shortcuts
 - Shortcuts - add shortcuts to your favourite applications, files, directories and show their content as list
 - About - change Nexus preference window and dock context menus theme
 
+There are 2 choices during installation:
+- Default Dock resembles native macOS style, [reserving whole screen width at the bottom](https://github.com/Asteski/WinMac/blob/main/img/winmac_dark_04.png).
+- Dynamic Dock [allows windows to fill whole screen space](https://github.com/Asteski/WinMac/blob/main/img/winmac_light_02.png), keeping dock on top and hide it when window will be maximized.
+
 When Thumbnails for running app is enabled, it can cause some graphical issues (explorer top bar randomly flashes) for apps with mica effect enabled. To fix that, either disable Thumbnails in Nexus preferences in Advanced tab -> Performance Settings -> Advanced -> Disable window thumbnails, or disable mica effect (Taskbar Properties -> Explorer -> disable Mica effect on top.
 
 Nexus has a bug, that doesn't load correct dock separator on the first run, showing a default separator instead. To activate the correct one, simply go to Nexus Preferences -> Themes -> select desired or keep current theme -> click apply and restart Nexus.
