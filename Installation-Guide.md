@@ -76,7 +76,7 @@ By choosing theme style, you tell WinMac deployment script to which mode you wan
 
 Default Dock resembles native macOS style, [reserving whole screen width at the bottom](https://github.com/Asteski/WinMac/blob/main/img/winmac_dark_04.png).
 
-Dynamic Dock [allows windows to fill whole screen space](https://github.com/Asteski/WinMac/blob/main/img/winmac_light_02.png), keeping dock on top and hide it when window will be maximized.
+Dynamic Dock [allows windows to fill whole desktop space](https://github.com/Asteski/WinMac/blob/main/img/winmac_light_02.png), keeping dock on top and hide it when window will be maximized.
 
 ## Issues
 
