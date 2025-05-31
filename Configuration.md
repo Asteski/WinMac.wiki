@@ -111,10 +111,21 @@ WinX Editor can be used to create control panel shortcuts or other customized sh
 
 # Windhawk
 Windhawk includes these mods:
-- Show folder sizes in Explorer details
-- Hide folders and files starting with dot
+- Better file sizes in Explorer details
+- Classic Explorer navigation bar
+- CTRL+SHIFT+C quotes remover
+- Customize Windows notifications placement
+- Disable Feedback Hub Hotkey
+- Dot Hide
+- Modernize Folder Picker Dialog
 - Name Explorer windows
-- Modernize folder picker dialog
+- No Focus Rectangle
+- Open With - Remove Microsoft Store Menu Item
+- Remove File Explorer Suffixes
+- Resource Redirect
+- Themed Regedit ListView
+- Turn off change file extension warning
+- Windows 11 File Explorer Styler
 - Windows 11 Notification Center Styler
 
 In order to show an app icon and name in Audio Flyuot, go to Mod Settings in Advanced tab of Windows 11 Notification Center Styler mod, and:
