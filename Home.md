@@ -24,6 +24,7 @@ WinMac includes these components:
 - [PSTree](https://github.com/santisq/PSTree) by santisq
 - [ntop](https://github.com/gsass1/NTop) by gsass1
 - [ptr](https://github.com/8LWXpg/ptr) by 8LWXpg
+- [z](https://github.com/rupa/z) by rupa
 
 Keep in mind that StartAllBack is not a free software and requires license to run permanently. **Free version will stop working after 100 days.**
 
