@@ -22,10 +22,10 @@ StartAllBack is a versatile software that provides users with numerous configura
 - Explorer - choose between 11, 10 and 7 (default) Explorer styles, turn mica effect on top and bring back classic context menu (default).
 
 You can switch between 4 File Explorer Styles:
-- WinMac Modern-styled explorer: enable Win 11 Command Bar and disable _Mica effect on top_ in StartAllBack Explorer properties, and enable _Windows 11 File Explorer Styler_ and _Classic Explorer navigation bar_ in Windhawk
-- Default Windows 11 explorer: enable Win 11 Command Bar and disable _Mica effect on top_ in StartAllBack Explorer properties, and disable _Windows 11 File Explorer Styler_ and _Classic Explorer navigation bar_ in Windhawk
-- Default Windows 10 explorer: enable Win 10 Ribbon UI and Mica effect on top_ in StartAllBack Explorer properties, and disable _Windows 11 File Explorer Styler_ and _Classic Explorer navigation bar_ in Windhawk
-- Classic (Windows 7) explorer: enable Win 7 Command Car and Mica effect on top_ in StartAllBack Explorer properties, and disable _Windows 11 File Explorer Styler_ and _Classic Explorer navigation bar_ in Windhawk
+- _WinMac Modern-styled explorer_: enable Win 11 Command Bar and disable _Mica effect on top_ in StartAllBack Explorer properties, and enable _Windows 11 File Explorer Styler_ and _Classic Explorer navigation bar_ in Windhawk
+- _Default Windows 11 explorer_: enable Win 11 Command Bar and disable _Mica effect on top_ in StartAllBack Explorer properties, and disable _Windows 11 File Explorer Styler_ and _Classic Explorer navigation bar_ in Windhawk
+- _Default Windows 10 explorer_: enable Win 10 Ribbon UI and Mica effect on top_ in StartAllBack Explorer properties, and disable _Windows 11 File Explorer Styler_ and _Classic Explorer navigation bar_ in Windhawk
+- _Classic (Windows 7) explorer_: enable Win 7 Command Car and Mica effect on top_ in StartAllBack Explorer properties, and disable _Windows 11 File Explorer Styler_ and _Classic Explorer navigation bar_ in Windhawk
 
 Keep in mind that [StartAllBack](https://www.startallback.com) is not a free software and requires license to run permanently. **Free version will stop working after 100 days.**
 
@@ -47,12 +47,12 @@ Nexus Dock is a customizable dock for Windows that allows users to add shortcuts
 - Modules - integrate widgets like clock, weather forecast, CPU meter, etc.
 - Position - place the dock on any edge of the screen and adjust its alignment
 - Behaviour - set the dock to auto-hide, stay on top, prevent dock overlapping or behave like a normal window
-- Appearance - adjust dock transparency, dock colour and blur effect, icons size, icon shadows, label settings, choose indicators for specific theme and dock position,
+- Appearance - adjust dock transparency, dock color and blur effect, icons size, icon shadows, label settings, choose indicators for specific theme and dock position,
 - Effects - add special effects like magnification or bounce on mouse-over
 - Themes - choose from a variety of themes to change the look of your dock,
 - Sounds - assign sounds to different actions like launching item, hiding dock or recycling bin
 - Tasks - adjust appearance of running tasks or permanently hide taskbar
-- Shortcuts - add shortcuts to your favourite applications, files, directories and show their content as list
+- Shortcuts - add shortcuts to your favorite applications, files, directories and show their content as list
 - About - change Nexus preference window and dock context menus theme
 
 There are two styling choices you can make:
