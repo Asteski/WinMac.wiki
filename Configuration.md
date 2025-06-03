@@ -21,7 +21,7 @@ StartAllBack is a versatile software that provides users with numerous configura
 - Tray Icons - choose between 11, 10 (default) and 7 flyout style, turn system icons on or off and hide/show system tray icons,
 - Explorer - choose between 11, 10 and 7 (default) Explorer styles, turn mica effect on top and bring back classic context menu (default).
 
-You can switch between 4 File Explorer Styles:
+You can switch between four File Explorer Styles:
 - _WinMac Modern-styled explorer_: enable Win 11 Command Bar and disable _Mica effect on top_ in StartAllBack Explorer properties, and enable _Windows 11 File Explorer Styler_ and _Classic Explorer navigation bar_ in Windhawk
 - _Default Windows 11 explorer_: enable Win 11 Command Bar and disable _Mica effect on top_ in StartAllBack Explorer properties, and disable _Windows 11 File Explorer Styler_ and _Classic Explorer navigation bar_ in Windhawk
 - _Default Windows 10 explorer_: enable Win 10 Ribbon UI and _Mica effect on top_ in StartAllBack Explorer properties, and disable _Windows 11 File Explorer Styler_ and _Classic Explorer navigation bar_ in Windhawk
