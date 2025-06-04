@@ -89,4 +89,4 @@ Run Administrator Powershell session, directly from WinMac directory. Here are t
 - *EasyLayncher.bat -uninstall* or *-u* runs uninstallation GUI
 - *EasyLayncher.bat -uninstallnogui*  or *-un* runs uninstaller fully in terminal
 
-Vim, Winstep Nexus, Windhawk and Icon Pack will show prompt you need to click through to uninstall, as they do not support silent uninstallation process.
+Vim, Winstep Nexus and Windhawk will show prompt you need to click through to uninstall, as they do not support silent uninstallation process.
