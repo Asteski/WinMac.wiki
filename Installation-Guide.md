@@ -2,8 +2,6 @@
 
 **It is recommended to install/uninstall components as an Administrator. *Dock* (Winstep Nexus) installation will be skipped in admin session, as it is mandatory to install it in *non-elevated (user) session*.**
 
-**Please disable Windows Defender/3rd party Anti-virus to prevent issues with installing and uninstalling icons pack. Icon Pack installer replaces system files, so Windows Defender will detect it as a security risk. Check [Icon Pack Maker home page](https://uxthemepatcher.com/icon-pack-maker/) for more information.**
-
 In order to ensure sucessfull deployment process, it is mandatory to run batch script in Powershell 7 (**not Windows Powershell**). Do not run scripts directly from _pwsh_ directory! You can install it either [manually](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.4) or by using winget command *"winget install microsoft.powershell"*. Everything else (including [Nuget](https://learn.microsoft.com/en-us/powershell/gallery/powershellget/supported-repositories?view=powershellget-3.x) and [Winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/)) will be installed automatically, if not already installed. 
 
 Download WinMac by cloning main branch locally (**recommended**), or using latest version from [release section](https://github.com/Asteski/WinMac/releases).
@@ -22,11 +20,11 @@ Please remember to run *EasyLauncher.bat* as an Administrator, by clicking Run a
 3. Powershell Profile
 4. [StartAllBack](https://startallback.com)
 5. [WinMac Menu](https://github.com/Asteski/WinMac/wiki/Configuration#winmac-menu) (including [NewModernWinver](https://github.com/torchgm/NewModernWinver) and [Open-Shell](https://github.com/Open-Shell/Open-Shell-Menu))
-6. [TopNotify](https://github.com/SamsidParty/TopNotify)
+6. [Windhawk](https://github.com/ramensoftware/windhawk) (**not supported on ARM devices**)
 7. [Stahky](https://github.com/joedf/stahky)
 8. [Keyboard Shortcuts](https://github.com/Asteski/WinMac/wiki/Keyboard-Shortcuts)
 9. [Nexus](https://github.com/Asteski/WinMac/wiki/Configuration#nexus)
-10. [Windhawk](https://github.com/ramensoftware/windhawk) (**not supported on ARM devices**)
+10. [MacType](https://mactype.net)
 11. [HotCorners](https://github.com/Asteski/WinMac/wiki/Configuration#hot-corners) (including [WinXCorners](https://github.com/vhanla/winxcorners), [Simple Sticky Notes](https://www.simplestickynotes.com/) and [WinLaunch](https://github.com/jensroth-git/WinLaunch))
 12. Other settings
 
@@ -36,7 +34,7 @@ Other Settings includes these changes:
 - pins User, Programs folders and Recycle Bin to Explorer quick access
 - removes shortcut arrows
 - removes Recycle Bin from Desktop
-- removes Home and Gallery from Explorer navigation pane
+- removes Home, Gallery and OneDrive from Explorer navigation pane
 - removes Widgets
 - adds End Task to Taskbar context menu
 - adds Themes option to Desktop context menu
