@@ -29,8 +29,7 @@ Please remember to run *EasyLauncher.bat* as an Administrator, by clicking Run a
 12. Other settings
 
 Other Settings includes these changes:
-- installs icon pack
-- installs and sets black cursor as default
+- installs and sets black cursor as default if Light theme is selected
 - pins User, Programs folders and Recycle Bin to Explorer quick access
 - removes shortcut arrows
 - removes Recycle Bin from Desktop
@@ -75,6 +74,10 @@ By choosing theme style, you tell WinMac deployment script to which mode you wan
 Default Dock resembles native macOS style, [reserving whole screen width at the bottom](https://github.com/Asteski/WinMac/blob/main/img/winmac_dark_04.png).
 
 Dynamic Dock [allows windows to fill whole desktop space](https://github.com/Asteski/WinMac/blob/main/img/winmac_light_02.png), keeping dock on top and hide it when window will be maximized.
+
+Modern Explorer is a slightly modified version of Windows 11 explorer before Moments 4 update.
+
+Classic Explorer is a legacy explorer with Windows 7 Ribbon, that includes tabs functionality.
 
 ## Issues
 
