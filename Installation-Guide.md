@@ -79,10 +79,6 @@ Modern Explorer is a slightly modified version of Windows 11 explorer before Mom
 
 Classic Explorer is a legacy explorer with Windows 7 Ribbon, that includes tabs functionality and M8ca transparency elements.
 
-## Issues
-
-Nexus Dock has a bug, that doesn't load correct dock separator upon installation. To activate the correct one, simply go to Nexus Preferences -> Themes -> select desired or keep current theme, click apply and restart Nexus.
-
 ## Uninstallation
 
 Run Administrator Powershell session, directly from WinMac directory. Here are the ways you can run different mods:
