@@ -21,6 +21,7 @@ WinMac provides new and most of the commonly used MacOS and Linux commands to Wi
 - *home* - go to user home folder
 - *desktop, desk* - go to desktop folder
 - *onedrive* - go to OneDrive folder
+- *z* - jump around recent folders
 
 # Linux/MacOS-like commands
 
