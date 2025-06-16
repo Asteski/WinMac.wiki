@@ -18,6 +18,9 @@ WinMac provides new and most of the commonly used MacOS and Linux commands to Wi
 - *test-admin* - check terminal session elevation status
 - *psversion, version, psver* - shows current Powershell version
 - *cpy, pst* - copy string from Terminal and paste it to Terminal
+- *home* - go to user home folder
+- *desktop, desk* - go to desktop folder
+- *onedrive* - go to OneDrive folder
 
 # Linux/MacOS-like commands
 
