@@ -48,8 +48,6 @@ Other Settings includes these changes:
     - Add to Favorites
     - Edit with Photos
 
-More details about other components can be found in [Configuration](https://github.com/Asteski/WinMac/wiki/Configuration) wiki page. 
-
 ## Configuration
 
 Powershell Profile includes a ton of functions, aliases and terminal configurations, that improves terminal use, and implements many commands known from macOS and linux. Besides, it also includes two different Powershell prompts to choose from:
@@ -80,6 +78,8 @@ Dynamic Dock [allows windows to fill whole desktop space](https://github.com/Ast
 Modern Explorer is a slightly modified version of Windows 11 explorer before Moments 4 update.
 
 Classic Explorer is a legacy explorer with Windows 7 Ribbon, that includes tabs functionality and M8ca transparency elements.
+
+More details about other components can be found in [Configuration](https://github.com/Asteski/WinMac/wiki/Configuration) wiki page. 
 
 ## Uninstallation
 
