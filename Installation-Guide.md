@@ -77,7 +77,7 @@ Dynamic Dock [allows windows to fill whole desktop space](https://github.com/Ast
 
 Modern Explorer is a slightly modified version of Windows 11 explorer before Moments 4 update.
 
-Classic Explorer is a legacy explorer with Windows 7 Ribbon, that includes tabs functionality and M8ca transparency elements.
+Classic Explorer is a legacy explorer with Windows 7 Ribbon, that includes tabs functionality and Mica transparency elements.
 
 More details about other components can be found in [Configuration](https://github.com/Asteski/WinMac/wiki/Configuration) wiki page. 
 
