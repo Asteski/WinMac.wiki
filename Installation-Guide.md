@@ -1,19 +1,19 @@
 **WinMac** simplifies the management process by enabling the use of a single bash script, for both installation and uninstallation. _EasyLauncher_ supports both a user-friendly graphical user interface (GUI) and a command-line interface for terminal use, making it accessible for users of all technical backgrounds.
 
-**It is recommended to install/uninstall components as an Administrator. *Dock* (Winstep Nexus) installation will be skipped in admin session, as it is mandatory to install it in *non-elevated (user) session*.**
+**It is mandatory to install/uninstall components as an Administrator.**
 
-In order to ensure sucessfull deployment process, it is mandatory to run batch script in Powershell 7 (**not Windows Powershell**). Do not run scripts directly from _pwsh_ directory! You can install it either [manually](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.4) or by using winget command *"winget install microsoft.powershell"*. Everything else (including [Nuget](https://learn.microsoft.com/en-us/powershell/gallery/powershellget/supported-repositories?view=powershellget-3.x) and [Winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/)) will be installed automatically, if not already installed. 
+In order to ensure successful deployment process, it is mandatory to run batch script in Powershell 7 (**not Windows Powershell**). Do not run scripts directly from _pwsh_ directory! You can install it either [manually](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.4) or by using winget command *"winget install microsoft.powershell"*. Everything else (including [Nuget](https://learn.microsoft.com/en-us/powershell/gallery/powershellget/supported-repositories?view=powershellget-3.x) and [Winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/)) will be installed automatically, if not already installed. 
 
 Download WinMac by cloning main branch locally (**recommended**), or using latest version from [release section](https://github.com/Asteski/WinMac/releases).
 
 I do not recommend installing WinMac on any insiders build of Windows 11. You can try but I can't promise its stability nor support in case of issues.
 
-You can run *EasyLauncher.bat* manually in Explorer, but it's recommended to use Powershell terminal, directly from WinMac directory. Here are the ways you can run different deployment mods:
+Here are the ways you can run different deployment mods:
 
 - *EasyLauncher.bat* runs installation GUI by default
 - *EasyLayncher.bat -nogui* or *-n* runs installer fully in terminal
 
-Please remember to run *EasyLauncher.bat* as an Administrator, by clicking Run as Administrator in Explorer context menu, or from elevated (administrator) terminal session. Here's the list of components that WinMac currently includes:
+List of components that WinMac currently includes:
 
 1. [PowerToys](https://github.com/Asteski/WinMac/wiki/Configuration#powertoys)
 2. [Everything](https://www.voidtools.com)
@@ -43,7 +43,7 @@ Other Settings includes these changes:
     - Restore Previous Versions
     - Scan with Microsoft Defender
     - Troubleshoot Compatibility
-    - Add to Favourites
+    - Add to Favorites
     - Edit with Photos
 
 More details about other components can be found in [Configuration](https://github.com/Asteski/WinMac/wiki/Configuration) wiki page. 
@@ -86,4 +86,4 @@ Run Administrator Powershell session, directly from WinMac directory. Here are t
 - *EasyLayncher.bat -uninstall* or *-u* runs uninstallation GUI
 - *EasyLayncher.bat -uninstallnogui*  or *-un* runs uninstaller fully in terminal
 
-Vim, Winstep Nexus and Windhawk will show prompt you need to click through to uninstall, as they do not support silent uninstallation process.
+Vim, Winstep Nexus, Windhawk and MacType will show prompt you need to click through to uninstall, as they do not support silent uninstallation process. Do not click restart after MacType uninstallation, let the script finish and restart computer one everything will be uninstalled.
