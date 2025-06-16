@@ -8,6 +8,8 @@ Download WinMac by cloning main branch locally (**recommended**), or using lates
 
 I do not recommend installing WinMac on any insiders build of Windows 11. You can try but I can't promise its stability nor support in case of issues.
 
+## Installation
+
 Here are the ways you can run different deployment mods:
 
 - *EasyLauncher.bat* runs installation GUI by default
