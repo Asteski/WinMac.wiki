@@ -62,7 +62,7 @@ Powershell profile includes a ton of functions, aliases and terminal configurati
 
 - Classic Explorer is a legacy explorer with Windows 7 Ribbon, that includes tabs functionality and Mica transparency elements.
 
-### Prompt style
+#### Prompt style
 
 - WinMac prompt:
 
@@ -87,9 +87,9 @@ By choosing theme style, you tell WinMac deployment script to which mode you wan
 
 #### Dock style
 
-Default Dock resembles native macOS style, [reserving whole screen width at the bottom](https://github.com/Asteski/WinMac/blob/main/img/winmac_dark_04.png).
+- Default Dock resembles native macOS style, [reserving whole screen width at the bottom](https://github.com/Asteski/WinMac/blob/main/img/winmac_dark_04.png).
 
-Dynamic Dock [allows windows to fill whole desktop space](https://github.com/Asteski/WinMac/blob/main/img/winmac_light_02.png), keeping dock on top and hide it when window will be maximized.
+- Dynamic Dock [allows windows to fill whole desktop space](https://github.com/Asteski/WinMac/blob/main/img/winmac_light_02.png), keeping dock on top and hide it when window will be maximized.
 
 More details about other components can be found in [Configuration](https://github.com/Asteski/WinMac/wiki/Configuration) wiki page. 
 
