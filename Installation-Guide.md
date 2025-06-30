@@ -101,3 +101,5 @@ Run Administrator Powershell session, directly from WinMac directory. Here are t
 - *EasyLayncher.bat -uninstallnogui*  or *-un* runs uninstaller fully in terminal
 
 Vim, Winstep Nexus, Windhawk and MacType will show prompt you need to click through to uninstall, as they do not support silent uninstallation process. Do not click restart after MacType uninstallation, let the script finish and restart computer one everything will be uninstalled.
+
+DO NOT uninstall applications independently through Control Panel or Apps Settings - always use EasyLauncher in uninstaller mode.
