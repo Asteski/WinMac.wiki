@@ -10,6 +10,7 @@ Additional utilities I tested and recommend to check out:
 - [Flow Launcher](https://www.flowlauncher.com/) - alternative quick launcher, which can be triggered using Win key
 - [Quicklook](https://github.com/QL-Win/QuickLook) - resembles Peak utility from PowerToys, but can be triggered using only space bar like on MacOS
 - [Rectify11](https://github.com/Rectify11/Installer) - improves UI and icons consistency of Windows 11
+- [SylphyHornPlusWin11](https://github.com/hwtnb/SylphyHornPlusWin11) - advanced Virtual Desktops manager
 - [T-Clock](https://github.com/White-Tiger/T-Clock) - highly customizable Windows taskbar clock
 - [Traffic Monitor](https://github.com/zhongyang219/TrafficMonitor) - hardware usage and network traffic monitoring widget for taskbar
 - [Twinkle Tray](https://github.com/xanderfrangos/twinkle-tray) - control brightness of multiple monitors from tray icon
