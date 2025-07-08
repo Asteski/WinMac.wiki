@@ -2,7 +2,7 @@
 
 _EasyLauncher_ batch file serves to invoke PowerShell scripts, providing a simple and efficient way to run installation by either using GUI or Powershell Terminal.
 
-Supported on Windows 11* with x86 & ARM** based platforms.
+Supported on Windows 11 Home, Pro, LTSC & IoT LTSC* with x86 & ARM** based platforms.
 
 Before running WinMac EasyLauncher, check [Installation guide](https://github.com/Asteski/WinMac/wiki/Installation-Guide) wiki page.
 
