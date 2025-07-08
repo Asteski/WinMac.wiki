@@ -22,10 +22,10 @@ StartAllBack is a versatile software that provides users with numerous configura
 - Explorer - choose between 11, 10 and 7 (default) Explorer styles, turn mica effect on top and bring back classic context menu (default).
 
 You can switch between four File Explorer Styles:
-- _WinMac Modern-styled explorer_: enable Win 11 Command Bar and disable _Mica effect on top_ in StartAllBack Explorer properties, and enable _Windows 11 File Explorer Styler_ and _Classic Explorer navigation bar_ in Windhawk
-- _Default Windows 11 explorer_: enable Win 11 Command Bar and disable _Mica effect on top_ in StartAllBack Explorer properties, and disable _Windows 11 File Explorer Styler_ and _Classic Explorer navigation bar_ in Windhawk
-- _Default Windows 10 explorer_: enable Win 10 Ribbon UI and _Mica effect on top_ in StartAllBack Explorer properties, and disable _Windows 11 File Explorer Styler_ and _Classic Explorer navigation bar_ in Windhawk
-- _Classic (Windows 7) explorer_: enable Win 7 Command Bar and _Mica effect on top_ in StartAllBack Explorer properties, and disable _Windows 11 File Explorer Styler_ and _Classic Explorer navigation bar_ in Windhawk
+- _WinMac Modern_: enable Win 11 Command Bar and disable _Mica effect on top_ in StartAllBack Explorer properties, and enable _Windows 11 File Explorer Styler_ and _Classic Explorer navigation bar_ in Windhawk
+- _Windows 11_: enable Win 11 Command Bar and disable _Mica effect on top_ in StartAllBack Explorer properties, and disable _Windows 11 File Explorer Styler_ and _Classic Explorer navigation bar_ in Windhawk
+- _Windows 10_: enable Win 10 Ribbon UI and _Mica effect on top_ in StartAllBack Explorer properties, and disable _Windows 11 File Explorer Styler_ and _Classic Explorer navigation bar_ in Windhawk
+- _Classic (Windows 7)_: enable Win 7 Command Bar and _Mica effect on top_ in StartAllBack Explorer properties, and disable _Windows 11 File Explorer Styler_ and _Classic Explorer navigation bar_ in Windhawk
 
 Keep in mind that [StartAllBack](https://www.startallback.com) is not a free software and requires license to run permanently. **Free version will stop working after 100 days.**
 
