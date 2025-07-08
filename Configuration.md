@@ -61,8 +61,6 @@ There are two styling choices you can make:
 
 When Thumbnails for running app is enabled, it can cause some graphical issues (explorer top bar randomly flashes) for apps with mica effect enabled. To fix that, either disable Thumbnails in Nexus preferences in Advanced tab -> Performance Settings -> Advanced -> Disable window thumbnails, or disable mica effect (Taskbar Properties -> Explorer -> disable Mica effect on top.
 
-Nexus has a bug, that doesn't load correct dock separator on the first run, showing a default separator instead. To activate the correct one, simply go to Nexus Preferences -> Themes -> select desired or keep current theme -> click apply and restart Nexus.
-
 Recent Items content can be cleared using:
 - context menu of Recent Items icon in Dock,
 - StartAllBack Properties: Taskbar Properties -> Advanced -> Clear list for either items or programs.
