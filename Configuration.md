@@ -136,9 +136,3 @@ In order to show an app icon and name in Audio Flyuot, go to Mod Settings in Adv
 
 - icon - replace `"controlStyles[4].styles[0]": "Visibility=Collapsed"` with `"controlStyles[4].styles[0]": "Margin=109,-20,0,-90"`
 - name - replace `"controlStyles[5].styles[0]": "Visibility=Collapsed"` with `"controlStyles[5].styles[0]": "Margin=7,-20,0,-90"`
-
-# Task Scheduler
-Each binary file have been configured as tasks with admin privileges, that run on each user login. WinMac task group includes:
-- Keyboard Shortcuts - custom keyboard shortcuts [defined using AutoHotkey](https://github.com/Asteski/WinMac/tree/main/src/keyshortcuts), described in [Commands cheat sheet](https://github.com/Asteski/WinMac/wiki/Commands-cheat-sheet#keyboard-shortcuts)
-- Windows Key - [C# program](https://github.com/Asteski/WinMac/tree/main/src/windowskey) to trigger WinX menu using Win key, while keeping default and custom shortcuts with Win key supported
-- Start Button - every WinX/Classic start menu call, using keys mentioned in [WinMac menu configuration](https://github.com/Asteski/WinMac/wiki/Configuration#winmac-menu)
