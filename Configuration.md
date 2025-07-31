@@ -5,7 +5,7 @@ Microsoft PowerToys is a set of utilities designed to enhance productivity and c
 - [Always On Top](https://learn.microsoft.com/en-us/windows/powertoys/always-on-top) - activated with Win+A
 - [FancyZones](https://learn.microsoft.com/en-us/windows/powertoys/fancyzones) - activated by holding Shift while dragging a window
 - [Find My Mouse](https://learn.microsoft.com/en-us/windows/powertoys/mouse-utilities) - find cursor by shaking your mouse
-- [Peek](https://learn.microsoft.com/en-us/windows/powertoys/peek) - QuickLook-like extension, activated with Space
+- [Peek](https://learn.microsoft.com/en-us/windows/powertoys/peek) - QuickLook-like extension, activated with Spacebar
 - [Image Resizer](https://learn.microsoft.com/en-us/windows/powertoys/image-resizer) - right click from File Explorer and instantly resize one or many images
 - [Color Picker](https://learn.microsoft.com/en-us/windows/powertoys/color-picker) - activated with Win+C
 - [Advanced Paste](https://learn.microsoft.com/en-us/windows/powertoys/advanced-paste) - activated with Ctrl+Shift+V
