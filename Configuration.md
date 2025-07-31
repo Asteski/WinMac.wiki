@@ -142,10 +142,11 @@ In order to show an app icon and name in Audio Flyuot, go to Mod Settings in Adv
 
 # Theme Switcher
 
-You can use Rectify11 themes with Theme Switcher (or any other custom theme), by modifying *[ThemeSwitcher.ps1](https://github.com/Asteski/WinMac/blob/feature/v1.2.0/config/reg/ThemeSwitcher.ps1#L61)* file (line 64). Command for custom theme is prepared for default Rectified themes, but you can replace it with any pair of themes you want:
-- just make sure they have *dark* and *light* strings in their file names,
-- include *$($mode)* variable in Start-Process command, where it's defined in the file name of your custom theme,
-- remmeber to comment line 63 and uncomment line 64 to avoid applying WinMac Default themes
+You can use Rectify11 themes (or any other custom theme) with Theme Switcher, by modifying *[ThemeSwitcher.ps1](https://github.com/Asteski/WinMac/blob/feature/v1.2.0/config/reg/ThemeSwitcher.ps1#L61)* file (line 64). Command for custom theme is prepared for default Rectified themes, but you can replace it with any pair of themes you want:
+- make sure they have *dark* and *light* strings in their file names,
+- include *$($mode)* variable in Start-Process command .theme file path, where it's defined as the file name of your custom theme,
+- remember to comment line 63 and uncomment line 64 to avoid applying *WinMac Default themes*,
+- make sure that theme related files (*.theme, *.msstyles) are stored within *%SystemRoot%\Resources\Themes* directory.
 
 In order to force dark titlebars with darkrectified or other themes, enable 'Show accent colour on title bars and window borders' in Settings > Personalization > Colours, or use application like MicaForEveryone.
 
@@ -157,5 +158,5 @@ Theme Switcher includes these steps in order:
 - Store icon change in Dock
 - Recycle Bin icons changes in both Dock and File Explorer
 - Start orb change in Taskbar
-- Cursor change
+- [Cursors](https://github.com/imshvc/windows-cursors-modern) change
 - Starting Explorer and Nexus Dock processes
