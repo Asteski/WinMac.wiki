@@ -118,6 +118,7 @@ Windhawk includes these mods:
 - Better file sizes in Explorer details
 - Classic Explorer navigation bar
 - CTRL+SHIFT+C quotes remover
+- Custom Shutdown dialog
 - Customize Windows notifications placement
 - Disable Feedback Hub Hotkey
 - Dot Hide
