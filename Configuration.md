@@ -125,14 +125,21 @@ Windhawk includes these mods:
 - Name Explorer windows
 - No Focus Rectangle
 - Open With - Remove Microsoft Store Menu Item
+- Remove Command Bar
 - Remove File Explorer Suffixes
 - Resource Redirect
 - Themed Regedit ListView
 - Turn off change file extension warning
+- UXTheme hook
 - Windows 11 File Explorer Styler
 - Windows 11 Notification Center Styler
+- Windows 11 Start Menu Styler
 
 In order to show an app icon and name in Audio Flyuot, go to Mod Settings in Advanced tab of Windows 11 Notification Center Styler mod, and:
 
 - icon - replace `"controlStyles[4].styles[0]": "Visibility=Collapsed"` with `"controlStyles[4].styles[0]": "Margin=109,-20,0,-90"`
 - name - replace `"controlStyles[5].styles[0]": "Visibility=Collapsed"` with `"controlStyles[5].styles[0]": "Margin=7,-20,0,-90"`
+
+# Rectify11 Themes
+
+` WIP `
