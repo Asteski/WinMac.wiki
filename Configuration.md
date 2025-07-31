@@ -38,12 +38,12 @@ WinMac menu includes two additional applications:
 - [Open-Shell](https://github.com/Open-Shell/Open-Shell-Menu) - used to assign WinX menu to left mouse click on start orb and Windows key
 
 Menu can be triggered with windows key, ctrl+esc, left, middle and right mouse buttons.
-Each of the options in WinMac Menu can be run with windows key combination, by pushing the other key after windows key is released, like Win + t for Task manager, Win + n for System settings, or Win + u + r to Restart.
+Each of the options in WinMac Menu can be run with windows key combination, by pushing the other key after windows key is released, like Win+t for Task manager, Win+n for System settings, or Win+u+r to Restart.
 
 # Nexus
 Nexus Dock is a customizable dock for Windows that allows users to add shortcuts and widgets for quick access. You can access it by going to Nexus _Preferences_ in tray or Dock context menu. Here are some of the customization options available:
 
-- Content - minimize windows to the dock, combine dock icons, show/hide running applications
+- Content - minimize windows to the dock, combine dock icons, show/hide running applications or system tray icons
 - Modules - integrate widgets like clock, weather forecast, CPU meter, etc.
 - Position - place the dock on any edge of the screen and adjust its alignment
 - Behaviour - set the dock to auto-hide, stay on top, prevent dock overlapping or behave like a normal window
@@ -65,7 +65,7 @@ Recent Items content can be cleared using:
 - context menu of Recent Items icon in Dock,
 - StartAllBack Properties: Taskbar Properties -> Advanced -> Clear list for either items or programs.
 
-Icons are stored in *C:\Users\Public\Documents\Winstep\Icons*
+Icons are stored in *%Public%\Documents\Winstep\Icons*
 
 For more details on Nexus, please visit [Winstep Documentation](https://www.winstep.net/nexus.asp).
 
@@ -135,10 +135,18 @@ Windhawk includes these mods:
 - Windows 11 Notification Center Styler
 - Windows 11 Start Menu Styler
 
-In order to show an app icon and name in Audio Flyuot, go to Mod Settings in Advanced tab of Windows 11 Notification Center Styler mod, and:
-
+Audio Flyuot app icon and name can be enabled, by going to Windows 11 Notification Center Styler mod Settings, Advanced tab and:
 - icon - replace `"controlStyles[4].styles[0]": "Visibility=Collapsed"` with `"controlStyles[4].styles[0]": "Margin=109,-20,0,-90"`
 - name - replace `"controlStyles[5].styles[0]": "Visibility=Collapsed"` with `"controlStyles[5].styles[0]": "Margin=7,-20,0,-90"`
+
+Control center can be customized in many ways, like.:
+- expand it to show more buttons by changing the property *controlStyles[7].styles[0]*:
+    - 1 row - Height=90
+    - 2 rows - Height=190 (WinMac default)
+    - 3 rows - Height=280 (Windows 11 default)
+    - 4 or more rows - Height=Auto
+- restore bottom bar with battery and settings buttons: *"controlStyles[10].styles[0]": "Visibility=0"*
+
 
 # Theme Switcher
 
