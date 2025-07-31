@@ -140,6 +140,6 @@ In order to show an app icon and name in Audio Flyuot, go to Mod Settings in Adv
 - icon - replace `"controlStyles[4].styles[0]": "Visibility=Collapsed"` with `"controlStyles[4].styles[0]": "Margin=109,-20,0,-90"`
 - name - replace `"controlStyles[5].styles[0]": "Visibility=Collapsed"` with `"controlStyles[5].styles[0]": "Margin=7,-20,0,-90"`
 
-# Rectify11 Themes
+# Theme Switcher
 
 ` WIP `
