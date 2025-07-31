@@ -140,11 +140,11 @@ Audio Flyuot app icon and name can be enabled, by going to Windows 11 Notificati
 - name - replace `"controlStyles[5].styles[0]": "Visibility=Collapsed"` with `"controlStyles[5].styles[0]": "Margin=7,-20,0,-90"`
 
 Control center can be customized in many ways, like.:
-- expand it to show more buttons by changing the property *controlStyles[7].styles[0]*:
-    - 1 row - Height=90
+- expand it to show more buttons by adding or substracting the property *controlStyles[7].styles[0]* value, for example:
+    - 1 row  - Height=90
     - 2 rows - Height=190 (WinMac default)
-    - 3 rows - Height=280 (Windows 11 default)
-    - 4 or more rows - Height=Auto
+    - 3 rows - Height=290 (Windows 11 default)
+    - 4 rows - Height=390
 - restore bottom bar with battery and settings buttons: *"controlStyles[10].styles[0]": "Visibility=0"*
 
 
