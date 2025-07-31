@@ -145,8 +145,7 @@ Control center can be customized in many ways, like.:
     - 2 rows - Height=190 (WinMac default)
     - 3 rows - Height=290 (Windows 11 default)
     - 4 rows - Height=390
-- restore bottom bar with battery and settings buttons: *"controlStyles[10].styles[0]": "Visibility=0"*
-
+- restore footer grid with battery and settings buttons: *"controlStyles[10].styles[0]": "Visibility=0"*
 
 # Theme Switcher
 
