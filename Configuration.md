@@ -150,7 +150,7 @@ Control center can be customized in many ways, like.:
 
 # Theme Switcher
 
-You can use Rectify11 themes (or any other custom theme) with Theme Switcher, by modifying *[ThemeSwitcher.ps1](https://github.com/Asteski/WinMac/blob/feature/main/config/reg/ThemeSwitcher.ps1#L61)* file (line 64). Command for custom theme is prepared for default Rectified themes, but you can replace it with any pair of themes you want:
+You can use Rectify11 themes (or any other custom theme) with Theme Switcher, by modifying *[ThemeSwitcher.ps1](https://github.com/Asteski/WinMac/blob/main/config/reg/ThemeSwitcher.ps1#L61)* file (line 64). Command for custom theme is prepared for default Rectified themes, but you can replace it with any pair of themes you want:
 - make sure they have *dark* and *light* strings in their file names,
 - include *$($mode)* variable in Start-Process command .theme file path, where it's defined as the file name of your custom theme,
 - remember to comment line 63 and uncomment line 64 to avoid applying *WinMac Default themes*,
