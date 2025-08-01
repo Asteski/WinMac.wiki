@@ -6,7 +6,7 @@ Supported on Windows 11* Home, Pro, LTSC & IoT LTSC with x86 & ARM** based platf
 
 Before running WinMac EasyLauncher, check [Installation guide](https://github.com/Asteski/WinMac/wiki/Installation-Guide) wiki page.
 
-WinMac includes these components:
+WinMac includes these components or some parts of it:
 
 - [PowerToys](https://learn.microsoft.com/en-us/windows/powertoys/) by Microsoft
 - [Everything](https://www.voidtools.com/) by David Carpenter
