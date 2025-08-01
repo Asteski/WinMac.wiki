@@ -5,6 +5,7 @@ Additional utilities I tested and recommend to check out:
 - [Advanced Window Snap](https://gist.github.com/park-brian/f3f790e559e5145b99bf0f19c7928dd8) - advanced windows snapping script written in AHK
 - [AltSnap](https://github.com/RamonUnch/AltSnap) - move and resize windows by using the Alt key
 - [Auto Dark Mode](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode) - theme automation tool
+- [Battery Flyout](https://github.com/michalleptuch/battery-flyout) - easily switch power modes, keep an eye on your Bluetooth device batteries, and get notified about important battery updates
 - [Droptop Four](https://droptopfour.com/) - dropdown menu bar and app launcher for [Rainmeter](https://www.rainmeter.net/)
 - [Eartrumpet](https://eartrumpet.app/) - replacement of standard audio tray panel, that allows to control volume for all running apps
 - [Flow Launcher](https://www.flowlauncher.com/) - alternative quick launcher, which can be triggered using Win key
