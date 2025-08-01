@@ -1,5 +1,9 @@
 WinMac deploys familiar macOS keyboard shortcuts with AutoHotkey scripts, which were programmed to run at every log on using Task Scheduler.
 
+## Global
+
+- _alt+backspace_ - Delete key
+
 ## Windows Management
 
 - _alt+`_ - switch forward between windows of currently focused app
