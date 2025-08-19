@@ -44,6 +44,7 @@ Other Settings includes these changes:
 - adds End Task to Taskbar context menu
 - adds Theme Switcher to Desktop context menu
 - adds Hidden items option to Desktop and File Explorer context menu
+- adds Send shortcut to Progams folder in Send To submenu
 - [removes explorer context menu entries](https://github.com/Asteski/WinMac/tree/main/config/reg/remove):
     - Give access to
     - Restore Previous Versions
