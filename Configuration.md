@@ -30,7 +30,7 @@ You can switch between four File Explorer Styles:
 Keep in mind that [StartAllBack](https://www.startallback.com) is not a free software and requires license to run permanently. **Free version will stop working after 100 days.**
 
 # WinMac Menu
-Start Menu have been replaced with application built in C called WinMac Menu - it was design in mind to fully resembles the Apple menu in terms of possible menu options to choose from (with addition of File Explorer option. Additionally it provides a lot of customizability capabilties, so you can configure your menu however you want. More info on [WinMac Menu](https://github.com/Asteski/WinMac-Menu) GitHbu page.
+Start Menu have been replaced with application built in C called WinMac Menu - it was design in mind to fully resembles the Apple menu in terms of possible menu options to choose from (with addition of File Explorer option. Additionally it provides a lot of customizability capabilties, so you can configure your menu however you want. More info on [WinMac Menu](https://github.com/Asteski/WinMac-Menu) GitHub page.
 
 WinMac menu component includes two additional applications:
 
