@@ -6,7 +6,7 @@ In order to ensure successful deployment process, it is mandatory to run batch s
 
 `winget install Microsoft.PowerShell`
 
-Everything else (including [Nuget](https://learn.microsoft.com/en-us/powershell/gallery/powershellget/supported-repositories?view=powershellget-3.x) and [Winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/)) will be installed automatically, if not already installed. 
+Everything else (including [Nuget](https://learn.microsoft.com/en-us/powershell/gallery/powershellget/supported-repositories?view=powershellget-3.x), [Winget CLI](https://learn.microsoft.com/en-us/windows/package-manager/winget/) and [Winget Powershell Module](https://www.powershellgallery.com/packages/Microsoft.WinGet.Client/0.2.1)) will be installed automatically, if not already installed. 
 
 Download WinMac by cloning main branch locally or using latest version from [release section](https://github.com/Asteski/WinMac/releases).
 
