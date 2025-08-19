@@ -131,7 +131,6 @@ Windhawk includes these mods:
 - Resource Redirect
 - Themed Regedit ListView
 - Turn off change file extension warning
-- UXTheme hook
 - Windows 11 File Explorer Styler
 - Windows 11 Notification Center Styler
 - Windows 11 Start Menu Styler
