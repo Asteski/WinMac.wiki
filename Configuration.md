@@ -147,6 +147,8 @@ Control center can be customized in many ways, like.:
     - 4 rows - Height=390
 - restore footer grid with battery and settings buttons: *"controlStyles[10].styles[0]": "Visibility=0"*
 
+For more Windhawk styler suggestions, please check [Windows XAML Styles](https://github.com/Asteski/Windows-XAML-Styles) GitHub repository.
+
 # Theme Switcher
 
 You can use Rectify11 themes (or any other custom theme) with Theme Switcher, by modifying *[ThemeSwitcher.ps1](https://github.com/Asteski/WinMac/blob/main/config/reg/ThemeSwitcher.ps1#L70)* file. Command for custom theme is prepared for default Rectified themes, but you can replace it with any pair of themes you want:
