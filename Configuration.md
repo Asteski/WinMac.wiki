@@ -147,7 +147,7 @@ Control center can be customized in many ways, like.:
     - 4 rows - Height=390
 - restore footer grid with battery and settings buttons: *"controlStyles[10].styles[0]": "Visibility=0"*
 
-For more Windhawk styler suggestions, please check [Windows XAML Styles](https://github.com/Asteski/Windows-XAML-Styles) GitHub repository.
+For more suggestions for custom Windhawk styles, please check [Windows XAML Styles](https://github.com/Asteski/Windows-XAML-Styles) GitHub repository.
 
 # Theme Switcher
 
