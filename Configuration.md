@@ -30,15 +30,15 @@ You can switch between four File Explorer Styles:
 Keep in mind that [StartAllBack](https://www.startallback.com) is not a free software and requires license to run permanently. **Free version will stop working after 100 days.**
 
 # WinMac Menu
-Start Menu have been replaced with customized Power User Menu called WinX, which can be customized with [WinX Menu Editor](https://winaero.com/winx-menu-editor-v3-0/) made by Winaero. This utility only works with Windows 10 taskbar (which is part of WinMac by default).
+Start Menu have been replaced with application built in C called WinMac Menu - it was design in mind to fully resembles the Apple menu in terms of possible menu options to choose from (with addition of File Explorer option. Additionally it provides a lot of customizability capabilties, so you can configure your menu however you want. More info on [WinMac Menu](https://github.com/Asteski/WinMac-Menu) GitHbu page.
 
-WinMac menu includes two additional applications:
+WinMac menu component includes two additional applications:
 
 - [NewModernWinver](https://github.com/torchgm/NewModernWinver) - modernised version of Winver window, named _About Windows_ within menu
 - [Open-Shell](https://github.com/Open-Shell/Open-Shell-Menu) - used to assign WinX menu to left mouse click on start orb and Windows key
 
 Menu can be triggered with windows key, ctrl+esc, left, middle and right mouse buttons.
-Each of the options in WinMac Menu can be run with windows key combination, by pushing the other key after windows key is released, like Win+t for Task manager, Win+n for System settings, or Win+u+r to Restart.
+Each of the options in WinMac Menu can be run with windows key combination, by pushing the other lettter key after windows key is released. You can also navigate throught th emenu with arrow keys.
 
 # Nexus
 Nexus Dock is a customizable dock for Windows that allows users to add shortcuts and widgets for quick access. You can access it by going to Nexus _Preferences_ in tray or Dock context menu. Here are some of the customization options available:
