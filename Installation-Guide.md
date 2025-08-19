@@ -28,7 +28,7 @@ List of components that WinMac currently includes:
 5. [WinMac menu](https://github.com/Asteski/WinMac/wiki/Configuration#winmac-menu) (including [NewModernWinver](https://github.com/torchgm/NewModernWinver) and [Open-Shell](https://github.com/Open-Shell/Open-Shell-Menu))
 6. [Windhawk](https://github.com/ramensoftware/windhawk)
 7. [Stahky](https://github.com/joedf/stahky)
-8. [Keyboard shortcuts](https://github.com/Asteski/WinMac/wiki/Keyboard-Shortcuts)
+8. [Keyboard shortcuts](https://github.com/Asteski/WinMac/wiki/Keyboard-Shortcuts) (including [Window Switcher](https://github.com/sigoden/window-switcher))
 9. [Nexus](https://github.com/Asteski/WinMac/wiki/Configuration#nexus)
 10. [MacType](https://mactype.net)
 11. [HotCorners](https://github.com/Asteski/WinMac/wiki/Configuration#hot-corners) (including [WinXCorners](https://github.com/vhanla/winxcorners), [Simple Sticky Notes](https://www.simplestickynotes.com/) and [WinLaunch](https://github.com/jensroth-git/WinLaunch))
