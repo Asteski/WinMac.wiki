@@ -8,12 +8,12 @@ Before running WinMac EasyLauncher, check [Installation guide](https://github.co
 
 WinMac includes these components or some parts of it:
 
+- [WinMac Menu](https://github.com/Asteski/WinMac-Menu)
 - [PowerToys](https://learn.microsoft.com/en-us/windows/powertoys/) by Microsoft
 - [Everything](https://www.voidtools.com/) by David Carpenter
 - [StartAllBack](https://www.startallback.com/) by Tihiy
 - [Open-Shell](https://open-shell.github.io/Open-Shell-Menu/) by Open-Shell
 - [Windhawk](https://github.com/ramensoftware/windhawk) by Ramen Software
-- [Stahky](https://github.com/joedf/stahky) by joedf
 - [AutoHotkey](https://www.autohotkey.com/) by AutoHotkey Foundation
 - [Nexus](https://www.winstep.net/nexus.asp) by Winstep
 - [NewModernWinver](https://github.com/torchgm/NewModernWinver) by torchgm
@@ -25,6 +25,7 @@ WinMac includes these components or some parts of it:
 - [SVG Thumbnail Extension](https://github.com/ThioJoe/win-svg-thumbs-rust) by ThioJoe
 - [SecureUxTheme](https://github.com/namazso/SecureUxTheme) by namazso
 - [Windows Cursors Modern](https://github.com/imshvc/windows-cursors-modern) by imshvc
+- [Quick Look](https://github.com/QL-Win/QuickLook) by emako
 - [PSTree](https://github.com/santisq/PSTree) by santisq
 - [ntop](https://github.com/gsass1/NTop) by gsass1
 - [ptr](https://github.com/8LWXpg/ptr) by 8LWXpg
