@@ -1,6 +1,6 @@
-**WinMac** is a revolutionary modification that brings together the best of both Windows and macOS operating systems, offering users a unique and seamless computing experience.
+**WinMac** is a revolutionary customization project, that brings together the best of both Windows and macOS operating systems, offering users a unique and seamless computing experience.
 
-_EasyLauncher_ batch file serves to invoke PowerShell scripts, providing a simple and efficient way to run installation by either using GUI or Powershell Terminal.
+_EasyLauncher_ batch file serves to invoke PowerShell scripts, providing a simple and efficient way to run installation by either using GUI or Powershell/Terminal.
 
 Supported on Windows 11* Home, Pro, LTSC & IoT LTSC with x86 & ARM** based platforms.
 
