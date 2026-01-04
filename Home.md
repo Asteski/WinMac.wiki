@@ -2,7 +2,7 @@
 
 _EasyLauncher_ batch file serves to invoke PowerShell scripts, providing a simple and efficient way to run installation by either using GUI or Powershell/Terminal.
 
-Supported on Windows 11* Home, Pro, LTSC & IoT LTSC with x86 & ARM** based platforms.
+Supported on Windows 11 Home, Pro, LTSC & IoT LTSC with x86 & ARM* based platforms.
 
 Before running WinMac EasyLauncher, check [Installation guide](https://github.com/Asteski/WinMac/wiki/Installation-Guide) wiki page.
 
@@ -33,8 +33,6 @@ WinMac includes these components or some parts of it:
 
 Keep in mind that StartAllBack is not a free software and requires license to run permanently. **Free version will stop working after 100 days.**
 
-Please support creators however you can for their wonderful work!
+Please support creators however you can for their 
 
-<sub>\* Windows 10 22H2+ is also supported, excluding StartAllBack and WinMac Menu.</sub>
-
-<sub>\** MacType is not supported on ARM.</sub>
+<sub>\* MacType and Quick Look are not supported on ARM.</sub>
