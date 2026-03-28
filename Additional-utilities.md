@@ -17,7 +17,6 @@ Additional utilities I tested and recommend to check out:
 - [Twinkle Tray](https://github.com/xanderfrangos/twinkle-tray) - control brightness of multiple monitors from tray icon
 - [UniGetUI](https://github.com/marticliment/UnigetUI) - GUI for package managers
 - [WinDynamicDesktop](https://github.com/t1m0thyj/WinDynamicDesktop) - port of macOS Mojave Dynamic Desktop feature to Windows
-- [WinX Menu Editor](https://winaero.com/winx-menu-editor-v3-0/) - edit WinX Menu entries
 
 ## Terminal
 
