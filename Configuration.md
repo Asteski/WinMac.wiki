@@ -99,19 +99,6 @@ Custom commands supports running executable files, by simply providing executabl
 
 You can easily change Simple Sticky Notes trigger behavior, by changing keyboard shortcut for Custom Command 3. [List of available SSN hotkeys.](https://github.com/Asteski/WinMac/wiki/Keyboard-Shortcuts#notes)
 
-# Stahky
-Configuration file is part of Stahky installation directory, which you can access using _stack go_ command. It also includes _config_ subfolder, with config templates and predefined shortcuts.
-
-[Usage description](https://github.com/joedf/stahky?tab=readme-ov-file#usage)
-
-Once custom stack shortcut is created, you can assign different icon in shortcut file properties.
-
-Set _iconSize=-1_ in _stahky.ini_ for no icons in context menu.
-
-Use [Super God Mode](https://github.com/ThioJoe/Windows-Super-God-Mode) to generate shortcuts to all special shell folders, named folders, task links, system settings, deep links, and URL protocols in Windows, which you can use as a context menu entries.
-
-WinX Editor can be used to create control panel shortcuts or other customized shortcuts.
-
 # Windhawk
 Windhawk includes these mods:
 - Better file sizes in Explorer details
