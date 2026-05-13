@@ -32,10 +32,9 @@ Keep in mind that [StartAllBack](https://www.startallback.com) is not a free sof
 # WinMac Menu
 Start Menu have been replaced with context-menu-like application called WinMac Menu - it was created exclusively for WinMac with mind to fully resemble the Apple menu in terms of possible menu options to choose from (with addition of File Explorer option). Additionally, it provides a lot of customization capabilties, so you can configure your menu however you want. More info on [WinMac Menu](https://github.com/Asteski/WinMac-Menu) GitHub page.
 
-WinMac menu component includes two additional applications:
+WinMac menu component includes additional application:
 
 - [NewModernWinver](https://github.com/torchgm/NewModernWinver) - modernised version of Winver window, named _About Windows_ within menu
-- [Open-Shell](https://github.com/Open-Shell/Open-Shell-Menu) - used to assign WinX menu to left mouse click on start orb and Windows key
 
 Menu can be triggered with windows key, ctrl+esc, left, middle and right mouse buttons.
 Each of the options in WinMac Menu can be run with windows key combination, by pushing the other letter key after windows key is released. You can also navigate through the menu with arrow keys.
