@@ -17,6 +17,7 @@ WinMac deploys familiar macOS keyboard shortcuts with AutoHotkey scripts, which 
 ## File Explorer
 
 - _ctrl+h_ - hide/show hidden files and folders
+- _shift+enter_ - rename file or folder
 
 ## Terminal
 
