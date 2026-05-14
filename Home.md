@@ -35,4 +35,5 @@ Keep in mind that StartAllBack is not a free software and requires license to ru
 Please support creators however you can for their 
 
 <sub>\* MacType and Quick Look are not supported on ARM.</sub>
-<sub>\** Revbilt and modified by me.</sub>
+
+<sub>\** Rebuilt and modified by me.</sub>
