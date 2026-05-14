@@ -80,8 +80,6 @@ Default setup includes two triggers at the bottom corners, with actions:
 
 Please refer [WinXCornersPlus GitHub page](https://github.com/Asteski/WinXCornersPlus) for more info.
 
-[Here's a guide on how to configure custom commands to trigger keyboard shortcuts.](https://github.com/vhanla/winxcorners?tab=readme-ov-file#-custom-hotkeys--%EF%B8%8F)
-
 You can easily change Simple Sticky Notes trigger behavior, by changing keyboard shortcut for Custom Command 3. [List of available SSN hotkeys.](https://github.com/Asteski/WinMac/wiki/Keyboard-Shortcuts#notes)
 
 # Windhawk
