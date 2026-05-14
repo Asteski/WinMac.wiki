@@ -75,7 +75,7 @@ HotCorners component installs two additonal apps: Simple Sticky Notes and WinLau
 
 Please refer [WinXCornersPlus GitHub page](https://github.com/Asteski/WinXCornersPlus) for more info.
 
-You can easily change Simple Sticky Notes trigger behavior, by changing keyboard shortcut for Custom Command 3. [List of available SSN hotkeys.](https://github.com/Asteski/WinMac/wiki/Keyboard-Shortcuts#notes)
+You can easily change Simple Sticky Notes trigger behavior, by changing keyboard shortcut for Custom Command. [List of available SSN hotkeys.](https://github.com/Asteski/WinMac/wiki/Keyboard-Shortcuts#notes)
 
 # Windhawk
 Windhawk includes these mods:
