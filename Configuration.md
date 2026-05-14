@@ -64,7 +64,7 @@ Recent Items content can be cleared using:
 - context menu of Recent Items icon in Dock,
 - StartAllBack Properties: Taskbar Properties -> Advanced -> Clear list for either items or programs.
 
-Icons are stored in *%Public%\Documents\Winstep\Icons*
+Icons are stored in *%PROGRAMDATA%\Winstep\Icons*
 
 For more details on Nexus, please visit [Winstep Documentation](https://www.winstep.net/nexus.asp).
 
