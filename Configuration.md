@@ -79,24 +79,33 @@ You can easily change Simple Sticky Notes trigger behavior, by changing keyboard
 
 # Windhawk
 Windhawk includes these mods:
+- Auto Dark Titlebar
 - Better file sizes in Explorer details
+- Block Windows Start Menu and Hosts
+- Center New Windows
 - Classic Explorer navigation bar
 - CTRL+SHIFT+C quotes remover
 - Custom Shutdown dialog
 - Customize Windows notifications placement
 - Disable Feedback Hub Hotkey
 - Dot Hide
-- Modernize Folder Picker Dialog
+- Explorer: Hide Quick Access pins
+- Modernize Folder Picker Dialogs
 - Name Explorer windows
 - No Focus Rectangle
 - Open With - Remove Microsoft Store Menu Item
+- Paste Clipboard Content To Explorer
 - Remove Command Bar
 - Remove File Explorer Suffixes
 - Resource Redirect
+- Shrink Address Bar Height
 - Themed Regedit ListView
+- Toggle Hidden Files
 - Turn off change file extension warning
+- UXtheme Hook
 - Windows 11 File Explorer Styler
 - Windows 11 Notification Center Styler
+- Windows 11 Settings Styler
 - Windows 11 Start Menu Styler
 
 Audio Flyuot app icon and name can be enabled, by going to Windows 11 Notification Center Styler mod Settings, Advanced tab and:
@@ -112,24 +121,3 @@ Control center can be customized in many ways, like.:
 - restore footer grid with battery and settings buttons: *"controlStyles[10].styles[0]": "Visibility=0"*
 
 For more suggestions for custom Windhawk styles, please check [Windows XAML Styles](https://github.com/Asteski/Windows-XAML-Styles) GitHub repository.
-
-# Theme Switcher
-
-You can use Rectify11 themes (or any other custom theme) with Theme Switcher, by modifying *[ThemeSwitcher.ps1](https://github.com/Asteski/WinMac/blob/main/config/reg/ThemeSwitcher.ps1#L70)* file. Command for custom theme is prepared for default Rectified themes, but you can replace it with any pair of themes you want:
-- make sure they have *dark* and *light* strings in their file names,
-- include *$($mode)* variable in Start-Process command .theme file path, where it's defined as the file name of your custom theme,
-- remember to comment line 63 and uncomment line 64 to avoid applying *WinMac Default themes*,
-- make sure that theme related files (*.theme, *.msstyles) are stored within *%SystemRoot%\Resources\Themes* directory.
-
-In order to force dark titlebars with darkrectified or other themes, enable 'Show accent colour on title bars and window borders' in Settings > Personalization > Colours, or use application like MicaForEveryone.
-
-Theme Switcher includes these steps in order:
-
-- Shutting down Explorer and Nexus Dock processes
-- Windows Theme change
-- Nexus Dock theme change
-- Store icon change in Dock
-- Recycle Bin icons changes in both Dock and File Explorer
-- Start orb change in Taskbar
-- [Cursors](https://github.com/imshvc/windows-cursors-modern) change
-- Starting Explorer and Nexus Dock processes
