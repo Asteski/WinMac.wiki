@@ -12,18 +12,17 @@ WinMac includes these components or some parts of it:
 - [PowerToys](https://learn.microsoft.com/en-us/windows/powertoys/) by Microsoft
 - [Everything](https://www.voidtools.com/) by David Carpenter
 - [StartAllBack](https://www.startallback.com/) by Tihiy
-- [Open-Shell](https://open-shell.github.io/Open-Shell-Menu/) by Open-Shell
 - [Windhawk](https://github.com/ramensoftware/windhawk) by Ramen Software
 - [AutoHotkey](https://www.autohotkey.com/) by AutoHotkey Foundation
 - [Nexus](https://www.winstep.net/nexus.asp) by Winstep
 - [NewModernWinver](https://github.com/torchgm/NewModernWinver) by torchgm
-- [WinXCorners](https://github.com/vhanla/winxcorners) by vhanla
+- [WinXCornersPlus](https://github.com/Asteski/WinXCornersPlus) by vhanla / Asteski
 - [Simple Sticky Notes](https://www.simplestickynotes.com/) by Simnet
 - [WinLaunch](https://github.com/jensroth-git/WinLaunch) by jensroth
 - [MacType](https://www.mactype.net/) by snowie2000
-- [Rebound](https://github.com/IviriusCommunity/Rebound) by Ivirius Community
+- [Rebound](https://github.com/IviriusCommunity/Rebound) by Ivirius
+- [Rectify11](https://rectify11.net/) by Ojas
 - [SVG Thumbnail Extension](https://github.com/ThioJoe/win-svg-thumbs-rust) by ThioJoe
-- [SecureUxTheme](https://github.com/namazso/SecureUxTheme) by namazso
 - [Windows Cursors Modern](https://github.com/imshvc/windows-cursors-modern) by imshvc
 - [Quick Look](https://github.com/QL-Win/QuickLook) by emako
 - [PSTree](https://github.com/santisq/PSTree) by santisq
