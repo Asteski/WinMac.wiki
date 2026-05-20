@@ -26,11 +26,6 @@ WinMac deploys familiar macOS keyboard shortcuts with AutoHotkey scripts, which 
 ## Taskbar
 
 - _win+alt+t_ - show or hide Taskbar
-- _win, then r_ - Taskbar properties (StartAllBack control panel)
-- _win, then u_ - Shutdown options
-- _win, then t_ - Task manager
-- _win, then n_ - Windows settings
-- _win, then v_ - Event viewer
 
 ## Dock
 
