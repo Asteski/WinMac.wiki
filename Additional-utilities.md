@@ -8,20 +8,26 @@ Additional utilities I tested and recommend to check out:
 - [Battery Flyout](https://github.com/michalleptuch/battery-flyout) - modernized version of battery flyout, placed in taskbar tray 
 - [Droptop Four](https://droptopfour.com/) - dropdown menu bar and app launcher for [Rainmeter](https://www.rainmeter.net/)
 - [Eartrumpet](https://eartrumpet.app/) - replacement of standard audio tray panel, that allows to control volume for all running apps
+- [EverythingToolbar](https://github.com/srwi/EverythingToolbar) - Everything integration for the Windows taskbar and start menu.
+- [ExtractNow](https://github.com/Asteski/ExtractNow) - macOS-style double-click archive extraction to Windows
+- [File Converter](https://file-converter.io/) - convert and compress files using the context menu in windows explorer.
 - [Flow Launcher](https://www.flowlauncher.com/) - alternative quick launcher, which can be triggered using Win key
-- [Quicklook](https://github.com/QL-Win/QuickLook) - resembles Peak utility from PowerToys, but can be triggered using only space bar like on MacOS
 - [Rectify11](https://github.com/Rectify11/Installer) - improves UI and icons consistency of Windows 11
 - [SylphyHornPlusWin11](https://github.com/hwtnb/SylphyHornPlusWin11) - advanced Virtual Desktops manager
 - [T-Clock](https://github.com/White-Tiger/T-Clock) - highly customizable Windows taskbar clock
 - [Traffic Monitor](https://github.com/zhongyang219/TrafficMonitor) - hardware usage and network traffic monitoring widget for taskbar
 - [Twinkle Tray](https://github.com/xanderfrangos/twinkle-tray) - control brightness of multiple monitors from tray icon
 - [UniGetUI](https://github.com/marticliment/UnigetUI) - GUI for package managers
+- [WindowSill](https://getwindowsill.app/) - The AI-powered command bar that puts clipboard, media, meetings, and more at your fingertips
 - [WinDynamicDesktop](https://github.com/t1m0thyj/WinDynamicDesktop) - port of macOS Mojave Dynamic Desktop feature to Windows
+- [WizTree](https://www.diskanalyzer.com/) - disk space analyzer
 
 ## Terminal
 
+- [Coreutils](https://github.com/microsoft/coreutils) - UNIX-style core utilities for Windows
 - [Far Manager](https://www.farmanager.com/) - manage files and archives in Terminal
-- [Oh My Posh](https://ohmyposh.dev/) - feature-rich prompt theme engine for Powershell
+- [gsudo](https://github.com/gerardog/gsudo) - better Sudo for Windows
+- [Oh My Posh](https://ohmyposh.dev/) - feature-rich prompt theme engine for PowerShell
 - [Super God Mode](https://github.com/ThioJoe/Windows-Super-God-Mode) - generate shortcuts to all special shell folders, named folders, task links, system settings, deep links, and URL protocols in Windows
 - [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/) - run a GNU/Linux environment in Windows Terminal
 - [Winutil](https://github.com/ChrisTitusTech/winutil) - install Programs, Tweaks, Fixes, Updates and remove Windows bloat
