@@ -14,7 +14,7 @@ Additional utilities I tested and recommend to check out:
 - [Flow Launcher](https://www.flowlauncher.com/) - alternative quick launcher, which can be triggered using Win key.
 - [Folder Painter](https://www.sordum.org/10124/folder-painter-v1-3/) - change your Windows explorer folder color and change it from the default yellow color.
 - [Rectify11](https://github.com/Rectify11/Installer) - improves UI and icons consistency of Windows 11.
-- [SendTo Menu Editor](https://www.sordum.org/10830/sendto-menu-editor-v1-3/) - add your own app or folder to the Send to menu or if you want to delete some of the Unnecessary items in it you can tweak the Send to menu to suit your needs (supports legacy context menus only).
+- [SendTo Menu Editor](https://www.sordum.org/10830/sendto-menu-editor-v1-3/) - add or remove items to the Send To menu.
 - [SylphyHornPlusWin11](https://github.com/hwtnb/SylphyHornPlusWin11) - advanced Virtual Desktops manager.
 - [T-Clock](https://github.com/White-Tiger/T-Clock) - highly customizable Windows taskbar clock.
 - [Traffic Monitor](https://github.com/zhongyang219/TrafficMonitor) - hardware usage and network traffic monitoring widget for taskbar.
