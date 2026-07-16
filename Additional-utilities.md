@@ -2,7 +2,6 @@ Additional utilities I tested and recommend to check out:
 
 ## Programs
 
-- [Advanced Window Snap](https://gist.github.com/park-brian/f3f790e559e5145b99bf0f19c7928dd8) - advanced windows snapping script written in AutoHotkey.
 - [AltSnap](https://github.com/RamonUnch/AltSnap) - move and resize windows by using the Alt key.
 - [Auto Dark Mode](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode) - theme automation tool.
 - [Battery Flyout](https://github.com/michalleptuch/battery-flyout) - modernized version of battery flyout, placed in taskbar tray. 
